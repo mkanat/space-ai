@@ -2,16 +2,18 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+import dataclasses
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
     from space.core.concepts import Entity, SimilarityRelationship
 
 
-@dataclass(eq=False, slots=True)
+@dataclasses.dataclass(eq=False, slots=True)
 class Universe:
-    """List order has no axiomatic meaning. Conflicting relationships can coexist."""
+    """Entities and relationships are appended in the order established."""
 
-    entities: list[Entity] = field(default_factory=list)
-    relationships: list[SimilarityRelationship] = field(default_factory=list)
+    entities: list[Entity] = dataclasses.field(default_factory=list)
+    relationships: list[SimilarityRelationship] = dataclasses.field(
+        default_factory=list
+    )

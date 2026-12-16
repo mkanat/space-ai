@@ -2,16 +2,16 @@
 
 from __future__ import annotations
 
-from typing import TYPE_CHECKING, final
+import typing
 
 from space.core.concepts import Collection, Entity
 
-if TYPE_CHECKING:
+if typing.TYPE_CHECKING:
     from space.core.concepts import Participant, SimilarityRelationship
     from space.core.universe import Universe
 
 
-@final
+@typing.final
 class Observer:
     """Stateless operations. Each decision establishes a Similarity relationship."""
 
@@ -31,5 +31,5 @@ class Observer:
 
     @staticmethod
     def decide(universe: Universe, *relationships: SimilarityRelationship) -> None:
-        """Establish each new relationship once, even if it conflicts with another."""
+        """Record the first and only decision for each question."""
         universe.relationships.extend(relationships)

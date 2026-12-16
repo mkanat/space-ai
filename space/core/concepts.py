@@ -2,16 +2,16 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
-from enum import Enum, auto
+import dataclasses
+import enum
+import typing
 from fractions import Fraction
-from typing import TYPE_CHECKING, final
 
-if TYPE_CHECKING:
+if typing.TYPE_CHECKING:
     from collections.abc import Iterator
 
 
-@final
+@typing.final
 class Entity:
     """A bare reference. Each creation yields a distinct Entity."""
 
@@ -21,7 +21,7 @@ class Entity:
 type Participant = Entity | Collection
 
 
-@dataclass(frozen=True, slots=True)
+@dataclasses.dataclass(frozen=True, slots=True)
 class Collection:
     """A binary grouping that retains both of its original members."""
 
@@ -54,15 +54,15 @@ def total_contributions(p: Participant) -> dict[Entity, Fraction]:
     return result
 
 
-class Similarity(Enum):
+class Similarity(enum.Enum):
     """The subject is more like the first, equally like both, or more like the second."""
 
-    FIRST = auto()
-    EQUAL = auto()
-    SECOND = auto()
+    FIRST = enum.auto()
+    EQUAL = enum.auto()
+    SECOND = enum.auto()
 
 
-@dataclass(frozen=True, slots=True)
+@dataclasses.dataclass(frozen=True, slots=True)
 class SimilarityRelationship:
     """A subject's similarity to two alternatives in the supplied order."""
 
@@ -72,7 +72,7 @@ class SimilarityRelationship:
     similarity: Similarity
 
 
-@dataclass(frozen=True, slots=True)
+@dataclasses.dataclass(frozen=True, slots=True)
 class Question:
     """A Similarity question about a subject and two ordered alternatives."""
 

@@ -5,7 +5,9 @@ load("//tools/bzl:pyright.bzl", "pyright_test")
 
 package(default_visibility = [
     "//space:__pkg__",
-    "//space/geometry:__pkg__",
+    "//space/decisions:__pkg__",
+    "//space/euclidean:__pkg__",
+    "//space/test_utils:__pkg__",
 ])
 
 py_library(
