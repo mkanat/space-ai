@@ -2,6 +2,7 @@
 
 The Space Paper defines the axioms. Use Lean to prove their geometric consequences.
 Keep each Lean proof beside the Python module it supports, with the same base name.
+Write papers in Markdown only.
 In Python, start with the simplest implementation. Optimize only when a current
 workload demonstrates a need. Python may use arithmetic or other methods that
 differ from the proof, provided they preserve the mathematical results and give
