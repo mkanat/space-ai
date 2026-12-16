@@ -77,3 +77,7 @@ truck,cat,bicycle,SECOND
 bus,car,truck,SECOND
 bicycle,car,bus,FIRST
 bicycle,truck,bus,SECOND
+gray,black,white,EQUAL
+black,gray,white,FIRST
+breakfast,noon,midnight,FIRST
+midnight,noon,breakfast,SECOND

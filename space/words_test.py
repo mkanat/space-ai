@@ -15,16 +15,22 @@ pytestmark = pytest.mark.usefixtures("audit_questions")
 
 
 def test_word_orderings() -> None:
-    """The judgments agree with one another and settle every word comparison."""
-    universe, _ = words.load()
+    """The judgments settle exactly the comparisons within each group of words."""
+    universe, entities = words.load()
     for fact in universe.decisions:
+        assert fact.is_about_entities()
         question = Question(fact.subject, fact.first, fact.second)
         assert universe.forced(question) is fact.similarity
 
+    colors = {entities["black"], entities["white"], entities["gray"]}
+    times = {entities["breakfast"], entities["noon"], entities["midnight"]}
+    groups = (colors, times, set(universe.entities) - colors - times)
     for subject in universe.entities:
+        group = next(group for group in groups if subject in group)
         others = (word for word in universe.entities if word is not subject)
         for first, second in itertools.combinations(others, 2):
-            assert universe.forced(Question(subject, first, second)) is not None
+            answer = universe.forced(Question(subject, first, second))
+            assert (answer is not None) == (first in group and second in group)
 
 
 @pytest.mark.parametrize(
@@ -33,6 +39,8 @@ def test_word_orderings() -> None:
         ("cat", "dog", "man", Similarity.FIRST),
         ("car", "bus", "truck", Similarity.SECOND),
         ("woman", "cat", "dog", Similarity.EQUAL),
+        ("white", "gray", "black", Similarity.FIRST),
+        ("noon", "breakfast", "midnight", Similarity.FIRST),
     ],
 )
 def test_unstated_comparisons(

@@ -1,5 +1,5 @@
 load("@rules_lean//lean:lean.bzl", "lean_library")
-load("@rules_py//py:defs.bzl", "py_library")
+load("@rules_py//py:defs.bzl", "py_binary", "py_library")
 load("//tools/bzl:build_file_checks.bzl", "check_build_file")
 load("//tools/bzl:py_test.bzl", "py_test")
 load("//tools/bzl:pyright.bzl", "pyright_test")
@@ -17,6 +17,20 @@ py_library(
         "//space/test_utils:__pkg__",
     ],
     deps = ["//space/test_utils:audit"],
+)
+
+py_binary(
+    name = "demo",
+    srcs = ["demo.py"],
+    imports = [".."],
+    deps = [
+        ":space",
+        ":words",
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:question",
+        "//space/core:universe",
+    ],
 )
 
 lean_library(
@@ -37,18 +51,8 @@ lean_library(
 
 py_library(
     name = "space",
-    srcs = [
-        "__init__.py",
-        "demo.py",
-    ],
+    srcs = ["__init__.py"],
     imports = [".."],
-    deps = [
-        ":words",
-        "//space/core:concepts",
-        "//space/core:observer",
-        "//space/core:question",
-        "//space/core:universe",
-    ],
 )
 
 py_library(
@@ -99,6 +103,7 @@ pyright_test(
     name = "pyright_test",
     deps = [
         ":conftest",
+        ":demo",
         ":space",
         ":sympy",
         ":words",

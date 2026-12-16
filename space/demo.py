@@ -15,7 +15,7 @@ from space.core.question import Question
 from space.core.universe import Universe
 
 if TYPE_CHECKING:
-    from space.core.concepts import Participant
+    from space.core.concepts import Entity, Participant
 
 
 def _statement(subject: str, first: str, second: str, choice: Similarity) -> str:
@@ -47,6 +47,52 @@ def _show_answer(question: Question, answer: Similarity | None) -> None:
         _ = sys.stdout.write(f"  {_statement(subject, first, second, answer)}\n")
 
 
+def _make_midpoint_questions(a: Entity, b: Entity, c: Entity) -> list[Question]:
+    midpoint = Observer.collect(a, b)
+    return [
+        Question(a, c, midpoint),
+        Question(a, Observer.collect(a, midpoint), c),
+        Question(midpoint, c, a),
+        Question(b, c, Observer.collect(b, midpoint)),
+    ]
+
+
+def _make_word_questions(entities: dict[str, Entity]) -> list[Question]:
+    cat, kitten, dog, puppy = (entities[w] for w in ("cat", "kitten", "dog", "puppy"))
+    man, woman, car, truck = (entities[w] for w in ("man", "woman", "car", "truck"))
+    cats = Observer.collect(cat, kitten)
+    dogs = Observer.collect(dog, puppy)
+    pets = Observer.collect(cats, dogs)
+    people = Observer.collect(man, woman)
+    return [
+        Question(cat, dog, man),
+        Question(car, entities["bus"], truck),
+        Question(woman, cat, dog),
+        Question(entities["white"], entities["gray"], entities["black"]),
+        Question(entities["noon"], entities["breakfast"], entities["midnight"]),
+        Question(entities["gray"], cat, dog),
+        Question(cats, entities["lion"], man),
+        Question(cats, man, woman),
+        Question(pets, man, car),
+        Question(cat, Observer.collect(kitten, entities["lion"]), dog),
+        Question(cats, dogs, people),
+        Question(pets, Observer.collect(entities["lion"], entities["wolf"]), people),
+        Question(cats, Observer.collect(man, car), Observer.collect(woman, truck)),
+        Question(
+            Observer.collect(cat, car),
+            Observer.collect(dog, truck),
+            Observer.collect(man, entities["bicycle"]),
+        ),
+        Question(cat, kitten, Observer.collect(cat, dog)),
+        *_make_midpoint_questions(
+            entities["black"], entities["white"], entities["gray"]
+        ),
+        *_make_midpoint_questions(
+            entities["midnight"], entities["noon"], entities["breakfast"]
+        ),
+    ]
+
+
 def _show_words(labels: list[str], parser: argparse.ArgumentParser) -> None:
     universe, entities = words.load()
     if labels and (
@@ -63,44 +109,17 @@ def _show_words(labels: list[str], parser: argparse.ArgumentParser) -> None:
         subject, first, second = (entities[label] for label in labels)
         queries = [Question(subject, first, second)]
     else:
-        cat = entities["cat"]
-        dog = entities["dog"]
-        man = entities["man"]
-        car = entities["car"]
-        truck = entities["truck"]
-        kitten = entities["kitten"]
-        queries = [
-            Question(cat, dog, man),
-            Question(car, entities["bus"], truck),
-            Question(entities["woman"], cat, dog),
-            Question(Observer.collect(cat, kitten), entities["lion"], man),
-            Question(
-                Observer.collect(cat, car),
-                Observer.collect(dog, truck),
-                Observer.collect(man, entities["bicycle"]),
-            ),
-            Question(cat, kitten, Observer.collect(cat, dog)),
-        ]
+        queries = _make_word_questions(entities)
         _ = sys.stdout.write("These questions were left out of the file.\n")
     for question in queries:
         _show_answer(question, universe.forced(question))
 
 
 def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
-    """Build one Universe and answer three questions held out of its givens."""
+    """Build one Universe from Entity judgments and ask about Entities and Collections."""
     universe = Universe()
     for symbol in "ABCD":
         _ = Observer.create(universe, symbol)
-
-    # These Collections compare AB/2 with CD/2. This lets us decide the order
-    # of two distances that share no Entity (§28).
-    a, b, c, d = random.sample(universe.entities, 4)
-    ac = Observer.collect(a, c)
-    bc = Observer.collect(b, c)
-    ad = Observer.collect(a, d)
-    bd = Observer.collect(b, d)
-    disjoint = Question(ac, bc, ad)
-    Observer.decide(universe, disjoint.with_answer(_random_similarity()))
 
     # Each triple has three possible subjects. Swapping alternatives repeats a question.
     questions: list[Question] = []
@@ -111,17 +130,21 @@ def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
         if universe.forced(question) is None:
             Observer.decide(universe, question.with_answer(_random_similarity()))
 
-    # Halving both distances preserves the second held-out question. Changing
-    # the subject from (A,C) to (B,D) gives a new way to compare AB and CD.
+    a, b, c, d = random.sample(universe.entities, 4)
+    ac = Observer.collect(a, c)
     held = questions[1]
     queries = [
         questions[0],
+        # Halving both distances preserves the second held-out question.
         Question(
             held.subject,
             Observer.collect(held.subject, held.first),
             Observer.collect(held.subject, held.second),
         ),
-        Question(bd, ad, bc),
+        # Compare AB/2 with CD/2, two distances that share no Entity (§28).
+        Question(ac, Observer.collect(b, c), Observer.collect(a, d)),
+        Question(ac, b, d),
+        Question(Observer.collect(ac, Observer.collect(b, d)), a, b),
     ]
     return universe, [(q, universe.forced(q)) for q in queries]
 
