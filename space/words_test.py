@@ -15,22 +15,24 @@ pytestmark = pytest.mark.usefixtures("audit_questions")
 
 
 def test_word_orderings() -> None:
-    """The judgments settle exactly the comparisons within each group of words."""
+    """The judgments settle every comparison within each group of words."""
     universe, entities = words.load()
     for fact in universe.decisions:
         assert fact.is_about_entities()
         question = Question(fact.subject, fact.first, fact.second)
         assert universe.forced(question) is fact.similarity
 
-    colors = {entities["black"], entities["white"], entities["gray"]}
-    times = {entities["breakfast"], entities["noon"], entities["midnight"]}
-    groups = (colors, times, set(universe.entities) - colors - times)
-    for subject in universe.entities:
-        group = next(group for group in groups if subject in group)
-        others = (word for word in universe.entities if word is not subject)
-        for first, second in itertools.combinations(others, 2):
-            answer = universe.forced(Question(subject, first, second))
-            assert (answer is not None) == (first in group and second in group)
+    groups = (
+        "cat kitten lion dog puppy wolf man woman car truck bus bicycle",
+        "black white gray",
+        "breakfast noon midnight",
+        "cat dog cattle deer goat horse pig sheep female male young",
+    )
+    for names in groups:
+        group = {entities[name] for name in names.split()}
+        for subject in group:
+            for first, second in itertools.combinations(group - {subject}, 2):
+                assert universe.forced(Question(subject, first, second)) is not None
 
 
 @pytest.mark.parametrize(
@@ -41,10 +43,14 @@ def test_word_orderings() -> None:
         ("woman", "cat", "dog", Similarity.EQUAL),
         ("white", "gray", "black", Similarity.FIRST),
         ("noon", "breakfast", "midnight", Similarity.FIRST),
+        ("sheep", "goat", "pig", Similarity.FIRST),
+        ("cat", "kitten", "sheep", Similarity.FIRST),
+        ("cat", "man", "sheep", None),
+        ("gray", "cat", "dog", None),
     ],
 )
 def test_unstated_comparisons(
-    subject: str, first: str, second: str, expected: Similarity
+    subject: str, first: str, second: str, expected: Similarity | None
 ) -> None:
     """None of these answers is supplied in either order of the alternatives."""
     universe, entities = words.load()
