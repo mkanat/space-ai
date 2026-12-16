@@ -5,7 +5,6 @@ from __future__ import annotations
 import dataclasses
 import enum
 import typing
-from fractions import Fraction
 
 if typing.TYPE_CHECKING:
     from collections.abc import Iterator
@@ -36,20 +35,6 @@ def leaves(p: Participant) -> Iterator[Entity]:
             yield node
         else:
             pending.extend((node.right, node.left))
-
-
-def total_contributions(p: Participant) -> dict[Entity, Fraction]:
-    """Sum each Entity's contributions, splitting each Collection equally (§§29 and 30)."""
-    result: dict[Entity, Fraction] = {}
-    pending = [(p, Fraction(1))]
-    while pending:
-        node, share = pending.pop()
-        if isinstance(node, Entity):
-            result[node] = result.get(node, Fraction()) + share
-        else:
-            half = share / 2
-            pending.extend(((node.left, half), (node.right, half)))
-    return result
 
 
 class Similarity(enum.Enum):

@@ -14,7 +14,10 @@ py_library(
     srcs = ["comparison_graph.py"],
     imports = ["../.."],
     visibility = ["//visibility:private"],
-    deps = [":concepts"],
+    deps = [
+        ":concepts",
+        ":contribution",
+    ],
 )
 
 lean_axiom_test(
@@ -56,6 +59,23 @@ py_test(
     size = "small",
     srcs = ["concepts_test.py"],
     deps = [":concepts"],
+)
+
+py_library(
+    name = "contribution",
+    srcs = ["contribution.py"],
+    imports = ["../.."],
+    deps = [":concepts"],
+)
+
+py_test(
+    name = "contribution_test",
+    size = "small",
+    srcs = ["contribution_test.py"],
+    deps = [
+        ":concepts",
+        ":contribution",
+    ],
 )
 
 py_library(
@@ -108,6 +128,8 @@ pyright_test(
         ":comparison_graph_test",
         ":concepts",
         ":concepts_test",
+        ":contribution",
+        ":contribution_test",
         ":observer",
         ":observer_test",
         ":universe",

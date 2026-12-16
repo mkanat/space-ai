@@ -6,7 +6,7 @@ import itertools
 
 import pytest
 
-from space.core import concepts
+from space.core import contribution
 from space.core.concepts import Collection, Entity
 from space.test_utils import regrouping
 
@@ -56,11 +56,12 @@ def test_regrouping_matches_total_contributions() -> None:
     a, b, c = Entity(), Entity(), Entity()
     pairs = list(itertools.starmap(Collection, itertools.permutations((a, b, c), 2)))
     members = [a, b, c, *pairs]
+    units = 2**2  # All descriptions in this test have depth at most two.
     trees = [
         Collection(x, y)
         for x, y in itertools.permutations(members, 2)
-        if concepts.total_contributions(x) != concepts.total_contributions(y)
+        if contribution.totals(x, units) != contribution.totals(y, units)
     ]
-    cases = [(tree, concepts.total_contributions(tree)) for tree in [a, b, c, *trees]]
+    cases = [(tree, contribution.totals(tree, units)) for tree in [a, b, c, *trees]]
     for (x, totals_x), (y, totals_y) in itertools.product(cases, repeat=2):
         assert regrouping.equivalent(x, y) == (totals_x == totals_y)

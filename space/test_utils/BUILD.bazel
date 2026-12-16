@@ -39,6 +39,7 @@ py_test(
         ":regrouping",
         "//space:conftest",
         "//space/core:concepts",
+        "//space/core:contribution",
     ],
 )
 
