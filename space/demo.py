@@ -146,7 +146,24 @@ def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
         Question(ac, b, d),
         Question(Observer.collect(ac, Observer.collect(b, d)), a, b),
     ]
+    queries.append(_make_triangle_question(universe))
     return universe, [(q, universe.forced(q)) for q in queries]
+
+
+def _make_triangle_question(universe: Universe) -> Question:
+    """Add an independent triangle and ask about an unjudged midpoint distance."""
+    a, b, c = random.sample([Observer.create(universe, symbol) for symbol in "EFG"], 3)
+    # BC < AC < AB, consistent with C lying between the midpoint and B.
+    Observer.decide(universe, Question(c, b, a).with_answer(Similarity.FIRST))
+    Observer.decide(universe, Question(a, c, b).with_answer(Similarity.FIRST))
+
+    midpoint = Observer.collect(a, b)
+    return random.choice(
+        (
+            Question(a, Observer.collect(a, midpoint), c),
+            Question(midpoint, c, a),
+        )
+    )
 
 
 def _show_universe(

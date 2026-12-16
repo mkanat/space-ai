@@ -16,10 +16,12 @@ uv run --locked python -m space.demo
 bazelisk test //space/...
 ```
 
-To profile generation and question answering without printing the demo, run
+The random demo includes an independent three-Entity triangle with a midpoint
+question that exercises exact geometric inference. To profile generation and
+question answering without printing the demo, run
 
 ```sh
 mkdir -p tmp
 uv run --locked python -m profiling.sampling run --blocking -r 997 \
-  --flamegraph -o tmp/space.html -m space.demo --benchmark 600000
+  --flamegraph -o tmp/space.html -m space.demo --benchmark 4000
 ```
