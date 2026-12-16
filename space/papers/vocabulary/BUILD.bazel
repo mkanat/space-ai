@@ -1,0 +1,130 @@
+load("@rules_lean//lean:lean.bzl", "lean_axiom_test")
+load("@rules_py//py:defs.bzl", "py_binary", "py_library")
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+load("//tools/bzl:py_test.bzl", "py_test")
+load("//tools/bzl:pyright.bzl", "pyright_test")
+
+py_library(
+    name = "comparisons",
+    srcs = ["comparisons.py"],
+    imports = ["../../.."],
+    deps = ["//space/core:concepts"],
+)
+
+py_test(
+    name = "comparisons_test",
+    size = "small",
+    srcs = ["comparisons_test.py"],
+    deps = [
+        ":comparisons",
+        "//space/core:concepts",
+    ],
+)
+
+py_binary(
+    name = "compress",
+    srcs = ["compress.py"],
+    imports = ["../../.."],
+    deps = [
+        ":comparisons",
+        ":modifiers",
+        ":seeds",
+        "//space/core:concepts",
+    ],
+)
+
+py_library(
+    name = "modifiers",
+    srcs = ["modifiers.py"],
+    imports = ["../../.."],
+    deps = [
+        ":comparisons",
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:question",
+        "//space/core:universe",
+    ],
+)
+
+py_test(
+    name = "modifiers_test",
+    size = "small",
+    srcs = ["modifiers_test.py"],
+    deps = [":modifiers"],
+)
+
+py_binary(
+    name = "parallel",
+    srcs = ["parallel.py"],
+    imports = ["../../.."],
+    deps = [":seeds"],
+)
+
+py_test(
+    name = "parallel_test",
+    size = "small",
+    srcs = ["parallel_test.py"],
+    deps = [
+        ":parallel",
+        ":seeds",
+    ],
+)
+
+py_library(
+    name = "seeds",
+    srcs = [
+        "__init__.py",
+        "seeds.py",
+    ],
+    imports = ["../../.."],
+)
+
+py_test(
+    name = "seeds_test",
+    size = "small",
+    srcs = ["seeds_test.py"],
+    deps = [":seeds"],
+)
+
+lean_axiom_test(
+    name = "vocabulary_axioms_test",
+    size = "small",
+    srcs = [
+        "collections.lean",
+        "comparisons.lean",
+        "parallel.lean",
+        "vocabulary.lean",
+    ],
+    theorems = [
+        "Space.Vocabulary.balanced_shift",
+        "Space.Vocabulary.builds_iff_acyclic",
+        "Space.Vocabulary.builds_iff_hits",
+        "Space.Vocabulary.decision_bound",
+        "Space.Vocabulary.earliest_rounds",
+        "Space.Vocabulary.midpoint_expansion",
+        "Space.Vocabulary.mixed_modifiers",
+        "Space.Vocabulary.modifier_priority",
+        "Space.Vocabulary.optimal_of_sample",
+        "Space.Vocabulary.preserves_paths",
+        "Space.Vocabulary.shared_modifier",
+        "Space.Vocabulary.sufficient_iff_hits",
+    ],
+    deps = ["//space:reason_space"],
+)
+
+pyright_test(
+    name = "pyright_test",
+    deps = [
+        ":comparisons",
+        ":comparisons_test",
+        ":compress",
+        ":modifiers",
+        ":modifiers_test",
+        ":parallel",
+        ":parallel_test",
+        ":seeds",
+        ":seeds_test",
+    ],
+)
+
+check_build_file()

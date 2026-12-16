@@ -135,3 +135,3417 @@ male,female,young,EQUAL
 pig,horse,sheep,EQUAL
 pig,male,young,EQUAL
 sheep,male,young,EQUAL
+static,glare,quarrel,EQUAL
+standard,streak,imprint,EQUAL
+skinny-dip,nude,skinny-dipper,EQUAL
+flying colors,extinction,checkmate,EQUAL
+span,flying colors,extinction,EQUAL
+span,flying colors,checkmate,EQUAL
+enthusiasm,alertness,allegro con spirito,EQUAL
+highland fling,riot act,knock,EQUAL
+riot act,highland fling,knock,EQUAL
+smack,hail,acclaim,EQUAL
+match,identity,contrary,EQUAL
+sleeper,sucker punch,skid,EQUAL
+pennywhistle,flophouse,hash house,EQUAL
+prune,powdered milk,nonfat dry milk,EQUAL
+raisin,powdered milk,nonfat dry milk,EQUAL
+powdered milk,prune,raisin,EQUAL
+break,explosion,caprice,EQUAL
+explosion,break,caprice,EQUAL
+downiness,camp chair,tick,EQUAL
+reprobation,stricture,castigation,EQUAL
+reprobation,stricture,berating,EQUAL
+reprobation,stricture,excoriation,EQUAL
+stricture,castigation,berating,EQUAL
+excoriation,stricture,castigation,EQUAL
+excoriation,stricture,berating,EQUAL
+munch,giant schnauzer,sawmill,EQUAL
+munch,giant schnauzer,schooner,EQUAL
+munch,giant schnauzer,scoop,EQUAL
+munch,giant schnauzer,windjammer,EQUAL
+munch,cannon cracker,size,EQUAL
+munch,cannon cracker,numerousness,EQUAL
+munch,cannon cracker,legion,EQUAL
+munch,cannon cracker,armada,EQUAL
+munch,cannon cracker,mile,EQUAL
+munch,cannon cracker,small fortune,EQUAL
+giant schnauzer,cannon cracker,size,EQUAL
+giant schnauzer,cannon cracker,numerousness,EQUAL
+giant schnauzer,cannon cracker,legion,EQUAL
+giant schnauzer,cannon cracker,armada,EQUAL
+giant schnauzer,cannon cracker,mile,EQUAL
+giant schnauzer,cannon cracker,small fortune,EQUAL
+giant schnauzer,sawmill,schooner,EQUAL
+giant schnauzer,sawmill,scoop,EQUAL
+giant schnauzer,sawmill,windjammer,EQUAL
+cannon cracker,munch,giant schnauzer,EQUAL
+cannon cracker,munch,sawmill,EQUAL
+cannon cracker,munch,schooner,EQUAL
+cannon cracker,munch,scoop,EQUAL
+cannon cracker,munch,windjammer,EQUAL
+cannon cracker,size,numerousness,EQUAL
+cannon cracker,size,legion,EQUAL
+cannon cracker,size,armada,EQUAL
+cannon cracker,size,mile,EQUAL
+sawmill,cannon cracker,size,EQUAL
+sawmill,cannon cracker,numerousness,EQUAL
+sawmill,cannon cracker,legion,EQUAL
+sawmill,cannon cracker,armada,EQUAL
+sawmill,cannon cracker,mile,EQUAL
+sawmill,cannon cracker,small fortune,EQUAL
+sawmill,schooner,scoop,EQUAL
+sawmill,schooner,windjammer,EQUAL
+schooner,cannon cracker,size,EQUAL
+schooner,cannon cracker,numerousness,EQUAL
+schooner,cannon cracker,legion,EQUAL
+schooner,cannon cracker,armada,EQUAL
+schooner,cannon cracker,mile,EQUAL
+schooner,cannon cracker,small fortune,EQUAL
+schooner,sawmill,windjammer,EQUAL
+scoop,cannon cracker,size,EQUAL
+scoop,cannon cracker,numerousness,EQUAL
+scoop,cannon cracker,legion,EQUAL
+scoop,cannon cracker,armada,EQUAL
+scoop,cannon cracker,mile,EQUAL
+scoop,cannon cracker,small fortune,EQUAL
+scoop,sawmill,windjammer,EQUAL
+windjammer,cannon cracker,size,EQUAL
+windjammer,cannon cracker,numerousness,EQUAL
+windjammer,cannon cracker,legion,EQUAL
+windjammer,cannon cracker,armada,EQUAL
+windjammer,cannon cracker,mile,EQUAL
+windjammer,cannon cracker,small fortune,EQUAL
+size,cannon cracker,legion,EQUAL
+size,cannon cracker,armada,EQUAL
+size,cannon cracker,small fortune,EQUAL
+numerousness,cannon cracker,legion,EQUAL
+numerousness,cannon cracker,armada,EQUAL
+numerousness,cannon cracker,small fortune,EQUAL
+legion,cannon cracker,mile,EQUAL
+legion,cannon cracker,small fortune,EQUAL
+armada,cannon cracker,mile,EQUAL
+armada,cannon cracker,small fortune,EQUAL
+mile,size,numerousness,EQUAL
+notch,protoceratops,toucanet,EQUAL
+notch,protoceratops,aegina,EQUAL
+notch,protoceratops,least bittern,EQUAL
+notch,protoceratops,miniature schnauzer,EQUAL
+notch,protoceratops,lemon sole,EQUAL
+notch,protoceratops,appendicle,EQUAL
+notch,protoceratops,baby grand,EQUAL
+notch,protoceratops,brad,EQUAL
+notch,protoceratops,capsule,EQUAL
+notch,protoceratops,dinky,EQUAL
+notch,protoceratops,doodlebug,EQUAL
+notch,protoceratops,field glass,EQUAL
+notch,protoceratops,gripsack,EQUAL
+notch,protoceratops,kitchenette,EQUAL
+notch,protoceratops,knobble,EQUAL
+notch,protoceratops,maisonette,EQUAL
+notch,protoceratops,ringlet,EQUAL
+notch,protoceratops,settee,EQUAL
+notch,protoceratops,stove bolt,EQUAL
+notch,protoceratops,tea cloth,EQUAL
+notch,protoceratops,tessella,EQUAL
+notch,protoceratops,tubule,EQUAL
+notch,protoceratops,lunate bone,EQUAL
+notch,protoceratops,valvule,EQUAL
+notch,protoceratops,manual,EQUAL
+notch,protoceratops,snatch,EQUAL
+notch,protoceratops,tremor,EQUAL
+notch,protoceratops,bratwurst,EQUAL
+notch,protoceratops,brooklet,EQUAL
+notch,protoceratops,isle,EQUAL
+notch,protoceratops,pond,EQUAL
+notch,protoceratops,rivulet,EQUAL
+notch,protoceratops,starlet,EQUAL
+notch,protoceratops,nutlet,EQUAL
+notch,protoceratops,bracteole,EQUAL
+notch,cell,spherule,EQUAL
+notch,cubbyhole,slip,EQUAL
+notch,cubbyhole,narrow margin,EQUAL
+notch,cubbyhole,nodule,EQUAL
+notch,cubbyhole,bit part,EQUAL
+notch,cubbyhole,squad,EQUAL
+notch,cubbyhole,escadrille,EQUAL
+notch,cubbyhole,few,EQUAL
+notch,cubbyhole,nybble,EQUAL
+notch,cubbyhole,shoestring,EQUAL
+notch,cubbyhole,nose,EQUAL
+notch,cubbyhole,recess,EQUAL
+notch,cubbyhole,circlet,EQUAL
+sip,notch,cubbyhole,EQUAL
+sip,notch,slip,EQUAL
+sip,notch,narrow margin,EQUAL
+sip,notch,nodule,EQUAL
+sip,notch,bit part,EQUAL
+sip,notch,squad,EQUAL
+sip,notch,escadrille,EQUAL
+sip,notch,few,EQUAL
+sip,notch,shoestring,EQUAL
+sip,notch,nose,EQUAL
+sip,notch,recess,EQUAL
+sip,notch,circlet,EQUAL
+sip,protoceratops,toucanet,EQUAL
+sip,protoceratops,aegina,EQUAL
+sip,protoceratops,least bittern,EQUAL
+sip,protoceratops,miniature schnauzer,EQUAL
+sip,protoceratops,lemon sole,EQUAL
+sip,protoceratops,appendicle,EQUAL
+sip,protoceratops,baby grand,EQUAL
+sip,protoceratops,brad,EQUAL
+sip,protoceratops,capsule,EQUAL
+sip,protoceratops,dinky,EQUAL
+sip,protoceratops,doodlebug,EQUAL
+sip,protoceratops,field glass,EQUAL
+sip,protoceratops,gripsack,EQUAL
+sip,protoceratops,kitchenette,EQUAL
+sip,protoceratops,knobble,EQUAL
+sip,protoceratops,maisonette,EQUAL
+sip,protoceratops,ringlet,EQUAL
+sip,protoceratops,settee,EQUAL
+sip,protoceratops,stove bolt,EQUAL
+sip,protoceratops,tea cloth,EQUAL
+sip,protoceratops,tessella,EQUAL
+sip,protoceratops,tubule,EQUAL
+sip,protoceratops,lunate bone,EQUAL
+sip,protoceratops,valvule,EQUAL
+sip,protoceratops,manual,EQUAL
+sip,protoceratops,snatch,EQUAL
+sip,protoceratops,bratwurst,EQUAL
+sip,protoceratops,brooklet,EQUAL
+sip,protoceratops,isle,EQUAL
+sip,protoceratops,pond,EQUAL
+sip,protoceratops,rivulet,EQUAL
+sip,protoceratops,starlet,EQUAL
+sip,protoceratops,nutlet,EQUAL
+sip,protoceratops,bracteole,EQUAL
+sip,cell,spherule,EQUAL
+protoceratops,notch,cubbyhole,EQUAL
+protoceratops,notch,slip,EQUAL
+protoceratops,notch,narrow margin,EQUAL
+protoceratops,notch,nodule,EQUAL
+protoceratops,notch,bit part,EQUAL
+protoceratops,notch,squad,EQUAL
+protoceratops,notch,escadrille,EQUAL
+protoceratops,notch,few,EQUAL
+protoceratops,notch,nybble,EQUAL
+protoceratops,notch,shoestring,EQUAL
+protoceratops,notch,nose,EQUAL
+protoceratops,notch,recess,EQUAL
+protoceratops,notch,circlet,EQUAL
+protoceratops,toucanet,least bittern,EQUAL
+protoceratops,toucanet,miniature schnauzer,EQUAL
+protoceratops,toucanet,lemon sole,EQUAL
+protoceratops,appendicle,isle,EQUAL
+protoceratops,baby grand,brad,EQUAL
+protoceratops,baby grand,capsule,EQUAL
+protoceratops,baby grand,dinky,EQUAL
+protoceratops,baby grand,doodlebug,EQUAL
+protoceratops,baby grand,field glass,EQUAL
+protoceratops,baby grand,gripsack,EQUAL
+protoceratops,baby grand,kitchenette,EQUAL
+protoceratops,baby grand,knobble,EQUAL
+protoceratops,baby grand,maisonette,EQUAL
+protoceratops,baby grand,ringlet,EQUAL
+protoceratops,baby grand,settee,EQUAL
+protoceratops,baby grand,stove bolt,EQUAL
+protoceratops,baby grand,tea cloth,EQUAL
+protoceratops,baby grand,tessella,EQUAL
+protoceratops,baby grand,manual,EQUAL
+protoceratops,baby grand,starlet,EQUAL
+protoceratops,baby grand,nutlet,EQUAL
+protoceratops,baby grand,bracteole,EQUAL
+protoceratops,cell,spherule,EQUAL
+protoceratops,tubule,lunate bone,EQUAL
+protoceratops,tubule,tremor,EQUAL
+protoceratops,tubule,bratwurst,EQUAL
+protoceratops,tubule,brooklet,EQUAL
+protoceratops,tubule,pond,EQUAL
+protoceratops,tubule,rivulet,EQUAL
+toucanet,notch,cubbyhole,EQUAL
+toucanet,notch,slip,EQUAL
+toucanet,notch,narrow margin,EQUAL
+toucanet,notch,nodule,EQUAL
+toucanet,notch,bit part,EQUAL
+toucanet,notch,squad,EQUAL
+toucanet,notch,escadrille,EQUAL
+toucanet,notch,few,EQUAL
+toucanet,notch,nybble,EQUAL
+toucanet,notch,shoestring,EQUAL
+toucanet,notch,nose,EQUAL
+toucanet,notch,recess,EQUAL
+toucanet,notch,circlet,EQUAL
+toucanet,protoceratops,miniature schnauzer,EQUAL
+toucanet,protoceratops,lemon sole,EQUAL
+toucanet,appendicle,isle,EQUAL
+toucanet,baby grand,brad,EQUAL
+toucanet,baby grand,capsule,EQUAL
+toucanet,baby grand,dinky,EQUAL
+toucanet,baby grand,doodlebug,EQUAL
+toucanet,baby grand,field glass,EQUAL
+toucanet,baby grand,gripsack,EQUAL
+toucanet,baby grand,kitchenette,EQUAL
+toucanet,baby grand,knobble,EQUAL
+toucanet,baby grand,maisonette,EQUAL
+toucanet,baby grand,ringlet,EQUAL
+toucanet,baby grand,settee,EQUAL
+toucanet,baby grand,stove bolt,EQUAL
+toucanet,baby grand,tea cloth,EQUAL
+toucanet,baby grand,tessella,EQUAL
+toucanet,baby grand,manual,EQUAL
+toucanet,baby grand,starlet,EQUAL
+toucanet,baby grand,nutlet,EQUAL
+toucanet,baby grand,bracteole,EQUAL
+toucanet,cell,spherule,EQUAL
+toucanet,tubule,lunate bone,EQUAL
+toucanet,tubule,tremor,EQUAL
+toucanet,tubule,bratwurst,EQUAL
+toucanet,tubule,brooklet,EQUAL
+toucanet,tubule,pond,EQUAL
+toucanet,tubule,rivulet,EQUAL
+aegina,notch,cubbyhole,EQUAL
+aegina,notch,slip,EQUAL
+aegina,notch,narrow margin,EQUAL
+aegina,notch,nodule,EQUAL
+aegina,notch,bit part,EQUAL
+aegina,notch,squad,EQUAL
+aegina,notch,escadrille,EQUAL
+aegina,notch,few,EQUAL
+aegina,notch,nybble,EQUAL
+aegina,notch,shoestring,EQUAL
+aegina,notch,nose,EQUAL
+aegina,notch,recess,EQUAL
+aegina,notch,circlet,EQUAL
+aegina,protoceratops,toucanet,EQUAL
+aegina,protoceratops,least bittern,EQUAL
+aegina,protoceratops,miniature schnauzer,EQUAL
+aegina,protoceratops,lemon sole,EQUAL
+aegina,appendicle,isle,EQUAL
+aegina,baby grand,brad,EQUAL
+aegina,baby grand,capsule,EQUAL
+aegina,baby grand,dinky,EQUAL
+aegina,baby grand,doodlebug,EQUAL
+aegina,baby grand,field glass,EQUAL
+aegina,baby grand,gripsack,EQUAL
+aegina,baby grand,kitchenette,EQUAL
+aegina,baby grand,knobble,EQUAL
+aegina,baby grand,maisonette,EQUAL
+aegina,baby grand,ringlet,EQUAL
+aegina,baby grand,settee,EQUAL
+aegina,baby grand,stove bolt,EQUAL
+aegina,baby grand,tea cloth,EQUAL
+aegina,baby grand,tessella,EQUAL
+aegina,baby grand,manual,EQUAL
+aegina,baby grand,starlet,EQUAL
+aegina,baby grand,nutlet,EQUAL
+aegina,baby grand,bracteole,EQUAL
+aegina,cell,spherule,EQUAL
+aegina,tubule,lunate bone,EQUAL
+aegina,tubule,tremor,EQUAL
+aegina,tubule,bratwurst,EQUAL
+aegina,tubule,brooklet,EQUAL
+aegina,tubule,pond,EQUAL
+aegina,tubule,rivulet,EQUAL
+least bittern,notch,cubbyhole,EQUAL
+least bittern,notch,slip,EQUAL
+least bittern,notch,narrow margin,EQUAL
+least bittern,notch,nodule,EQUAL
+least bittern,notch,bit part,EQUAL
+least bittern,notch,squad,EQUAL
+least bittern,notch,escadrille,EQUAL
+least bittern,notch,few,EQUAL
+least bittern,notch,nybble,EQUAL
+least bittern,notch,shoestring,EQUAL
+least bittern,notch,nose,EQUAL
+least bittern,notch,recess,EQUAL
+least bittern,notch,circlet,EQUAL
+least bittern,protoceratops,miniature schnauzer,EQUAL
+least bittern,protoceratops,lemon sole,EQUAL
+least bittern,appendicle,isle,EQUAL
+least bittern,baby grand,brad,EQUAL
+least bittern,baby grand,capsule,EQUAL
+least bittern,baby grand,dinky,EQUAL
+least bittern,baby grand,doodlebug,EQUAL
+least bittern,baby grand,field glass,EQUAL
+least bittern,baby grand,gripsack,EQUAL
+least bittern,baby grand,kitchenette,EQUAL
+least bittern,baby grand,knobble,EQUAL
+least bittern,baby grand,maisonette,EQUAL
+least bittern,baby grand,ringlet,EQUAL
+least bittern,baby grand,settee,EQUAL
+least bittern,baby grand,stove bolt,EQUAL
+least bittern,baby grand,tea cloth,EQUAL
+least bittern,baby grand,tessella,EQUAL
+least bittern,baby grand,manual,EQUAL
+least bittern,baby grand,starlet,EQUAL
+least bittern,baby grand,nutlet,EQUAL
+least bittern,baby grand,bracteole,EQUAL
+least bittern,cell,spherule,EQUAL
+least bittern,tubule,lunate bone,EQUAL
+least bittern,tubule,tremor,EQUAL
+least bittern,tubule,bratwurst,EQUAL
+least bittern,tubule,brooklet,EQUAL
+least bittern,tubule,pond,EQUAL
+least bittern,tubule,rivulet,EQUAL
+miniature schnauzer,notch,cubbyhole,EQUAL
+miniature schnauzer,notch,slip,EQUAL
+miniature schnauzer,notch,narrow margin,EQUAL
+miniature schnauzer,notch,nodule,EQUAL
+miniature schnauzer,notch,bit part,EQUAL
+miniature schnauzer,notch,squad,EQUAL
+miniature schnauzer,notch,escadrille,EQUAL
+miniature schnauzer,notch,few,EQUAL
+miniature schnauzer,notch,nybble,EQUAL
+miniature schnauzer,notch,shoestring,EQUAL
+miniature schnauzer,notch,nose,EQUAL
+miniature schnauzer,notch,recess,EQUAL
+miniature schnauzer,notch,circlet,EQUAL
+miniature schnauzer,protoceratops,lemon sole,EQUAL
+miniature schnauzer,appendicle,isle,EQUAL
+miniature schnauzer,baby grand,brad,EQUAL
+miniature schnauzer,baby grand,capsule,EQUAL
+miniature schnauzer,baby grand,dinky,EQUAL
+miniature schnauzer,baby grand,doodlebug,EQUAL
+miniature schnauzer,baby grand,field glass,EQUAL
+miniature schnauzer,baby grand,gripsack,EQUAL
+miniature schnauzer,baby grand,kitchenette,EQUAL
+miniature schnauzer,baby grand,knobble,EQUAL
+miniature schnauzer,baby grand,maisonette,EQUAL
+miniature schnauzer,baby grand,ringlet,EQUAL
+miniature schnauzer,baby grand,settee,EQUAL
+miniature schnauzer,baby grand,stove bolt,EQUAL
+miniature schnauzer,baby grand,tea cloth,EQUAL
+miniature schnauzer,baby grand,tessella,EQUAL
+miniature schnauzer,baby grand,manual,EQUAL
+miniature schnauzer,baby grand,starlet,EQUAL
+miniature schnauzer,baby grand,nutlet,EQUAL
+miniature schnauzer,baby grand,bracteole,EQUAL
+miniature schnauzer,cell,spherule,EQUAL
+miniature schnauzer,tubule,lunate bone,EQUAL
+miniature schnauzer,tubule,tremor,EQUAL
+miniature schnauzer,tubule,bratwurst,EQUAL
+miniature schnauzer,tubule,brooklet,EQUAL
+miniature schnauzer,tubule,pond,EQUAL
+miniature schnauzer,tubule,rivulet,EQUAL
+lemon sole,notch,cubbyhole,EQUAL
+lemon sole,notch,slip,EQUAL
+lemon sole,notch,narrow margin,EQUAL
+lemon sole,notch,nodule,EQUAL
+lemon sole,notch,bit part,EQUAL
+lemon sole,notch,squad,EQUAL
+lemon sole,notch,escadrille,EQUAL
+lemon sole,notch,few,EQUAL
+lemon sole,notch,nybble,EQUAL
+lemon sole,notch,shoestring,EQUAL
+lemon sole,notch,nose,EQUAL
+lemon sole,notch,recess,EQUAL
+lemon sole,notch,circlet,EQUAL
+lemon sole,appendicle,isle,EQUAL
+lemon sole,baby grand,brad,EQUAL
+lemon sole,baby grand,capsule,EQUAL
+lemon sole,baby grand,dinky,EQUAL
+lemon sole,baby grand,doodlebug,EQUAL
+lemon sole,baby grand,field glass,EQUAL
+lemon sole,baby grand,gripsack,EQUAL
+lemon sole,baby grand,kitchenette,EQUAL
+lemon sole,baby grand,knobble,EQUAL
+lemon sole,baby grand,maisonette,EQUAL
+lemon sole,baby grand,ringlet,EQUAL
+lemon sole,baby grand,settee,EQUAL
+lemon sole,baby grand,stove bolt,EQUAL
+lemon sole,baby grand,tea cloth,EQUAL
+lemon sole,baby grand,tessella,EQUAL
+lemon sole,baby grand,manual,EQUAL
+lemon sole,baby grand,starlet,EQUAL
+lemon sole,baby grand,nutlet,EQUAL
+lemon sole,baby grand,bracteole,EQUAL
+lemon sole,cell,spherule,EQUAL
+lemon sole,tubule,lunate bone,EQUAL
+lemon sole,tubule,tremor,EQUAL
+lemon sole,tubule,bratwurst,EQUAL
+lemon sole,tubule,brooklet,EQUAL
+lemon sole,tubule,pond,EQUAL
+lemon sole,tubule,rivulet,EQUAL
+appendicle,notch,cubbyhole,EQUAL
+appendicle,notch,slip,EQUAL
+appendicle,notch,narrow margin,EQUAL
+appendicle,notch,nodule,EQUAL
+appendicle,notch,bit part,EQUAL
+appendicle,notch,squad,EQUAL
+appendicle,notch,escadrille,EQUAL
+appendicle,notch,few,EQUAL
+appendicle,notch,nybble,EQUAL
+appendicle,notch,shoestring,EQUAL
+appendicle,notch,nose,EQUAL
+appendicle,notch,recess,EQUAL
+appendicle,notch,circlet,EQUAL
+appendicle,protoceratops,toucanet,EQUAL
+appendicle,protoceratops,aegina,EQUAL
+appendicle,protoceratops,least bittern,EQUAL
+appendicle,protoceratops,miniature schnauzer,EQUAL
+appendicle,protoceratops,lemon sole,EQUAL
+appendicle,protoceratops,baby grand,EQUAL
+appendicle,protoceratops,brad,EQUAL
+appendicle,protoceratops,capsule,EQUAL
+appendicle,protoceratops,dinky,EQUAL
+appendicle,protoceratops,doodlebug,EQUAL
+appendicle,protoceratops,field glass,EQUAL
+appendicle,protoceratops,gripsack,EQUAL
+appendicle,protoceratops,kitchenette,EQUAL
+appendicle,protoceratops,knobble,EQUAL
+appendicle,protoceratops,maisonette,EQUAL
+appendicle,protoceratops,ringlet,EQUAL
+appendicle,protoceratops,settee,EQUAL
+appendicle,protoceratops,stove bolt,EQUAL
+appendicle,protoceratops,tea cloth,EQUAL
+appendicle,protoceratops,tessella,EQUAL
+appendicle,protoceratops,manual,EQUAL
+appendicle,protoceratops,isle,EQUAL
+appendicle,protoceratops,starlet,EQUAL
+appendicle,protoceratops,nutlet,EQUAL
+appendicle,protoceratops,bracteole,EQUAL
+appendicle,cell,spherule,EQUAL
+appendicle,tubule,lunate bone,EQUAL
+appendicle,tubule,tremor,EQUAL
+appendicle,tubule,bratwurst,EQUAL
+appendicle,tubule,brooklet,EQUAL
+appendicle,tubule,pond,EQUAL
+appendicle,tubule,rivulet,EQUAL
+baby grand,notch,cubbyhole,EQUAL
+baby grand,notch,slip,EQUAL
+baby grand,notch,narrow margin,EQUAL
+baby grand,notch,nodule,EQUAL
+baby grand,notch,bit part,EQUAL
+baby grand,notch,squad,EQUAL
+baby grand,notch,escadrille,EQUAL
+baby grand,notch,few,EQUAL
+baby grand,notch,nybble,EQUAL
+baby grand,notch,shoestring,EQUAL
+baby grand,notch,nose,EQUAL
+baby grand,notch,recess,EQUAL
+baby grand,notch,circlet,EQUAL
+baby grand,protoceratops,toucanet,EQUAL
+baby grand,protoceratops,aegina,EQUAL
+baby grand,protoceratops,least bittern,EQUAL
+baby grand,protoceratops,miniature schnauzer,EQUAL
+baby grand,protoceratops,lemon sole,EQUAL
+baby grand,protoceratops,starlet,EQUAL
+baby grand,protoceratops,nutlet,EQUAL
+baby grand,protoceratops,bracteole,EQUAL
+baby grand,appendicle,isle,EQUAL
+baby grand,brad,field glass,EQUAL
+baby grand,brad,stove bolt,EQUAL
+baby grand,capsule,dinky,EQUAL
+baby grand,capsule,doodlebug,EQUAL
+baby grand,capsule,gripsack,EQUAL
+baby grand,capsule,settee,EQUAL
+baby grand,cell,spherule,EQUAL
+baby grand,kitchenette,knobble,EQUAL
+baby grand,kitchenette,maisonette,EQUAL
+baby grand,kitchenette,ringlet,EQUAL
+baby grand,kitchenette,tea cloth,EQUAL
+baby grand,kitchenette,tessella,EQUAL
+baby grand,kitchenette,manual,EQUAL
+baby grand,tubule,lunate bone,EQUAL
+baby grand,tubule,tremor,EQUAL
+baby grand,tubule,bratwurst,EQUAL
+baby grand,tubule,brooklet,EQUAL
+baby grand,tubule,pond,EQUAL
+baby grand,tubule,rivulet,EQUAL
+brad,notch,cubbyhole,EQUAL
+brad,notch,slip,EQUAL
+brad,notch,narrow margin,EQUAL
+brad,notch,nodule,EQUAL
+brad,notch,bit part,EQUAL
+brad,notch,squad,EQUAL
+brad,notch,escadrille,EQUAL
+brad,notch,few,EQUAL
+brad,notch,nybble,EQUAL
+brad,notch,shoestring,EQUAL
+brad,notch,nose,EQUAL
+brad,notch,recess,EQUAL
+brad,notch,circlet,EQUAL
+brad,protoceratops,starlet,EQUAL
+brad,protoceratops,nutlet,EQUAL
+brad,protoceratops,bracteole,EQUAL
+brad,appendicle,isle,EQUAL
+brad,baby grand,field glass,EQUAL
+brad,capsule,dinky,EQUAL
+brad,capsule,doodlebug,EQUAL
+brad,capsule,gripsack,EQUAL
+brad,capsule,settee,EQUAL
+brad,cell,spherule,EQUAL
+brad,kitchenette,knobble,EQUAL
+brad,kitchenette,maisonette,EQUAL
+brad,kitchenette,ringlet,EQUAL
+brad,kitchenette,tea cloth,EQUAL
+brad,kitchenette,tessella,EQUAL
+brad,kitchenette,manual,EQUAL
+brad,tubule,lunate bone,EQUAL
+brad,tubule,tremor,EQUAL
+brad,tubule,bratwurst,EQUAL
+brad,tubule,brooklet,EQUAL
+brad,tubule,pond,EQUAL
+brad,tubule,rivulet,EQUAL
+capsule,notch,cubbyhole,EQUAL
+capsule,notch,slip,EQUAL
+capsule,notch,narrow margin,EQUAL
+capsule,notch,nodule,EQUAL
+capsule,notch,bit part,EQUAL
+capsule,notch,squad,EQUAL
+capsule,notch,escadrille,EQUAL
+capsule,notch,few,EQUAL
+capsule,notch,nybble,EQUAL
+capsule,notch,shoestring,EQUAL
+capsule,notch,nose,EQUAL
+capsule,notch,recess,EQUAL
+capsule,notch,circlet,EQUAL
+capsule,protoceratops,starlet,EQUAL
+capsule,protoceratops,nutlet,EQUAL
+capsule,protoceratops,bracteole,EQUAL
+capsule,appendicle,isle,EQUAL
+capsule,baby grand,brad,EQUAL
+capsule,baby grand,dinky,EQUAL
+capsule,baby grand,doodlebug,EQUAL
+capsule,baby grand,field glass,EQUAL
+capsule,baby grand,settee,EQUAL
+capsule,baby grand,stove bolt,EQUAL
+capsule,cell,spherule,EQUAL
+capsule,kitchenette,knobble,EQUAL
+capsule,kitchenette,maisonette,EQUAL
+capsule,kitchenette,ringlet,EQUAL
+capsule,kitchenette,tea cloth,EQUAL
+capsule,kitchenette,tessella,EQUAL
+capsule,kitchenette,manual,EQUAL
+capsule,tubule,lunate bone,EQUAL
+capsule,tubule,tremor,EQUAL
+capsule,tubule,bratwurst,EQUAL
+capsule,tubule,brooklet,EQUAL
+capsule,tubule,pond,EQUAL
+capsule,tubule,rivulet,EQUAL
+cell,notch,slip,EQUAL
+cell,notch,nodule,EQUAL
+cell,notch,bit part,EQUAL
+cell,notch,squad,EQUAL
+cell,notch,escadrille,EQUAL
+cell,notch,few,EQUAL
+cell,notch,nybble,EQUAL
+cell,notch,shoestring,EQUAL
+cell,notch,nose,EQUAL
+cell,protoceratops,toucanet,EQUAL
+cell,protoceratops,aegina,EQUAL
+cell,protoceratops,least bittern,EQUAL
+cell,protoceratops,miniature schnauzer,EQUAL
+cell,protoceratops,lemon sole,EQUAL
+cell,protoceratops,starlet,EQUAL
+cell,protoceratops,nutlet,EQUAL
+cell,protoceratops,bracteole,EQUAL
+cell,appendicle,isle,EQUAL
+cell,baby grand,brad,EQUAL
+cell,baby grand,capsule,EQUAL
+cell,baby grand,dinky,EQUAL
+cell,baby grand,doodlebug,EQUAL
+cell,baby grand,field glass,EQUAL
+cell,baby grand,gripsack,EQUAL
+cell,baby grand,ringlet,EQUAL
+cell,baby grand,settee,EQUAL
+cell,baby grand,stove bolt,EQUAL
+cell,baby grand,tea cloth,EQUAL
+cell,baby grand,tessella,EQUAL
+cell,baby grand,valvule,EQUAL
+cell,baby grand,manual,EQUAL
+cell,knobble,maisonette,EQUAL
+cell,tubule,lunate bone,EQUAL
+cell,tubule,snatch,EQUAL
+cell,tubule,tremor,EQUAL
+cell,tubule,bratwurst,EQUAL
+cell,tubule,brooklet,EQUAL
+cell,tubule,pond,EQUAL
+cell,tubule,rivulet,EQUAL
+cell,recess,circlet,EQUAL
+cubbyhole,notch,slip,EQUAL
+cubbyhole,notch,nodule,EQUAL
+cubbyhole,notch,bit part,EQUAL
+cubbyhole,notch,squad,EQUAL
+cubbyhole,notch,escadrille,EQUAL
+cubbyhole,notch,few,EQUAL
+cubbyhole,notch,nybble,EQUAL
+cubbyhole,notch,shoestring,EQUAL
+cubbyhole,protoceratops,dinky,EQUAL
+cubbyhole,protoceratops,doodlebug,EQUAL
+cubbyhole,protoceratops,field glass,EQUAL
+cubbyhole,protoceratops,gripsack,EQUAL
+cubbyhole,protoceratops,kitchenette,EQUAL
+cubbyhole,protoceratops,knobble,EQUAL
+cubbyhole,protoceratops,maisonette,EQUAL
+cubbyhole,protoceratops,ringlet,EQUAL
+cubbyhole,protoceratops,settee,EQUAL
+cubbyhole,protoceratops,stove bolt,EQUAL
+cubbyhole,protoceratops,tea cloth,EQUAL
+cubbyhole,protoceratops,tessella,EQUAL
+cubbyhole,protoceratops,tubule,EQUAL
+cubbyhole,protoceratops,lunate bone,EQUAL
+cubbyhole,protoceratops,valvule,EQUAL
+cubbyhole,protoceratops,manual,EQUAL
+cubbyhole,protoceratops,snatch,EQUAL
+cubbyhole,protoceratops,tremor,EQUAL
+cubbyhole,protoceratops,bratwurst,EQUAL
+cubbyhole,protoceratops,brooklet,EQUAL
+cubbyhole,protoceratops,isle,EQUAL
+cubbyhole,protoceratops,pond,EQUAL
+cubbyhole,protoceratops,rivulet,EQUAL
+cubbyhole,protoceratops,starlet,EQUAL
+cubbyhole,protoceratops,nutlet,EQUAL
+cubbyhole,protoceratops,bracteole,EQUAL
+cubbyhole,recess,circlet,EQUAL
+dinky,notch,slip,EQUAL
+dinky,notch,narrow margin,EQUAL
+dinky,notch,nodule,EQUAL
+dinky,notch,bit part,EQUAL
+dinky,notch,squad,EQUAL
+dinky,notch,escadrille,EQUAL
+dinky,notch,few,EQUAL
+dinky,notch,nybble,EQUAL
+dinky,notch,shoestring,EQUAL
+dinky,notch,nose,EQUAL
+dinky,notch,recess,EQUAL
+dinky,notch,circlet,EQUAL
+dinky,protoceratops,starlet,EQUAL
+dinky,protoceratops,nutlet,EQUAL
+dinky,protoceratops,bracteole,EQUAL
+dinky,appendicle,isle,EQUAL
+dinky,baby grand,field glass,EQUAL
+dinky,baby grand,gripsack,EQUAL
+dinky,baby grand,settee,EQUAL
+dinky,baby grand,stove bolt,EQUAL
+dinky,cell,spherule,EQUAL
+dinky,kitchenette,knobble,EQUAL
+dinky,kitchenette,maisonette,EQUAL
+dinky,kitchenette,ringlet,EQUAL
+dinky,kitchenette,tea cloth,EQUAL
+dinky,kitchenette,tessella,EQUAL
+dinky,kitchenette,manual,EQUAL
+dinky,tubule,lunate bone,EQUAL
+dinky,tubule,tremor,EQUAL
+dinky,tubule,bratwurst,EQUAL
+dinky,tubule,brooklet,EQUAL
+dinky,tubule,pond,EQUAL
+dinky,tubule,rivulet,EQUAL
+doodlebug,notch,slip,EQUAL
+doodlebug,notch,narrow margin,EQUAL
+doodlebug,notch,nodule,EQUAL
+doodlebug,notch,bit part,EQUAL
+doodlebug,notch,squad,EQUAL
+doodlebug,notch,escadrille,EQUAL
+doodlebug,notch,few,EQUAL
+doodlebug,notch,nybble,EQUAL
+doodlebug,notch,shoestring,EQUAL
+doodlebug,notch,nose,EQUAL
+doodlebug,notch,recess,EQUAL
+doodlebug,notch,circlet,EQUAL
+doodlebug,protoceratops,starlet,EQUAL
+doodlebug,protoceratops,nutlet,EQUAL
+doodlebug,protoceratops,bracteole,EQUAL
+doodlebug,appendicle,isle,EQUAL
+doodlebug,baby grand,field glass,EQUAL
+doodlebug,baby grand,gripsack,EQUAL
+doodlebug,baby grand,settee,EQUAL
+doodlebug,baby grand,stove bolt,EQUAL
+doodlebug,cell,spherule,EQUAL
+doodlebug,kitchenette,knobble,EQUAL
+doodlebug,kitchenette,maisonette,EQUAL
+doodlebug,kitchenette,ringlet,EQUAL
+doodlebug,kitchenette,tea cloth,EQUAL
+doodlebug,kitchenette,tessella,EQUAL
+doodlebug,kitchenette,manual,EQUAL
+doodlebug,tubule,lunate bone,EQUAL
+doodlebug,tubule,tremor,EQUAL
+doodlebug,tubule,bratwurst,EQUAL
+doodlebug,tubule,brooklet,EQUAL
+doodlebug,tubule,pond,EQUAL
+doodlebug,tubule,rivulet,EQUAL
+field glass,notch,slip,EQUAL
+field glass,notch,narrow margin,EQUAL
+field glass,notch,nodule,EQUAL
+field glass,notch,bit part,EQUAL
+field glass,notch,squad,EQUAL
+field glass,notch,escadrille,EQUAL
+field glass,notch,few,EQUAL
+field glass,notch,nybble,EQUAL
+field glass,notch,shoestring,EQUAL
+field glass,notch,nose,EQUAL
+field glass,notch,recess,EQUAL
+field glass,notch,circlet,EQUAL
+field glass,protoceratops,starlet,EQUAL
+field glass,protoceratops,nutlet,EQUAL
+field glass,protoceratops,bracteole,EQUAL
+field glass,appendicle,isle,EQUAL
+field glass,baby grand,stove bolt,EQUAL
+field glass,capsule,gripsack,EQUAL
+field glass,capsule,settee,EQUAL
+field glass,cell,spherule,EQUAL
+field glass,kitchenette,knobble,EQUAL
+field glass,kitchenette,maisonette,EQUAL
+field glass,kitchenette,ringlet,EQUAL
+field glass,kitchenette,tea cloth,EQUAL
+field glass,kitchenette,tessella,EQUAL
+field glass,kitchenette,manual,EQUAL
+field glass,tubule,lunate bone,EQUAL
+field glass,tubule,tremor,EQUAL
+field glass,tubule,bratwurst,EQUAL
+field glass,tubule,brooklet,EQUAL
+field glass,tubule,pond,EQUAL
+field glass,tubule,rivulet,EQUAL
+gripsack,notch,slip,EQUAL
+gripsack,notch,narrow margin,EQUAL
+gripsack,notch,nodule,EQUAL
+gripsack,notch,bit part,EQUAL
+gripsack,notch,squad,EQUAL
+gripsack,notch,escadrille,EQUAL
+gripsack,notch,few,EQUAL
+gripsack,notch,nybble,EQUAL
+gripsack,notch,shoestring,EQUAL
+gripsack,notch,nose,EQUAL
+gripsack,notch,recess,EQUAL
+gripsack,notch,circlet,EQUAL
+gripsack,protoceratops,starlet,EQUAL
+gripsack,protoceratops,nutlet,EQUAL
+gripsack,protoceratops,bracteole,EQUAL
+gripsack,appendicle,isle,EQUAL
+gripsack,baby grand,settee,EQUAL
+gripsack,baby grand,stove bolt,EQUAL
+gripsack,cell,spherule,EQUAL
+gripsack,kitchenette,knobble,EQUAL
+gripsack,kitchenette,maisonette,EQUAL
+gripsack,kitchenette,ringlet,EQUAL
+gripsack,kitchenette,tea cloth,EQUAL
+gripsack,kitchenette,tessella,EQUAL
+gripsack,kitchenette,manual,EQUAL
+gripsack,tubule,lunate bone,EQUAL
+gripsack,tubule,tremor,EQUAL
+gripsack,tubule,bratwurst,EQUAL
+gripsack,tubule,brooklet,EQUAL
+gripsack,tubule,pond,EQUAL
+gripsack,tubule,rivulet,EQUAL
+kitchenette,notch,slip,EQUAL
+kitchenette,notch,narrow margin,EQUAL
+kitchenette,notch,nodule,EQUAL
+kitchenette,notch,bit part,EQUAL
+kitchenette,notch,squad,EQUAL
+kitchenette,notch,escadrille,EQUAL
+kitchenette,notch,few,EQUAL
+kitchenette,notch,nybble,EQUAL
+kitchenette,notch,shoestring,EQUAL
+kitchenette,notch,nose,EQUAL
+kitchenette,notch,recess,EQUAL
+kitchenette,notch,circlet,EQUAL
+kitchenette,protoceratops,starlet,EQUAL
+kitchenette,protoceratops,nutlet,EQUAL
+kitchenette,protoceratops,bracteole,EQUAL
+kitchenette,appendicle,isle,EQUAL
+kitchenette,baby grand,brad,EQUAL
+kitchenette,baby grand,capsule,EQUAL
+kitchenette,baby grand,dinky,EQUAL
+kitchenette,baby grand,doodlebug,EQUAL
+kitchenette,baby grand,field glass,EQUAL
+kitchenette,baby grand,gripsack,EQUAL
+kitchenette,baby grand,ringlet,EQUAL
+kitchenette,baby grand,settee,EQUAL
+kitchenette,baby grand,stove bolt,EQUAL
+kitchenette,baby grand,tea cloth,EQUAL
+kitchenette,baby grand,tessella,EQUAL
+kitchenette,baby grand,manual,EQUAL
+kitchenette,knobble,maisonette,EQUAL
+kitchenette,tubule,lunate bone,EQUAL
+kitchenette,tubule,tremor,EQUAL
+kitchenette,tubule,bratwurst,EQUAL
+kitchenette,tubule,brooklet,EQUAL
+kitchenette,tubule,pond,EQUAL
+kitchenette,tubule,rivulet,EQUAL
+knobble,notch,slip,EQUAL
+knobble,notch,narrow margin,EQUAL
+knobble,notch,nodule,EQUAL
+knobble,notch,bit part,EQUAL
+knobble,notch,squad,EQUAL
+knobble,notch,escadrille,EQUAL
+knobble,notch,few,EQUAL
+knobble,notch,nybble,EQUAL
+knobble,notch,shoestring,EQUAL
+knobble,notch,nose,EQUAL
+knobble,notch,recess,EQUAL
+knobble,notch,circlet,EQUAL
+knobble,protoceratops,starlet,EQUAL
+knobble,protoceratops,nutlet,EQUAL
+knobble,protoceratops,bracteole,EQUAL
+knobble,appendicle,isle,EQUAL
+knobble,baby grand,ringlet,EQUAL
+knobble,baby grand,settee,EQUAL
+knobble,baby grand,stove bolt,EQUAL
+knobble,baby grand,tea cloth,EQUAL
+knobble,baby grand,tessella,EQUAL
+knobble,baby grand,manual,EQUAL
+knobble,kitchenette,maisonette,EQUAL
+knobble,tubule,lunate bone,EQUAL
+knobble,tubule,tremor,EQUAL
+knobble,tubule,bratwurst,EQUAL
+knobble,tubule,brooklet,EQUAL
+knobble,tubule,pond,EQUAL
+knobble,tubule,rivulet,EQUAL
+maisonette,notch,slip,EQUAL
+maisonette,notch,narrow margin,EQUAL
+maisonette,notch,nodule,EQUAL
+maisonette,notch,bit part,EQUAL
+maisonette,notch,squad,EQUAL
+maisonette,notch,escadrille,EQUAL
+maisonette,notch,few,EQUAL
+maisonette,notch,nybble,EQUAL
+maisonette,notch,shoestring,EQUAL
+maisonette,notch,nose,EQUAL
+maisonette,notch,recess,EQUAL
+maisonette,notch,circlet,EQUAL
+maisonette,protoceratops,starlet,EQUAL
+maisonette,protoceratops,nutlet,EQUAL
+maisonette,protoceratops,bracteole,EQUAL
+maisonette,appendicle,isle,EQUAL
+maisonette,baby grand,ringlet,EQUAL
+maisonette,baby grand,settee,EQUAL
+maisonette,baby grand,stove bolt,EQUAL
+maisonette,baby grand,tea cloth,EQUAL
+maisonette,baby grand,tessella,EQUAL
+maisonette,baby grand,manual,EQUAL
+maisonette,tubule,lunate bone,EQUAL
+maisonette,tubule,tremor,EQUAL
+maisonette,tubule,bratwurst,EQUAL
+maisonette,tubule,brooklet,EQUAL
+maisonette,tubule,pond,EQUAL
+maisonette,tubule,rivulet,EQUAL
+ringlet,notch,slip,EQUAL
+ringlet,notch,narrow margin,EQUAL
+ringlet,notch,nodule,EQUAL
+ringlet,notch,bit part,EQUAL
+ringlet,notch,squad,EQUAL
+ringlet,notch,escadrille,EQUAL
+ringlet,notch,few,EQUAL
+ringlet,notch,nybble,EQUAL
+ringlet,notch,shoestring,EQUAL
+ringlet,notch,nose,EQUAL
+ringlet,notch,recess,EQUAL
+ringlet,notch,circlet,EQUAL
+ringlet,protoceratops,starlet,EQUAL
+ringlet,protoceratops,nutlet,EQUAL
+ringlet,protoceratops,bracteole,EQUAL
+ringlet,appendicle,isle,EQUAL
+ringlet,baby grand,settee,EQUAL
+ringlet,baby grand,stove bolt,EQUAL
+ringlet,baby grand,tea cloth,EQUAL
+ringlet,baby grand,tessella,EQUAL
+ringlet,baby grand,manual,EQUAL
+ringlet,cell,spherule,EQUAL
+ringlet,tubule,lunate bone,EQUAL
+ringlet,tubule,tremor,EQUAL
+ringlet,tubule,bratwurst,EQUAL
+ringlet,tubule,brooklet,EQUAL
+ringlet,tubule,pond,EQUAL
+ringlet,tubule,rivulet,EQUAL
+settee,notch,slip,EQUAL
+settee,notch,narrow margin,EQUAL
+settee,notch,nodule,EQUAL
+settee,notch,bit part,EQUAL
+settee,notch,squad,EQUAL
+settee,notch,escadrille,EQUAL
+settee,notch,few,EQUAL
+settee,notch,nybble,EQUAL
+settee,notch,shoestring,EQUAL
+settee,notch,nose,EQUAL
+settee,notch,recess,EQUAL
+settee,notch,circlet,EQUAL
+settee,protoceratops,starlet,EQUAL
+settee,protoceratops,nutlet,EQUAL
+settee,protoceratops,bracteole,EQUAL
+settee,appendicle,isle,EQUAL
+settee,baby grand,stove bolt,EQUAL
+settee,cell,spherule,EQUAL
+settee,kitchenette,tea cloth,EQUAL
+settee,kitchenette,tessella,EQUAL
+settee,kitchenette,manual,EQUAL
+settee,tubule,lunate bone,EQUAL
+settee,tubule,tremor,EQUAL
+settee,tubule,bratwurst,EQUAL
+settee,tubule,brooklet,EQUAL
+settee,tubule,pond,EQUAL
+settee,tubule,rivulet,EQUAL
+slip,notch,narrow margin,EQUAL
+slip,notch,bit part,EQUAL
+slip,notch,squad,EQUAL
+slip,notch,escadrille,EQUAL
+slip,notch,few,EQUAL
+slip,notch,nybble,EQUAL
+slip,notch,nose,EQUAL
+slip,notch,recess,EQUAL
+slip,notch,circlet,EQUAL
+slip,protoceratops,stove bolt,EQUAL
+slip,protoceratops,tea cloth,EQUAL
+slip,protoceratops,tessella,EQUAL
+slip,protoceratops,tubule,EQUAL
+slip,protoceratops,lunate bone,EQUAL
+slip,protoceratops,valvule,EQUAL
+slip,protoceratops,manual,EQUAL
+slip,protoceratops,snatch,EQUAL
+slip,protoceratops,tremor,EQUAL
+slip,protoceratops,bratwurst,EQUAL
+slip,protoceratops,brooklet,EQUAL
+slip,protoceratops,isle,EQUAL
+slip,protoceratops,pond,EQUAL
+slip,protoceratops,rivulet,EQUAL
+slip,protoceratops,starlet,EQUAL
+slip,protoceratops,nutlet,EQUAL
+slip,protoceratops,bracteole,EQUAL
+slip,cell,spherule,EQUAL
+stove bolt,notch,narrow margin,EQUAL
+stove bolt,notch,nodule,EQUAL
+stove bolt,notch,bit part,EQUAL
+stove bolt,notch,squad,EQUAL
+stove bolt,notch,escadrille,EQUAL
+stove bolt,notch,few,EQUAL
+stove bolt,notch,nybble,EQUAL
+stove bolt,notch,shoestring,EQUAL
+stove bolt,notch,nose,EQUAL
+stove bolt,notch,recess,EQUAL
+stove bolt,notch,circlet,EQUAL
+stove bolt,protoceratops,starlet,EQUAL
+stove bolt,protoceratops,nutlet,EQUAL
+stove bolt,protoceratops,bracteole,EQUAL
+stove bolt,appendicle,isle,EQUAL
+stove bolt,cell,spherule,EQUAL
+stove bolt,kitchenette,tea cloth,EQUAL
+stove bolt,kitchenette,tessella,EQUAL
+stove bolt,kitchenette,manual,EQUAL
+stove bolt,tubule,lunate bone,EQUAL
+stove bolt,tubule,tremor,EQUAL
+stove bolt,tubule,bratwurst,EQUAL
+stove bolt,tubule,brooklet,EQUAL
+stove bolt,tubule,pond,EQUAL
+stove bolt,tubule,rivulet,EQUAL
+tea cloth,notch,narrow margin,EQUAL
+tea cloth,notch,nodule,EQUAL
+tea cloth,notch,bit part,EQUAL
+tea cloth,notch,squad,EQUAL
+tea cloth,notch,escadrille,EQUAL
+tea cloth,notch,few,EQUAL
+tea cloth,notch,nybble,EQUAL
+tea cloth,notch,shoestring,EQUAL
+tea cloth,notch,nose,EQUAL
+tea cloth,notch,recess,EQUAL
+tea cloth,notch,circlet,EQUAL
+tea cloth,protoceratops,starlet,EQUAL
+tea cloth,protoceratops,nutlet,EQUAL
+tea cloth,protoceratops,bracteole,EQUAL
+tea cloth,appendicle,isle,EQUAL
+tea cloth,baby grand,tessella,EQUAL
+tea cloth,baby grand,manual,EQUAL
+tea cloth,cell,spherule,EQUAL
+tea cloth,tubule,lunate bone,EQUAL
+tea cloth,tubule,tremor,EQUAL
+tea cloth,tubule,bratwurst,EQUAL
+tea cloth,tubule,brooklet,EQUAL
+tea cloth,tubule,pond,EQUAL
+tea cloth,tubule,rivulet,EQUAL
+tessella,notch,narrow margin,EQUAL
+tessella,notch,nodule,EQUAL
+tessella,notch,bit part,EQUAL
+tessella,notch,squad,EQUAL
+tessella,notch,escadrille,EQUAL
+tessella,notch,few,EQUAL
+tessella,notch,nybble,EQUAL
+tessella,notch,shoestring,EQUAL
+tessella,notch,nose,EQUAL
+tessella,notch,recess,EQUAL
+tessella,notch,circlet,EQUAL
+tessella,protoceratops,starlet,EQUAL
+tessella,protoceratops,nutlet,EQUAL
+tessella,protoceratops,bracteole,EQUAL
+tessella,appendicle,isle,EQUAL
+tessella,baby grand,manual,EQUAL
+tessella,cell,spherule,EQUAL
+tessella,tubule,lunate bone,EQUAL
+tessella,tubule,tremor,EQUAL
+tessella,tubule,bratwurst,EQUAL
+tessella,tubule,brooklet,EQUAL
+tessella,tubule,pond,EQUAL
+tessella,tubule,rivulet,EQUAL
+narrow margin,notch,nodule,EQUAL
+narrow margin,notch,bit part,EQUAL
+narrow margin,notch,squad,EQUAL
+narrow margin,notch,escadrille,EQUAL
+narrow margin,notch,few,EQUAL
+narrow margin,notch,nybble,EQUAL
+narrow margin,notch,shoestring,EQUAL
+narrow margin,protoceratops,tubule,EQUAL
+narrow margin,protoceratops,lunate bone,EQUAL
+narrow margin,protoceratops,valvule,EQUAL
+narrow margin,protoceratops,manual,EQUAL
+narrow margin,protoceratops,snatch,EQUAL
+narrow margin,protoceratops,tremor,EQUAL
+narrow margin,protoceratops,bratwurst,EQUAL
+narrow margin,protoceratops,brooklet,EQUAL
+narrow margin,protoceratops,isle,EQUAL
+narrow margin,protoceratops,pond,EQUAL
+narrow margin,protoceratops,rivulet,EQUAL
+narrow margin,protoceratops,starlet,EQUAL
+narrow margin,protoceratops,nutlet,EQUAL
+narrow margin,protoceratops,bracteole,EQUAL
+narrow margin,cell,spherule,EQUAL
+narrow margin,cubbyhole,recess,EQUAL
+narrow margin,cubbyhole,circlet,EQUAL
+tubule,notch,nodule,EQUAL
+tubule,notch,bit part,EQUAL
+tubule,notch,squad,EQUAL
+tubule,notch,escadrille,EQUAL
+tubule,notch,few,EQUAL
+tubule,notch,nybble,EQUAL
+tubule,notch,shoestring,EQUAL
+tubule,notch,nose,EQUAL
+tubule,notch,recess,EQUAL
+tubule,notch,circlet,EQUAL
+tubule,protoceratops,toucanet,EQUAL
+tubule,protoceratops,aegina,EQUAL
+tubule,protoceratops,least bittern,EQUAL
+tubule,protoceratops,miniature schnauzer,EQUAL
+tubule,protoceratops,lemon sole,EQUAL
+tubule,protoceratops,appendicle,EQUAL
+tubule,protoceratops,baby grand,EQUAL
+tubule,protoceratops,brad,EQUAL
+tubule,protoceratops,capsule,EQUAL
+tubule,protoceratops,dinky,EQUAL
+tubule,protoceratops,doodlebug,EQUAL
+tubule,protoceratops,field glass,EQUAL
+tubule,protoceratops,gripsack,EQUAL
+tubule,protoceratops,kitchenette,EQUAL
+tubule,protoceratops,knobble,EQUAL
+tubule,protoceratops,maisonette,EQUAL
+tubule,protoceratops,ringlet,EQUAL
+tubule,protoceratops,settee,EQUAL
+tubule,protoceratops,stove bolt,EQUAL
+tubule,protoceratops,tea cloth,EQUAL
+tubule,protoceratops,tessella,EQUAL
+tubule,protoceratops,manual,EQUAL
+tubule,protoceratops,tremor,EQUAL
+tubule,protoceratops,bratwurst,EQUAL
+tubule,protoceratops,isle,EQUAL
+tubule,protoceratops,starlet,EQUAL
+tubule,protoceratops,nutlet,EQUAL
+tubule,protoceratops,bracteole,EQUAL
+tubule,cell,spherule,EQUAL
+tubule,brooklet,pond,EQUAL
+tubule,brooklet,rivulet,EQUAL
+nodule,notch,bit part,EQUAL
+nodule,notch,squad,EQUAL
+nodule,notch,escadrille,EQUAL
+nodule,notch,few,EQUAL
+nodule,notch,nybble,EQUAL
+nodule,notch,nose,EQUAL
+nodule,notch,recess,EQUAL
+nodule,notch,circlet,EQUAL
+nodule,protoceratops,lunate bone,EQUAL
+nodule,protoceratops,valvule,EQUAL
+nodule,protoceratops,manual,EQUAL
+nodule,protoceratops,snatch,EQUAL
+nodule,protoceratops,tremor,EQUAL
+nodule,protoceratops,bratwurst,EQUAL
+nodule,protoceratops,brooklet,EQUAL
+nodule,protoceratops,isle,EQUAL
+nodule,protoceratops,pond,EQUAL
+nodule,protoceratops,rivulet,EQUAL
+nodule,protoceratops,starlet,EQUAL
+nodule,protoceratops,nutlet,EQUAL
+nodule,protoceratops,bracteole,EQUAL
+nodule,cell,spherule,EQUAL
+lunate bone,notch,bit part,EQUAL
+lunate bone,notch,squad,EQUAL
+lunate bone,notch,escadrille,EQUAL
+lunate bone,notch,few,EQUAL
+lunate bone,notch,nybble,EQUAL
+lunate bone,notch,shoestring,EQUAL
+lunate bone,notch,nose,EQUAL
+lunate bone,notch,recess,EQUAL
+lunate bone,notch,circlet,EQUAL
+lunate bone,protoceratops,manual,EQUAL
+lunate bone,protoceratops,tremor,EQUAL
+lunate bone,protoceratops,bratwurst,EQUAL
+lunate bone,protoceratops,isle,EQUAL
+lunate bone,protoceratops,starlet,EQUAL
+lunate bone,protoceratops,nutlet,EQUAL
+lunate bone,protoceratops,bracteole,EQUAL
+lunate bone,cell,spherule,EQUAL
+lunate bone,brooklet,pond,EQUAL
+lunate bone,brooklet,rivulet,EQUAL
+valvule,notch,bit part,EQUAL
+valvule,notch,squad,EQUAL
+valvule,notch,escadrille,EQUAL
+valvule,notch,few,EQUAL
+valvule,notch,nybble,EQUAL
+valvule,notch,shoestring,EQUAL
+valvule,notch,nose,EQUAL
+valvule,notch,recess,EQUAL
+valvule,notch,circlet,EQUAL
+valvule,protoceratops,toucanet,EQUAL
+valvule,protoceratops,aegina,EQUAL
+valvule,protoceratops,least bittern,EQUAL
+valvule,protoceratops,miniature schnauzer,EQUAL
+valvule,protoceratops,lemon sole,EQUAL
+valvule,protoceratops,starlet,EQUAL
+valvule,protoceratops,nutlet,EQUAL
+valvule,protoceratops,bracteole,EQUAL
+valvule,appendicle,isle,EQUAL
+valvule,baby grand,brad,EQUAL
+valvule,baby grand,field glass,EQUAL
+valvule,baby grand,stove bolt,EQUAL
+valvule,capsule,dinky,EQUAL
+valvule,capsule,doodlebug,EQUAL
+valvule,capsule,gripsack,EQUAL
+valvule,capsule,settee,EQUAL
+valvule,cell,spherule,EQUAL
+valvule,kitchenette,knobble,EQUAL
+valvule,kitchenette,maisonette,EQUAL
+valvule,kitchenette,ringlet,EQUAL
+valvule,kitchenette,tea cloth,EQUAL
+valvule,kitchenette,tessella,EQUAL
+valvule,kitchenette,manual,EQUAL
+valvule,snatch,tremor,EQUAL
+valvule,snatch,bratwurst,EQUAL
+valvule,brooklet,pond,EQUAL
+valvule,brooklet,rivulet,EQUAL
+bit part,notch,squad,EQUAL
+bit part,notch,escadrille,EQUAL
+bit part,notch,few,EQUAL
+bit part,notch,nybble,EQUAL
+bit part,notch,shoestring,EQUAL
+bit part,notch,nose,EQUAL
+bit part,notch,recess,EQUAL
+bit part,notch,circlet,EQUAL
+bit part,protoceratops,manual,EQUAL
+bit part,protoceratops,snatch,EQUAL
+bit part,protoceratops,tremor,EQUAL
+bit part,protoceratops,bratwurst,EQUAL
+bit part,protoceratops,brooklet,EQUAL
+bit part,protoceratops,isle,EQUAL
+bit part,protoceratops,pond,EQUAL
+bit part,protoceratops,rivulet,EQUAL
+bit part,protoceratops,starlet,EQUAL
+bit part,protoceratops,nutlet,EQUAL
+bit part,protoceratops,bracteole,EQUAL
+bit part,cell,spherule,EQUAL
+manual,notch,squad,EQUAL
+manual,notch,escadrille,EQUAL
+manual,notch,few,EQUAL
+manual,notch,nybble,EQUAL
+manual,notch,shoestring,EQUAL
+manual,notch,nose,EQUAL
+manual,notch,recess,EQUAL
+manual,notch,circlet,EQUAL
+manual,protoceratops,starlet,EQUAL
+manual,protoceratops,nutlet,EQUAL
+manual,protoceratops,bracteole,EQUAL
+manual,appendicle,isle,EQUAL
+manual,cell,spherule,EQUAL
+manual,tubule,tremor,EQUAL
+manual,tubule,bratwurst,EQUAL
+manual,tubule,brooklet,EQUAL
+manual,tubule,pond,EQUAL
+manual,tubule,rivulet,EQUAL
+snatch,notch,squad,EQUAL
+snatch,notch,escadrille,EQUAL
+snatch,notch,few,EQUAL
+snatch,notch,nybble,EQUAL
+snatch,notch,shoestring,EQUAL
+snatch,notch,nose,EQUAL
+snatch,notch,recess,EQUAL
+snatch,notch,circlet,EQUAL
+snatch,protoceratops,toucanet,EQUAL
+snatch,protoceratops,aegina,EQUAL
+snatch,protoceratops,least bittern,EQUAL
+snatch,protoceratops,miniature schnauzer,EQUAL
+snatch,protoceratops,lemon sole,EQUAL
+snatch,protoceratops,starlet,EQUAL
+snatch,protoceratops,nutlet,EQUAL
+snatch,protoceratops,bracteole,EQUAL
+snatch,appendicle,isle,EQUAL
+snatch,baby grand,brad,EQUAL
+snatch,baby grand,capsule,EQUAL
+snatch,baby grand,dinky,EQUAL
+snatch,baby grand,doodlebug,EQUAL
+snatch,baby grand,field glass,EQUAL
+snatch,baby grand,gripsack,EQUAL
+snatch,baby grand,kitchenette,EQUAL
+snatch,baby grand,knobble,EQUAL
+snatch,baby grand,maisonette,EQUAL
+snatch,baby grand,ringlet,EQUAL
+snatch,baby grand,settee,EQUAL
+snatch,baby grand,stove bolt,EQUAL
+snatch,baby grand,tea cloth,EQUAL
+snatch,baby grand,tessella,EQUAL
+snatch,cell,spherule,EQUAL
+snatch,tubule,lunate bone,EQUAL
+snatch,valvule,tremor,EQUAL
+snatch,valvule,bratwurst,EQUAL
+snatch,brooklet,pond,EQUAL
+snatch,brooklet,rivulet,EQUAL
+tremor,notch,squad,EQUAL
+tremor,notch,escadrille,EQUAL
+tremor,notch,few,EQUAL
+tremor,notch,nybble,EQUAL
+tremor,notch,shoestring,EQUAL
+tremor,notch,nose,EQUAL
+tremor,notch,recess,EQUAL
+tremor,notch,circlet,EQUAL
+tremor,protoceratops,valvule,EQUAL
+tremor,protoceratops,bratwurst,EQUAL
+tremor,protoceratops,brooklet,EQUAL
+tremor,protoceratops,isle,EQUAL
+tremor,protoceratops,pond,EQUAL
+tremor,protoceratops,rivulet,EQUAL
+tremor,protoceratops,starlet,EQUAL
+tremor,protoceratops,nutlet,EQUAL
+tremor,protoceratops,bracteole,EQUAL
+tremor,cell,spherule,EQUAL
+bratwurst,notch,squad,EQUAL
+bratwurst,notch,escadrille,EQUAL
+bratwurst,notch,few,EQUAL
+bratwurst,notch,nybble,EQUAL
+bratwurst,notch,shoestring,EQUAL
+bratwurst,notch,nose,EQUAL
+bratwurst,notch,recess,EQUAL
+bratwurst,notch,circlet,EQUAL
+bratwurst,protoceratops,brooklet,EQUAL
+bratwurst,protoceratops,isle,EQUAL
+bratwurst,protoceratops,pond,EQUAL
+bratwurst,protoceratops,rivulet,EQUAL
+bratwurst,protoceratops,starlet,EQUAL
+bratwurst,protoceratops,nutlet,EQUAL
+bratwurst,protoceratops,bracteole,EQUAL
+bratwurst,cell,spherule,EQUAL
+squad,notch,nybble,EQUAL
+squad,notch,shoestring,EQUAL
+squad,notch,nose,EQUAL
+squad,notch,recess,EQUAL
+squad,notch,circlet,EQUAL
+squad,protoceratops,brooklet,EQUAL
+squad,protoceratops,isle,EQUAL
+squad,protoceratops,pond,EQUAL
+squad,protoceratops,rivulet,EQUAL
+squad,protoceratops,starlet,EQUAL
+squad,protoceratops,nutlet,EQUAL
+squad,protoceratops,bracteole,EQUAL
+squad,cell,spherule,EQUAL
+escadrille,notch,nybble,EQUAL
+escadrille,notch,shoestring,EQUAL
+escadrille,notch,nose,EQUAL
+escadrille,notch,recess,EQUAL
+escadrille,notch,circlet,EQUAL
+escadrille,protoceratops,brooklet,EQUAL
+escadrille,protoceratops,isle,EQUAL
+escadrille,protoceratops,pond,EQUAL
+escadrille,protoceratops,rivulet,EQUAL
+escadrille,protoceratops,starlet,EQUAL
+escadrille,protoceratops,nutlet,EQUAL
+escadrille,protoceratops,bracteole,EQUAL
+escadrille,cell,spherule,EQUAL
+few,notch,nybble,EQUAL
+few,notch,shoestring,EQUAL
+few,notch,nose,EQUAL
+few,notch,recess,EQUAL
+few,notch,circlet,EQUAL
+few,protoceratops,brooklet,EQUAL
+few,protoceratops,isle,EQUAL
+few,protoceratops,pond,EQUAL
+few,protoceratops,rivulet,EQUAL
+few,protoceratops,starlet,EQUAL
+few,protoceratops,nutlet,EQUAL
+few,protoceratops,bracteole,EQUAL
+few,cell,spherule,EQUAL
+few,squad,escadrille,EQUAL
+brooklet,notch,nybble,EQUAL
+brooklet,notch,shoestring,EQUAL
+brooklet,notch,nose,EQUAL
+brooklet,notch,recess,EQUAL
+brooklet,notch,circlet,EQUAL
+brooklet,protoceratops,isle,EQUAL
+brooklet,protoceratops,starlet,EQUAL
+brooklet,protoceratops,nutlet,EQUAL
+brooklet,protoceratops,bracteole,EQUAL
+brooklet,cell,spherule,EQUAL
+brooklet,tubule,lunate bone,EQUAL
+isle,notch,nybble,EQUAL
+isle,notch,shoestring,EQUAL
+isle,notch,nose,EQUAL
+isle,notch,recess,EQUAL
+isle,notch,circlet,EQUAL
+isle,protoceratops,starlet,EQUAL
+isle,protoceratops,nutlet,EQUAL
+isle,protoceratops,bracteole,EQUAL
+isle,cell,spherule,EQUAL
+isle,tubule,pond,EQUAL
+isle,tubule,rivulet,EQUAL
+pond,notch,nybble,EQUAL
+pond,notch,shoestring,EQUAL
+pond,notch,nose,EQUAL
+pond,notch,recess,EQUAL
+pond,notch,circlet,EQUAL
+pond,protoceratops,starlet,EQUAL
+pond,protoceratops,nutlet,EQUAL
+pond,protoceratops,bracteole,EQUAL
+pond,cell,spherule,EQUAL
+pond,brooklet,rivulet,EQUAL
+rivulet,notch,nybble,EQUAL
+rivulet,notch,shoestring,EQUAL
+rivulet,notch,nose,EQUAL
+rivulet,notch,recess,EQUAL
+rivulet,notch,circlet,EQUAL
+rivulet,protoceratops,starlet,EQUAL
+rivulet,protoceratops,nutlet,EQUAL
+rivulet,protoceratops,bracteole,EQUAL
+rivulet,cell,spherule,EQUAL
+starlet,notch,nybble,EQUAL
+starlet,notch,shoestring,EQUAL
+starlet,notch,nose,EQUAL
+starlet,notch,recess,EQUAL
+starlet,notch,circlet,EQUAL
+starlet,cell,spherule,EQUAL
+starlet,nutlet,bracteole,EQUAL
+nutlet,notch,nybble,EQUAL
+nutlet,notch,shoestring,EQUAL
+nutlet,notch,nose,EQUAL
+nutlet,notch,recess,EQUAL
+nutlet,notch,circlet,EQUAL
+nutlet,cell,spherule,EQUAL
+nutlet,starlet,bracteole,EQUAL
+bracteole,notch,nybble,EQUAL
+bracteole,notch,shoestring,EQUAL
+bracteole,notch,nose,EQUAL
+bracteole,notch,recess,EQUAL
+bracteole,notch,circlet,EQUAL
+bracteole,cell,spherule,EQUAL
+nybble,notch,recess,EQUAL
+nybble,notch,circlet,EQUAL
+nybble,cell,spherule,EQUAL
+nybble,shoestring,nose,EQUAL
+shoestring,notch,recess,EQUAL
+shoestring,notch,circlet,EQUAL
+shoestring,cell,spherule,EQUAL
+shoestring,slip,nodule,EQUAL
+nose,cell,spherule,EQUAL
+nose,cubbyhole,recess,EQUAL
+nose,cubbyhole,circlet,EQUAL
+recess,cell,spherule,EQUAL
+recess,cubbyhole,circlet,EQUAL
+circlet,cell,spherule,EQUAL
+spherule,baby grand,kitchenette,EQUAL
+spherule,baby grand,knobble,EQUAL
+spherule,baby grand,maisonette,EQUAL
+spherule,cubbyhole,recess,EQUAL
+run,camisole,jacket,EQUAL
+run,camisole,jimmy,EQUAL
+camisole,run,step,EQUAL
+jacket,run,step,EQUAL
+jimmy,run,step,EQUAL
+jimmy,camisole,jacket,EQUAL
+devotional,phrase,breath,EQUAL
+phrase,devotional,breath,EQUAL
+jungle cock,turkey cock,blackcock,EQUAL
+jungle cock,turkey cock,moorcock,EQUAL
+jungle cock,tom,jack,EQUAL
+jungle cock,tom,billy,EQUAL
+jungle cock,tom,roebuck,EQUAL
+jungle cock,bondman,man [n10289176],EQUAL
+jungle cock,bondman,masseur,EQUAL
+jungle cock,bondman,spokesman,EQUAL
+jungle cock,godson,grandson,EQUAL
+jungle cock,godson,kinsman,EQUAL
+jungle cock,godson,poster boy,EQUAL
+turkey cock,jungle cock,blackcock,EQUAL
+turkey cock,jungle cock,moorcock,EQUAL
+turkey cock,tom,jack,EQUAL
+turkey cock,tom,billy,EQUAL
+turkey cock,tom,roebuck,EQUAL
+turkey cock,bondman,man [n10289176],EQUAL
+turkey cock,bondman,masseur,EQUAL
+turkey cock,bondman,spokesman,EQUAL
+turkey cock,godson,grandson,EQUAL
+turkey cock,godson,kinsman,EQUAL
+turkey cock,godson,poster boy,EQUAL
+blackcock,tom,jack,EQUAL
+blackcock,tom,billy,EQUAL
+blackcock,tom,roebuck,EQUAL
+blackcock,bondman,man [n10289176],EQUAL
+blackcock,bondman,masseur,EQUAL
+blackcock,bondman,spokesman,EQUAL
+blackcock,godson,grandson,EQUAL
+blackcock,godson,kinsman,EQUAL
+blackcock,godson,poster boy,EQUAL
+moorcock,tom,jack,EQUAL
+moorcock,tom,billy,EQUAL
+moorcock,tom,roebuck,EQUAL
+moorcock,bondman,man [n10289176],EQUAL
+moorcock,bondman,masseur,EQUAL
+moorcock,bondman,spokesman,EQUAL
+moorcock,godson,grandson,EQUAL
+moorcock,godson,kinsman,EQUAL
+moorcock,godson,poster boy,EQUAL
+wood drake,jungle cock,turkey cock,EQUAL
+wood drake,jungle cock,blackcock,EQUAL
+wood drake,jungle cock,moorcock,EQUAL
+wood drake,tom,jack,EQUAL
+wood drake,tom,billy,EQUAL
+wood drake,tom,roebuck,EQUAL
+wood drake,bondman,man [n10289176],EQUAL
+wood drake,bondman,masseur,EQUAL
+wood drake,bondman,spokesman,EQUAL
+wood drake,godson,grandson,EQUAL
+wood drake,godson,kinsman,EQUAL
+wood drake,godson,poster boy,EQUAL
+tom,jungle cock,turkey cock,EQUAL
+tom,jungle cock,blackcock,EQUAL
+tom,jungle cock,moorcock,EQUAL
+tom,jungle cock,wood drake,EQUAL
+tom,jack,billy,EQUAL
+tom,jack,roebuck,EQUAL
+tom,bondman,man [n10289176],EQUAL
+tom,bondman,masseur,EQUAL
+tom,bondman,spokesman,EQUAL
+tom,godson,grandson,EQUAL
+tom,godson,kinsman,EQUAL
+tom,godson,poster boy,EQUAL
+jack,billy,roebuck,EQUAL
+jack,bondman,man [n10289176],EQUAL
+jack,bondman,masseur,EQUAL
+jack,bondman,spokesman,EQUAL
+jack,godson,grandson,EQUAL
+jack,godson,kinsman,EQUAL
+jack,godson,poster boy,EQUAL
+billy,bondman,man [n10289176],EQUAL
+billy,bondman,masseur,EQUAL
+billy,bondman,spokesman,EQUAL
+billy,godson,grandson,EQUAL
+billy,godson,kinsman,EQUAL
+billy,godson,poster boy,EQUAL
+roebuck,bondman,man [n10289176],EQUAL
+roebuck,bondman,masseur,EQUAL
+roebuck,bondman,spokesman,EQUAL
+roebuck,godson,grandson,EQUAL
+roebuck,godson,kinsman,EQUAL
+roebuck,godson,poster boy,EQUAL
+baritone,jungle cock,turkey cock,EQUAL
+baritone,jungle cock,blackcock,EQUAL
+baritone,jungle cock,moorcock,EQUAL
+baritone,jungle cock,wood drake,EQUAL
+baritone,jungle cock,tom,EQUAL
+baritone,jungle cock,jack,EQUAL
+baritone,jungle cock,billy,EQUAL
+baritone,jungle cock,roebuck,EQUAL
+baritone,jungle cock,godson,EQUAL
+baritone,jungle cock,grandson,EQUAL
+baritone,jungle cock,kinsman,EQUAL
+baritone,jungle cock,poster boy,EQUAL
+baritone,jungle cock,androecium,EQUAL
+baritone,bondman,man [n10289176],EQUAL
+baritone,bondman,masseur,EQUAL
+baritone,bondman,spokesman,EQUAL
+bondman,jungle cock,turkey cock,EQUAL
+bondman,jungle cock,blackcock,EQUAL
+bondman,jungle cock,moorcock,EQUAL
+bondman,jungle cock,wood drake,EQUAL
+bondman,jungle cock,tom,EQUAL
+bondman,jungle cock,jack,EQUAL
+bondman,jungle cock,billy,EQUAL
+bondman,jungle cock,roebuck,EQUAL
+bondman,godson,grandson,EQUAL
+bondman,godson,poster boy,EQUAL
+bondman,man [n10289176],masseur,EQUAL
+bondman,man [n10289176],spokesman,EQUAL
+godson,jungle cock,turkey cock,EQUAL
+godson,jungle cock,blackcock,EQUAL
+godson,jungle cock,moorcock,EQUAL
+godson,jungle cock,wood drake,EQUAL
+godson,jungle cock,tom,EQUAL
+godson,jungle cock,jack,EQUAL
+godson,jungle cock,billy,EQUAL
+godson,jungle cock,roebuck,EQUAL
+godson,bondman,man [n10289176],EQUAL
+godson,bondman,masseur,EQUAL
+godson,bondman,spokesman,EQUAL
+grandson,bondman,man [n10289176],EQUAL
+grandson,bondman,masseur,EQUAL
+grandson,bondman,spokesman,EQUAL
+kinsman,bondman,man [n10289176],EQUAL
+kinsman,bondman,masseur,EQUAL
+kinsman,bondman,spokesman,EQUAL
+kinsman,godson,grandson,EQUAL
+man [n10289176],bondman,masseur,EQUAL
+man [n10289176],bondman,spokesman,EQUAL
+man [n10289176],godson,poster boy,EQUAL
+masseur,bondman,spokesman,EQUAL
+masseur,godson,poster boy,EQUAL
+poster boy,bondman,spokesman,EQUAL
+poster boy,godson,grandson,EQUAL
+poster boy,godson,kinsman,EQUAL
+androecium,jungle cock,turkey cock,EQUAL
+androecium,jungle cock,blackcock,EQUAL
+androecium,jungle cock,moorcock,EQUAL
+androecium,jungle cock,wood drake,EQUAL
+androecium,jungle cock,tom,EQUAL
+androecium,jungle cock,jack,EQUAL
+androecium,jungle cock,billy,EQUAL
+androecium,jungle cock,roebuck,EQUAL
+androecium,jungle cock,godson,EQUAL
+androecium,jungle cock,grandson,EQUAL
+androecium,jungle cock,kinsman,EQUAL
+androecium,jungle cock,poster boy,EQUAL
+androecium,bondman,man [n10289176],EQUAL
+androecium,bondman,masseur,EQUAL
+androecium,bondman,spokesman,EQUAL
+jungle hen,moorhen,peahen,EQUAL
+jungle hen,moorhen,guinea hen,EQUAL
+jungle hen,shelduck,pen,EQUAL
+jungle hen,shelduck,reeve,EQUAL
+jungle hen,tabby,leopardess,EQUAL
+jungle hen,tabby,lioness,EQUAL
+jungle hen,tabby,tigress,EQUAL
+jungle hen,tabby,jennet,EQUAL
+jungle hen,tabby,nanny,EQUAL
+jungle hen,giantess,ogress,EQUAL
+jungle hen,giantess,goddess,EQUAL
+jungle hen,actress,ballerina,EQUAL
+jungle hen,actress,barmaid,EQUAL
+jungle hen,actress,bondwoman,EQUAL
+jungle hen,actress,businesswoman,EQUAL
+jungle hen,actress,check girl,EQUAL
+jungle hen,actress,heiress,EQUAL
+jungle hen,actress,maid,EQUAL
+jungle hen,actress,masseuse,EQUAL
+jungle hen,actress,newswoman,EQUAL
+jungle hen,actress,spokeswoman,EQUAL
+jungle hen,canary,comedienne,EQUAL
+jungle hen,canary,confidante,EQUAL
+jungle hen,canary,testatrix,EQUAL
+jungle hen,canary,usherette,EQUAL
+jungle hen,flibbertigibbet,goddaughter,EQUAL
+jungle hen,flibbertigibbet,granddaughter,EQUAL
+jungle hen,flibbertigibbet,kinswoman,EQUAL
+jungle hen,flibbertigibbet,lesbian,EQUAL
+jungle hen,flibbertigibbet,poster girl,EQUAL
+moorhen,jungle hen,guinea hen,EQUAL
+moorhen,shelduck,pen,EQUAL
+moorhen,shelduck,reeve,EQUAL
+moorhen,tabby,leopardess,EQUAL
+moorhen,tabby,lioness,EQUAL
+moorhen,tabby,tigress,EQUAL
+moorhen,tabby,jennet,EQUAL
+moorhen,tabby,nanny,EQUAL
+moorhen,giantess,ogress,EQUAL
+moorhen,giantess,goddess,EQUAL
+moorhen,actress,ballerina,EQUAL
+moorhen,actress,barmaid,EQUAL
+moorhen,actress,bondwoman,EQUAL
+moorhen,actress,businesswoman,EQUAL
+moorhen,actress,check girl,EQUAL
+moorhen,actress,heiress,EQUAL
+moorhen,actress,maid,EQUAL
+moorhen,actress,masseuse,EQUAL
+moorhen,actress,newswoman,EQUAL
+moorhen,actress,spokeswoman,EQUAL
+moorhen,canary,comedienne,EQUAL
+moorhen,canary,confidante,EQUAL
+moorhen,canary,testatrix,EQUAL
+moorhen,canary,usherette,EQUAL
+moorhen,flibbertigibbet,goddaughter,EQUAL
+moorhen,flibbertigibbet,granddaughter,EQUAL
+moorhen,flibbertigibbet,kinswoman,EQUAL
+moorhen,flibbertigibbet,lesbian,EQUAL
+moorhen,flibbertigibbet,poster girl,EQUAL
+peahen,jungle hen,guinea hen,EQUAL
+peahen,shelduck,pen,EQUAL
+peahen,shelduck,reeve,EQUAL
+peahen,tabby,leopardess,EQUAL
+peahen,tabby,lioness,EQUAL
+peahen,tabby,tigress,EQUAL
+peahen,tabby,jennet,EQUAL
+peahen,tabby,nanny,EQUAL
+peahen,giantess,ogress,EQUAL
+peahen,giantess,goddess,EQUAL
+peahen,actress,ballerina,EQUAL
+peahen,actress,barmaid,EQUAL
+peahen,actress,bondwoman,EQUAL
+peahen,actress,businesswoman,EQUAL
+peahen,actress,check girl,EQUAL
+peahen,actress,heiress,EQUAL
+peahen,actress,maid,EQUAL
+peahen,actress,masseuse,EQUAL
+peahen,actress,newswoman,EQUAL
+peahen,actress,spokeswoman,EQUAL
+peahen,canary,comedienne,EQUAL
+peahen,canary,confidante,EQUAL
+peahen,canary,testatrix,EQUAL
+peahen,canary,usherette,EQUAL
+peahen,flibbertigibbet,goddaughter,EQUAL
+peahen,flibbertigibbet,granddaughter,EQUAL
+peahen,flibbertigibbet,kinswoman,EQUAL
+peahen,flibbertigibbet,lesbian,EQUAL
+peahen,flibbertigibbet,poster girl,EQUAL
+guinea hen,shelduck,pen,EQUAL
+guinea hen,shelduck,reeve,EQUAL
+guinea hen,tabby,leopardess,EQUAL
+guinea hen,tabby,lioness,EQUAL
+guinea hen,tabby,tigress,EQUAL
+guinea hen,tabby,jennet,EQUAL
+guinea hen,tabby,nanny,EQUAL
+guinea hen,giantess,ogress,EQUAL
+guinea hen,giantess,goddess,EQUAL
+guinea hen,actress,ballerina,EQUAL
+guinea hen,actress,barmaid,EQUAL
+guinea hen,actress,bondwoman,EQUAL
+guinea hen,actress,businesswoman,EQUAL
+guinea hen,actress,check girl,EQUAL
+guinea hen,actress,heiress,EQUAL
+guinea hen,actress,maid,EQUAL
+guinea hen,actress,masseuse,EQUAL
+guinea hen,actress,newswoman,EQUAL
+guinea hen,actress,spokeswoman,EQUAL
+guinea hen,canary,comedienne,EQUAL
+guinea hen,canary,confidante,EQUAL
+guinea hen,canary,testatrix,EQUAL
+guinea hen,canary,usherette,EQUAL
+guinea hen,flibbertigibbet,goddaughter,EQUAL
+guinea hen,flibbertigibbet,granddaughter,EQUAL
+guinea hen,flibbertigibbet,kinswoman,EQUAL
+guinea hen,flibbertigibbet,lesbian,EQUAL
+guinea hen,flibbertigibbet,poster girl,EQUAL
+shelduck,jungle hen,moorhen,EQUAL
+shelduck,jungle hen,peahen,EQUAL
+shelduck,jungle hen,guinea hen,EQUAL
+shelduck,pen,reeve,EQUAL
+shelduck,tabby,leopardess,EQUAL
+shelduck,tabby,lioness,EQUAL
+shelduck,tabby,tigress,EQUAL
+shelduck,tabby,jennet,EQUAL
+shelduck,tabby,nanny,EQUAL
+shelduck,giantess,ogress,EQUAL
+shelduck,giantess,goddess,EQUAL
+shelduck,actress,ballerina,EQUAL
+shelduck,actress,barmaid,EQUAL
+shelduck,actress,bondwoman,EQUAL
+shelduck,actress,businesswoman,EQUAL
+shelduck,actress,check girl,EQUAL
+shelduck,actress,heiress,EQUAL
+shelduck,actress,maid,EQUAL
+shelduck,actress,masseuse,EQUAL
+shelduck,actress,newswoman,EQUAL
+shelduck,actress,spokeswoman,EQUAL
+shelduck,canary,comedienne,EQUAL
+shelduck,canary,confidante,EQUAL
+shelduck,canary,testatrix,EQUAL
+shelduck,canary,usherette,EQUAL
+shelduck,flibbertigibbet,goddaughter,EQUAL
+shelduck,flibbertigibbet,granddaughter,EQUAL
+shelduck,flibbertigibbet,kinswoman,EQUAL
+shelduck,flibbertigibbet,lesbian,EQUAL
+shelduck,flibbertigibbet,poster girl,EQUAL
+pen,shelduck,reeve,EQUAL
+pen,tabby,leopardess,EQUAL
+pen,tabby,lioness,EQUAL
+pen,tabby,tigress,EQUAL
+pen,tabby,jennet,EQUAL
+pen,tabby,nanny,EQUAL
+pen,giantess,ogress,EQUAL
+pen,giantess,goddess,EQUAL
+pen,actress,ballerina,EQUAL
+pen,actress,barmaid,EQUAL
+pen,actress,bondwoman,EQUAL
+pen,actress,businesswoman,EQUAL
+pen,actress,check girl,EQUAL
+pen,actress,heiress,EQUAL
+pen,actress,maid,EQUAL
+pen,actress,masseuse,EQUAL
+pen,actress,newswoman,EQUAL
+pen,actress,spokeswoman,EQUAL
+pen,canary,comedienne,EQUAL
+pen,canary,confidante,EQUAL
+pen,canary,testatrix,EQUAL
+pen,canary,usherette,EQUAL
+pen,flibbertigibbet,goddaughter,EQUAL
+pen,flibbertigibbet,granddaughter,EQUAL
+pen,flibbertigibbet,kinswoman,EQUAL
+pen,flibbertigibbet,lesbian,EQUAL
+pen,flibbertigibbet,poster girl,EQUAL
+reeve,tabby,leopardess,EQUAL
+reeve,tabby,lioness,EQUAL
+reeve,tabby,tigress,EQUAL
+reeve,tabby,jennet,EQUAL
+reeve,tabby,nanny,EQUAL
+reeve,giantess,ogress,EQUAL
+reeve,giantess,goddess,EQUAL
+reeve,actress,ballerina,EQUAL
+reeve,actress,barmaid,EQUAL
+reeve,actress,bondwoman,EQUAL
+reeve,actress,businesswoman,EQUAL
+reeve,actress,check girl,EQUAL
+reeve,actress,heiress,EQUAL
+reeve,actress,maid,EQUAL
+reeve,actress,masseuse,EQUAL
+reeve,actress,newswoman,EQUAL
+reeve,actress,spokeswoman,EQUAL
+reeve,canary,comedienne,EQUAL
+reeve,canary,confidante,EQUAL
+reeve,canary,testatrix,EQUAL
+reeve,canary,usherette,EQUAL
+reeve,flibbertigibbet,goddaughter,EQUAL
+reeve,flibbertigibbet,granddaughter,EQUAL
+reeve,flibbertigibbet,kinswoman,EQUAL
+reeve,flibbertigibbet,lesbian,EQUAL
+reeve,flibbertigibbet,poster girl,EQUAL
+tabby,jungle hen,moorhen,EQUAL
+tabby,jungle hen,peahen,EQUAL
+tabby,jungle hen,guinea hen,EQUAL
+tabby,jungle hen,shelduck,EQUAL
+tabby,jungle hen,pen,EQUAL
+tabby,jungle hen,reeve,EQUAL
+tabby,leopardess,lioness,EQUAL
+tabby,leopardess,tigress,EQUAL
+tabby,jennet,nanny,EQUAL
+tabby,giantess,ogress,EQUAL
+tabby,giantess,goddess,EQUAL
+tabby,actress,ballerina,EQUAL
+tabby,actress,barmaid,EQUAL
+tabby,actress,bondwoman,EQUAL
+tabby,actress,businesswoman,EQUAL
+tabby,actress,check girl,EQUAL
+tabby,actress,heiress,EQUAL
+tabby,actress,maid,EQUAL
+tabby,actress,masseuse,EQUAL
+tabby,actress,newswoman,EQUAL
+tabby,actress,spokeswoman,EQUAL
+tabby,canary,comedienne,EQUAL
+tabby,canary,confidante,EQUAL
+tabby,canary,testatrix,EQUAL
+tabby,canary,usherette,EQUAL
+tabby,flibbertigibbet,goddaughter,EQUAL
+tabby,flibbertigibbet,granddaughter,EQUAL
+tabby,flibbertigibbet,kinswoman,EQUAL
+tabby,flibbertigibbet,lesbian,EQUAL
+tabby,flibbertigibbet,poster girl,EQUAL
+leopardess,lioness,tigress,EQUAL
+leopardess,jennet,nanny,EQUAL
+leopardess,giantess,ogress,EQUAL
+leopardess,giantess,goddess,EQUAL
+leopardess,actress,ballerina,EQUAL
+leopardess,actress,barmaid,EQUAL
+leopardess,actress,bondwoman,EQUAL
+leopardess,actress,businesswoman,EQUAL
+leopardess,actress,check girl,EQUAL
+leopardess,actress,heiress,EQUAL
+leopardess,actress,maid,EQUAL
+leopardess,actress,masseuse,EQUAL
+leopardess,actress,newswoman,EQUAL
+leopardess,actress,spokeswoman,EQUAL
+leopardess,canary,comedienne,EQUAL
+leopardess,canary,confidante,EQUAL
+leopardess,canary,testatrix,EQUAL
+leopardess,canary,usherette,EQUAL
+leopardess,flibbertigibbet,goddaughter,EQUAL
+leopardess,flibbertigibbet,granddaughter,EQUAL
+leopardess,flibbertigibbet,kinswoman,EQUAL
+leopardess,flibbertigibbet,lesbian,EQUAL
+leopardess,flibbertigibbet,poster girl,EQUAL
+lioness,leopardess,tigress,EQUAL
+lioness,jennet,nanny,EQUAL
+lioness,giantess,ogress,EQUAL
+lioness,giantess,goddess,EQUAL
+lioness,actress,ballerina,EQUAL
+lioness,actress,barmaid,EQUAL
+lioness,actress,bondwoman,EQUAL
+lioness,actress,businesswoman,EQUAL
+lioness,actress,check girl,EQUAL
+lioness,actress,heiress,EQUAL
+lioness,actress,maid,EQUAL
+lioness,actress,masseuse,EQUAL
+lioness,actress,newswoman,EQUAL
+lioness,actress,spokeswoman,EQUAL
+lioness,canary,comedienne,EQUAL
+lioness,canary,confidante,EQUAL
+lioness,canary,testatrix,EQUAL
+lioness,canary,usherette,EQUAL
+lioness,flibbertigibbet,goddaughter,EQUAL
+lioness,flibbertigibbet,granddaughter,EQUAL
+lioness,flibbertigibbet,kinswoman,EQUAL
+lioness,flibbertigibbet,lesbian,EQUAL
+lioness,flibbertigibbet,poster girl,EQUAL
+tigress,jennet,nanny,EQUAL
+tigress,giantess,ogress,EQUAL
+tigress,giantess,goddess,EQUAL
+tigress,actress,ballerina,EQUAL
+tigress,actress,barmaid,EQUAL
+tigress,actress,bondwoman,EQUAL
+tigress,actress,businesswoman,EQUAL
+tigress,actress,check girl,EQUAL
+tigress,actress,heiress,EQUAL
+tigress,actress,maid,EQUAL
+tigress,actress,masseuse,EQUAL
+tigress,actress,newswoman,EQUAL
+tigress,actress,spokeswoman,EQUAL
+tigress,canary,comedienne,EQUAL
+tigress,canary,confidante,EQUAL
+tigress,canary,testatrix,EQUAL
+tigress,canary,usherette,EQUAL
+tigress,flibbertigibbet,goddaughter,EQUAL
+tigress,flibbertigibbet,granddaughter,EQUAL
+tigress,flibbertigibbet,kinswoman,EQUAL
+tigress,flibbertigibbet,lesbian,EQUAL
+tigress,flibbertigibbet,poster girl,EQUAL
+jennet,tabby,leopardess,EQUAL
+jennet,tabby,lioness,EQUAL
+jennet,tabby,tigress,EQUAL
+jennet,giantess,ogress,EQUAL
+jennet,giantess,goddess,EQUAL
+jennet,actress,ballerina,EQUAL
+jennet,actress,barmaid,EQUAL
+jennet,actress,bondwoman,EQUAL
+jennet,actress,businesswoman,EQUAL
+jennet,actress,check girl,EQUAL
+jennet,actress,heiress,EQUAL
+jennet,actress,maid,EQUAL
+jennet,actress,masseuse,EQUAL
+jennet,actress,newswoman,EQUAL
+jennet,actress,spokeswoman,EQUAL
+jennet,canary,comedienne,EQUAL
+jennet,canary,confidante,EQUAL
+jennet,canary,testatrix,EQUAL
+jennet,canary,usherette,EQUAL
+jennet,flibbertigibbet,goddaughter,EQUAL
+jennet,flibbertigibbet,granddaughter,EQUAL
+jennet,flibbertigibbet,kinswoman,EQUAL
+jennet,flibbertigibbet,lesbian,EQUAL
+jennet,flibbertigibbet,poster girl,EQUAL
+nanny,giantess,ogress,EQUAL
+nanny,giantess,goddess,EQUAL
+nanny,actress,ballerina,EQUAL
+nanny,actress,barmaid,EQUAL
+nanny,actress,bondwoman,EQUAL
+nanny,actress,businesswoman,EQUAL
+nanny,actress,check girl,EQUAL
+nanny,actress,heiress,EQUAL
+nanny,actress,maid,EQUAL
+nanny,actress,masseuse,EQUAL
+nanny,actress,newswoman,EQUAL
+nanny,actress,spokeswoman,EQUAL
+nanny,canary,comedienne,EQUAL
+nanny,canary,confidante,EQUAL
+nanny,canary,testatrix,EQUAL
+nanny,canary,usherette,EQUAL
+nanny,flibbertigibbet,goddaughter,EQUAL
+nanny,flibbertigibbet,granddaughter,EQUAL
+nanny,flibbertigibbet,kinswoman,EQUAL
+nanny,flibbertigibbet,lesbian,EQUAL
+nanny,flibbertigibbet,poster girl,EQUAL
+giantess,jungle hen,moorhen,EQUAL
+giantess,jungle hen,peahen,EQUAL
+giantess,jungle hen,guinea hen,EQUAL
+giantess,jungle hen,shelduck,EQUAL
+giantess,jungle hen,pen,EQUAL
+giantess,jungle hen,reeve,EQUAL
+giantess,jungle hen,tabby,EQUAL
+giantess,jungle hen,leopardess,EQUAL
+giantess,jungle hen,lioness,EQUAL
+giantess,jungle hen,tigress,EQUAL
+giantess,jungle hen,jennet,EQUAL
+giantess,jungle hen,nanny,EQUAL
+giantess,jungle hen,actress,EQUAL
+giantess,jungle hen,ballerina,EQUAL
+giantess,jungle hen,barmaid,EQUAL
+giantess,jungle hen,bondwoman,EQUAL
+giantess,jungle hen,businesswoman,EQUAL
+giantess,jungle hen,canary,EQUAL
+giantess,jungle hen,check girl,EQUAL
+giantess,jungle hen,comedienne,EQUAL
+giantess,jungle hen,confidante,EQUAL
+giantess,jungle hen,flibbertigibbet,EQUAL
+giantess,jungle hen,goddaughter,EQUAL
+giantess,jungle hen,granddaughter,EQUAL
+giantess,jungle hen,heiress,EQUAL
+giantess,jungle hen,kinswoman,EQUAL
+giantess,jungle hen,lesbian,EQUAL
+giantess,jungle hen,maid,EQUAL
+giantess,jungle hen,masseuse,EQUAL
+giantess,jungle hen,poster girl,EQUAL
+giantess,jungle hen,newswoman,EQUAL
+giantess,jungle hen,spokeswoman,EQUAL
+giantess,jungle hen,testatrix,EQUAL
+giantess,jungle hen,usherette,EQUAL
+giantess,jungle hen,gynoecium,EQUAL
+ogress,jungle hen,actress,EQUAL
+ogress,jungle hen,ballerina,EQUAL
+ogress,jungle hen,barmaid,EQUAL
+ogress,jungle hen,bondwoman,EQUAL
+ogress,jungle hen,businesswoman,EQUAL
+ogress,jungle hen,canary,EQUAL
+ogress,jungle hen,check girl,EQUAL
+ogress,jungle hen,comedienne,EQUAL
+ogress,jungle hen,confidante,EQUAL
+ogress,jungle hen,flibbertigibbet,EQUAL
+ogress,jungle hen,goddaughter,EQUAL
+ogress,jungle hen,granddaughter,EQUAL
+ogress,jungle hen,heiress,EQUAL
+ogress,jungle hen,kinswoman,EQUAL
+ogress,jungle hen,lesbian,EQUAL
+ogress,jungle hen,maid,EQUAL
+ogress,jungle hen,masseuse,EQUAL
+ogress,jungle hen,poster girl,EQUAL
+ogress,jungle hen,newswoman,EQUAL
+ogress,jungle hen,spokeswoman,EQUAL
+ogress,jungle hen,testatrix,EQUAL
+ogress,jungle hen,usherette,EQUAL
+ogress,jungle hen,gynoecium,EQUAL
+goddess,jungle hen,actress,EQUAL
+goddess,jungle hen,ballerina,EQUAL
+goddess,jungle hen,barmaid,EQUAL
+goddess,jungle hen,bondwoman,EQUAL
+goddess,jungle hen,businesswoman,EQUAL
+goddess,jungle hen,canary,EQUAL
+goddess,jungle hen,check girl,EQUAL
+goddess,jungle hen,comedienne,EQUAL
+goddess,jungle hen,confidante,EQUAL
+goddess,jungle hen,flibbertigibbet,EQUAL
+goddess,jungle hen,goddaughter,EQUAL
+goddess,jungle hen,granddaughter,EQUAL
+goddess,jungle hen,heiress,EQUAL
+goddess,jungle hen,kinswoman,EQUAL
+goddess,jungle hen,lesbian,EQUAL
+goddess,jungle hen,maid,EQUAL
+goddess,jungle hen,masseuse,EQUAL
+goddess,jungle hen,poster girl,EQUAL
+goddess,jungle hen,newswoman,EQUAL
+goddess,jungle hen,spokeswoman,EQUAL
+goddess,jungle hen,testatrix,EQUAL
+goddess,jungle hen,usherette,EQUAL
+goddess,jungle hen,gynoecium,EQUAL
+goddess,giantess,ogress,EQUAL
+actress,jungle hen,moorhen,EQUAL
+actress,jungle hen,peahen,EQUAL
+actress,jungle hen,guinea hen,EQUAL
+actress,jungle hen,shelduck,EQUAL
+actress,jungle hen,pen,EQUAL
+actress,jungle hen,reeve,EQUAL
+actress,jungle hen,tabby,EQUAL
+actress,jungle hen,leopardess,EQUAL
+actress,jungle hen,lioness,EQUAL
+actress,jungle hen,tigress,EQUAL
+actress,jungle hen,jennet,EQUAL
+actress,jungle hen,nanny,EQUAL
+actress,barmaid,bondwoman,EQUAL
+actress,barmaid,businesswoman,EQUAL
+actress,barmaid,check girl,EQUAL
+actress,barmaid,heiress,EQUAL
+actress,barmaid,maid,EQUAL
+actress,barmaid,masseuse,EQUAL
+actress,barmaid,newswoman,EQUAL
+actress,barmaid,spokeswoman,EQUAL
+actress,canary,comedienne,EQUAL
+actress,confidante,testatrix,EQUAL
+actress,confidante,usherette,EQUAL
+actress,flibbertigibbet,goddaughter,EQUAL
+actress,flibbertigibbet,granddaughter,EQUAL
+actress,flibbertigibbet,poster girl,EQUAL
+actress,kinswoman,lesbian,EQUAL
+ballerina,barmaid,bondwoman,EQUAL
+ballerina,barmaid,businesswoman,EQUAL
+ballerina,barmaid,check girl,EQUAL
+ballerina,barmaid,heiress,EQUAL
+ballerina,barmaid,maid,EQUAL
+ballerina,barmaid,masseuse,EQUAL
+ballerina,barmaid,newswoman,EQUAL
+ballerina,barmaid,spokeswoman,EQUAL
+ballerina,canary,comedienne,EQUAL
+ballerina,confidante,testatrix,EQUAL
+ballerina,confidante,usherette,EQUAL
+ballerina,flibbertigibbet,goddaughter,EQUAL
+ballerina,flibbertigibbet,granddaughter,EQUAL
+ballerina,flibbertigibbet,poster girl,EQUAL
+ballerina,kinswoman,lesbian,EQUAL
+barmaid,actress,ballerina,EQUAL
+barmaid,actress,bondwoman,EQUAL
+barmaid,actress,businesswoman,EQUAL
+barmaid,actress,heiress,EQUAL
+barmaid,actress,masseuse,EQUAL
+barmaid,actress,newswoman,EQUAL
+barmaid,actress,spokeswoman,EQUAL
+barmaid,canary,comedienne,EQUAL
+barmaid,canary,confidante,EQUAL
+barmaid,canary,testatrix,EQUAL
+barmaid,check girl,maid,EQUAL
+barmaid,flibbertigibbet,goddaughter,EQUAL
+barmaid,flibbertigibbet,granddaughter,EQUAL
+barmaid,flibbertigibbet,poster girl,EQUAL
+barmaid,kinswoman,lesbian,EQUAL
+bondwoman,actress,businesswoman,EQUAL
+bondwoman,actress,check girl,EQUAL
+bondwoman,actress,heiress,EQUAL
+bondwoman,actress,maid,EQUAL
+bondwoman,actress,masseuse,EQUAL
+bondwoman,actress,newswoman,EQUAL
+bondwoman,actress,spokeswoman,EQUAL
+bondwoman,canary,comedienne,EQUAL
+bondwoman,canary,confidante,EQUAL
+bondwoman,canary,testatrix,EQUAL
+bondwoman,canary,usherette,EQUAL
+bondwoman,flibbertigibbet,goddaughter,EQUAL
+bondwoman,flibbertigibbet,granddaughter,EQUAL
+bondwoman,flibbertigibbet,poster girl,EQUAL
+bondwoman,kinswoman,lesbian,EQUAL
+businesswoman,actress,check girl,EQUAL
+businesswoman,actress,heiress,EQUAL
+businesswoman,actress,maid,EQUAL
+businesswoman,actress,masseuse,EQUAL
+businesswoman,actress,newswoman,EQUAL
+businesswoman,actress,spokeswoman,EQUAL
+businesswoman,canary,comedienne,EQUAL
+businesswoman,canary,confidante,EQUAL
+businesswoman,canary,testatrix,EQUAL
+businesswoman,canary,usherette,EQUAL
+businesswoman,flibbertigibbet,goddaughter,EQUAL
+businesswoman,flibbertigibbet,granddaughter,EQUAL
+businesswoman,flibbertigibbet,poster girl,EQUAL
+businesswoman,kinswoman,lesbian,EQUAL
+canary,jungle hen,moorhen,EQUAL
+canary,jungle hen,peahen,EQUAL
+canary,jungle hen,guinea hen,EQUAL
+canary,jungle hen,shelduck,EQUAL
+canary,jungle hen,pen,EQUAL
+canary,jungle hen,reeve,EQUAL
+canary,jungle hen,tabby,EQUAL
+canary,jungle hen,leopardess,EQUAL
+canary,jungle hen,lioness,EQUAL
+canary,jungle hen,tigress,EQUAL
+canary,jungle hen,jennet,EQUAL
+canary,jungle hen,nanny,EQUAL
+canary,jungle hen,flibbertigibbet,EQUAL
+canary,jungle hen,goddaughter,EQUAL
+canary,jungle hen,granddaughter,EQUAL
+canary,jungle hen,kinswoman,EQUAL
+canary,jungle hen,lesbian,EQUAL
+canary,jungle hen,poster girl,EQUAL
+canary,jungle hen,gynoecium,EQUAL
+canary,actress,ballerina,EQUAL
+canary,barmaid,bondwoman,EQUAL
+canary,barmaid,businesswoman,EQUAL
+canary,barmaid,check girl,EQUAL
+canary,barmaid,heiress,EQUAL
+canary,barmaid,maid,EQUAL
+canary,barmaid,masseuse,EQUAL
+canary,barmaid,newswoman,EQUAL
+canary,barmaid,spokeswoman,EQUAL
+canary,confidante,testatrix,EQUAL
+canary,confidante,usherette,EQUAL
+check girl,actress,heiress,EQUAL
+check girl,actress,masseuse,EQUAL
+check girl,actress,newswoman,EQUAL
+check girl,actress,spokeswoman,EQUAL
+check girl,barmaid,maid,EQUAL
+check girl,canary,comedienne,EQUAL
+check girl,canary,confidante,EQUAL
+check girl,canary,testatrix,EQUAL
+check girl,flibbertigibbet,goddaughter,EQUAL
+check girl,flibbertigibbet,granddaughter,EQUAL
+check girl,flibbertigibbet,poster girl,EQUAL
+check girl,kinswoman,lesbian,EQUAL
+comedienne,jungle hen,flibbertigibbet,EQUAL
+comedienne,jungle hen,goddaughter,EQUAL
+comedienne,jungle hen,granddaughter,EQUAL
+comedienne,jungle hen,kinswoman,EQUAL
+comedienne,jungle hen,lesbian,EQUAL
+comedienne,jungle hen,poster girl,EQUAL
+comedienne,jungle hen,gynoecium,EQUAL
+comedienne,barmaid,heiress,EQUAL
+comedienne,barmaid,maid,EQUAL
+comedienne,barmaid,masseuse,EQUAL
+comedienne,barmaid,newswoman,EQUAL
+comedienne,barmaid,spokeswoman,EQUAL
+comedienne,confidante,testatrix,EQUAL
+comedienne,confidante,usherette,EQUAL
+confidante,jungle hen,flibbertigibbet,EQUAL
+confidante,jungle hen,goddaughter,EQUAL
+confidante,jungle hen,granddaughter,EQUAL
+confidante,jungle hen,kinswoman,EQUAL
+confidante,jungle hen,lesbian,EQUAL
+confidante,jungle hen,poster girl,EQUAL
+confidante,jungle hen,gynoecium,EQUAL
+confidante,actress,ballerina,EQUAL
+confidante,actress,barmaid,EQUAL
+confidante,actress,heiress,EQUAL
+confidante,actress,maid,EQUAL
+confidante,actress,masseuse,EQUAL
+confidante,actress,newswoman,EQUAL
+confidante,actress,spokeswoman,EQUAL
+confidante,canary,comedienne,EQUAL
+confidante,canary,testatrix,EQUAL
+confidante,canary,usherette,EQUAL
+flibbertigibbet,jungle hen,moorhen,EQUAL
+flibbertigibbet,jungle hen,peahen,EQUAL
+flibbertigibbet,jungle hen,guinea hen,EQUAL
+flibbertigibbet,jungle hen,shelduck,EQUAL
+flibbertigibbet,jungle hen,pen,EQUAL
+flibbertigibbet,jungle hen,reeve,EQUAL
+flibbertigibbet,jungle hen,tabby,EQUAL
+flibbertigibbet,jungle hen,leopardess,EQUAL
+flibbertigibbet,jungle hen,lioness,EQUAL
+flibbertigibbet,jungle hen,tigress,EQUAL
+flibbertigibbet,jungle hen,jennet,EQUAL
+flibbertigibbet,jungle hen,nanny,EQUAL
+flibbertigibbet,actress,ballerina,EQUAL
+flibbertigibbet,actress,barmaid,EQUAL
+flibbertigibbet,actress,bondwoman,EQUAL
+flibbertigibbet,actress,businesswoman,EQUAL
+flibbertigibbet,actress,check girl,EQUAL
+flibbertigibbet,actress,heiress,EQUAL
+flibbertigibbet,actress,maid,EQUAL
+flibbertigibbet,actress,masseuse,EQUAL
+flibbertigibbet,actress,newswoman,EQUAL
+flibbertigibbet,actress,spokeswoman,EQUAL
+flibbertigibbet,canary,testatrix,EQUAL
+flibbertigibbet,canary,usherette,EQUAL
+flibbertigibbet,goddaughter,granddaughter,EQUAL
+flibbertigibbet,goddaughter,kinswoman,EQUAL
+flibbertigibbet,goddaughter,lesbian,EQUAL
+flibbertigibbet,goddaughter,poster girl,EQUAL
+goddaughter,actress,heiress,EQUAL
+goddaughter,actress,maid,EQUAL
+goddaughter,actress,masseuse,EQUAL
+goddaughter,actress,newswoman,EQUAL
+goddaughter,actress,spokeswoman,EQUAL
+goddaughter,canary,testatrix,EQUAL
+goddaughter,canary,usherette,EQUAL
+goddaughter,flibbertigibbet,lesbian,EQUAL
+goddaughter,flibbertigibbet,poster girl,EQUAL
+granddaughter,actress,heiress,EQUAL
+granddaughter,actress,maid,EQUAL
+granddaughter,actress,masseuse,EQUAL
+granddaughter,actress,newswoman,EQUAL
+granddaughter,actress,spokeswoman,EQUAL
+granddaughter,canary,testatrix,EQUAL
+granddaughter,canary,usherette,EQUAL
+granddaughter,flibbertigibbet,lesbian,EQUAL
+granddaughter,flibbertigibbet,poster girl,EQUAL
+heiress,actress,maid,EQUAL
+heiress,actress,masseuse,EQUAL
+heiress,actress,newswoman,EQUAL
+heiress,actress,spokeswoman,EQUAL
+heiress,canary,testatrix,EQUAL
+heiress,canary,usherette,EQUAL
+heiress,flibbertigibbet,poster girl,EQUAL
+heiress,kinswoman,lesbian,EQUAL
+kinswoman,actress,ballerina,EQUAL
+kinswoman,actress,barmaid,EQUAL
+kinswoman,actress,bondwoman,EQUAL
+kinswoman,actress,businesswoman,EQUAL
+kinswoman,actress,check girl,EQUAL
+kinswoman,actress,heiress,EQUAL
+kinswoman,actress,maid,EQUAL
+kinswoman,actress,masseuse,EQUAL
+kinswoman,actress,newswoman,EQUAL
+kinswoman,actress,spokeswoman,EQUAL
+kinswoman,canary,testatrix,EQUAL
+kinswoman,canary,usherette,EQUAL
+kinswoman,flibbertigibbet,poster girl,EQUAL
+kinswoman,goddaughter,granddaughter,EQUAL
+lesbian,actress,maid,EQUAL
+lesbian,actress,masseuse,EQUAL
+lesbian,actress,newswoman,EQUAL
+lesbian,actress,spokeswoman,EQUAL
+lesbian,canary,testatrix,EQUAL
+lesbian,canary,usherette,EQUAL
+lesbian,flibbertigibbet,poster girl,EQUAL
+maid,actress,masseuse,EQUAL
+maid,actress,newswoman,EQUAL
+maid,actress,spokeswoman,EQUAL
+maid,canary,testatrix,EQUAL
+maid,flibbertigibbet,poster girl,EQUAL
+masseuse,actress,newswoman,EQUAL
+masseuse,actress,spokeswoman,EQUAL
+masseuse,canary,testatrix,EQUAL
+masseuse,canary,usherette,EQUAL
+masseuse,flibbertigibbet,poster girl,EQUAL
+poster girl,actress,newswoman,EQUAL
+poster girl,actress,spokeswoman,EQUAL
+poster girl,canary,testatrix,EQUAL
+poster girl,canary,usherette,EQUAL
+newswoman,actress,spokeswoman,EQUAL
+newswoman,canary,testatrix,EQUAL
+newswoman,canary,usherette,EQUAL
+spokeswoman,canary,testatrix,EQUAL
+spokeswoman,canary,usherette,EQUAL
+testatrix,jungle hen,gynoecium,EQUAL
+testatrix,canary,usherette,EQUAL
+usherette,jungle hen,gynoecium,EQUAL
+usherette,barmaid,maid,EQUAL
+gynoecium,jungle hen,moorhen,EQUAL
+gynoecium,jungle hen,peahen,EQUAL
+gynoecium,jungle hen,guinea hen,EQUAL
+gynoecium,jungle hen,shelduck,EQUAL
+gynoecium,jungle hen,pen,EQUAL
+gynoecium,jungle hen,reeve,EQUAL
+gynoecium,jungle hen,tabby,EQUAL
+gynoecium,jungle hen,leopardess,EQUAL
+gynoecium,jungle hen,lioness,EQUAL
+gynoecium,jungle hen,tigress,EQUAL
+gynoecium,jungle hen,jennet,EQUAL
+gynoecium,jungle hen,nanny,EQUAL
+gynoecium,jungle hen,flibbertigibbet,EQUAL
+gynoecium,jungle hen,goddaughter,EQUAL
+gynoecium,jungle hen,granddaughter,EQUAL
+gynoecium,jungle hen,kinswoman,EQUAL
+gynoecium,jungle hen,lesbian,EQUAL
+gynoecium,jungle hen,poster girl,EQUAL
+gynoecium,actress,ballerina,EQUAL
+gynoecium,actress,barmaid,EQUAL
+gynoecium,actress,bondwoman,EQUAL
+gynoecium,actress,businesswoman,EQUAL
+gynoecium,actress,check girl,EQUAL
+gynoecium,actress,heiress,EQUAL
+gynoecium,actress,maid,EQUAL
+gynoecium,actress,masseuse,EQUAL
+gynoecium,actress,newswoman,EQUAL
+gynoecium,actress,spokeswoman,EQUAL
+momism,overload,hypersecretion,EQUAL
+momism,overload,overheating,EQUAL
+momism,severity,hirsuteness,EQUAL
+momism,severity,crumbliness,EQUAL
+momism,severity,hyperacidity,EQUAL
+momism,severity,overcompensation,EQUAL
+momism,severity,congestion,EQUAL
+momism,severity,hypervelocity,EQUAL
+overfeeding,severity,hirsuteness,EQUAL
+overfeeding,severity,crumbliness,EQUAL
+overfeeding,severity,hyperacidity,EQUAL
+overfeeding,severity,overcompensation,EQUAL
+overfeeding,severity,congestion,EQUAL
+overfeeding,severity,hypervelocity,EQUAL
+overindulgence,overload,hypersecretion,EQUAL
+overindulgence,overload,overheating,EQUAL
+overindulgence,hirsuteness,crumbliness,EQUAL
+overindulgence,hirsuteness,hyperacidity,EQUAL
+overindulgence,hirsuteness,congestion,EQUAL
+overindulgence,overcompensation,hypervelocity,EQUAL
+overload,momism,overindulgence,EQUAL
+overload,momism,severity,EQUAL
+overload,momism,hirsuteness,EQUAL
+overload,momism,crumbliness,EQUAL
+overload,momism,hyperacidity,EQUAL
+overload,momism,overcompensation,EQUAL
+overload,momism,congestion,EQUAL
+overload,momism,hypervelocity,EQUAL
+overload,hypersecretion,overheating,EQUAL
+severity,momism,overcompensation,EQUAL
+severity,momism,hypervelocity,EQUAL
+severity,overload,hypersecretion,EQUAL
+severity,overload,overheating,EQUAL
+severity,hirsuteness,crumbliness,EQUAL
+severity,hirsuteness,hyperacidity,EQUAL
+severity,hirsuteness,congestion,EQUAL
+hirsuteness,momism,overcompensation,EQUAL
+hirsuteness,momism,hypervelocity,EQUAL
+hirsuteness,overload,hypersecretion,EQUAL
+hirsuteness,overload,overheating,EQUAL
+hirsuteness,severity,crumbliness,EQUAL
+hirsuteness,severity,hyperacidity,EQUAL
+hirsuteness,severity,congestion,EQUAL
+crumbliness,momism,overcompensation,EQUAL
+crumbliness,momism,hypervelocity,EQUAL
+crumbliness,overload,hypersecretion,EQUAL
+crumbliness,overload,overheating,EQUAL
+crumbliness,severity,congestion,EQUAL
+hyperacidity,momism,overcompensation,EQUAL
+hyperacidity,momism,hypervelocity,EQUAL
+hyperacidity,overload,hypersecretion,EQUAL
+hyperacidity,overload,overheating,EQUAL
+hyperacidity,severity,congestion,EQUAL
+overcompensation,momism,overindulgence,EQUAL
+overcompensation,momism,congestion,EQUAL
+overcompensation,overload,hypersecretion,EQUAL
+overcompensation,overload,overheating,EQUAL
+hypersecretion,momism,congestion,EQUAL
+hypersecretion,momism,hypervelocity,EQUAL
+overheating,momism,congestion,EQUAL
+overheating,momism,hypervelocity,EQUAL
+congestion,momism,hypervelocity,EQUAL
+last word,nihil obstat,interdiction,EQUAL
+pronouncement,nihil obstat,interdiction,EQUAL
+oldster,old-timer,spinster,EQUAL
+old-timer,oldster,spinster,EQUAL
+wolf pup,lion cub,bear cub,EQUAL
+wolf pup,lion cub,tiger cub,EQUAL
+wolf pup,eaglet,owlet,EQUAL
+wolf pup,eaglet,peachick,EQUAL
+wolf pup,eaglet,duckling,EQUAL
+wolf pup,eaglet,gosling,EQUAL
+wolf pup,eaglet,cygnet,EQUAL
+wolf pup,eaglet,codling,EQUAL
+wolf pup,eaglet,elver,EQUAL
+wolf pup,foal,piglet,EQUAL
+wolf pup,heifer,bullock [n02403820],EQUAL
+wolf pup,heifer,kid,EQUAL
+wolf pup,heifer,fawn,EQUAL
+wolf pup,damsel,kiddy,EQUAL
+wolf pup,damsel,little brother,EQUAL
+wolf pup,damsel,little sister,EQUAL
+wolf pup,damsel,princeling,EQUAL
+puppy,lion cub,bear cub,EQUAL
+puppy,lion cub,tiger cub,EQUAL
+puppy,eaglet,owlet,EQUAL
+puppy,eaglet,peachick,EQUAL
+puppy,eaglet,duckling,EQUAL
+puppy,eaglet,gosling,EQUAL
+puppy,eaglet,cygnet,EQUAL
+puppy,eaglet,codling,EQUAL
+puppy,eaglet,elver,EQUAL
+puppy,foal,piglet,EQUAL
+puppy,heifer,bullock [n02403820],EQUAL
+puppy,heifer,kid,EQUAL
+puppy,heifer,fawn,EQUAL
+puppy,damsel,kiddy,EQUAL
+puppy,damsel,little brother,EQUAL
+puppy,damsel,little sister,EQUAL
+puppy,damsel,princeling,EQUAL
+lion cub,wolf pup,puppy,EQUAL
+lion cub,wolf pup,bear cub,EQUAL
+lion cub,eaglet,owlet,EQUAL
+lion cub,eaglet,peachick,EQUAL
+lion cub,eaglet,duckling,EQUAL
+lion cub,eaglet,gosling,EQUAL
+lion cub,eaglet,cygnet,EQUAL
+lion cub,eaglet,codling,EQUAL
+lion cub,eaglet,elver,EQUAL
+lion cub,foal,piglet,EQUAL
+lion cub,heifer,bullock [n02403820],EQUAL
+lion cub,heifer,kid,EQUAL
+lion cub,heifer,fawn,EQUAL
+lion cub,damsel,kiddy,EQUAL
+lion cub,damsel,little brother,EQUAL
+lion cub,damsel,little sister,EQUAL
+lion cub,damsel,princeling,EQUAL
+bear cub,wolf pup,tiger cub,EQUAL
+bear cub,eaglet,owlet,EQUAL
+bear cub,eaglet,peachick,EQUAL
+bear cub,eaglet,duckling,EQUAL
+bear cub,eaglet,gosling,EQUAL
+bear cub,eaglet,cygnet,EQUAL
+bear cub,eaglet,codling,EQUAL
+bear cub,eaglet,elver,EQUAL
+bear cub,foal,piglet,EQUAL
+bear cub,heifer,bullock [n02403820],EQUAL
+bear cub,heifer,kid,EQUAL
+bear cub,heifer,fawn,EQUAL
+bear cub,damsel,kiddy,EQUAL
+bear cub,damsel,little brother,EQUAL
+bear cub,damsel,little sister,EQUAL
+bear cub,damsel,princeling,EQUAL
+tiger cub,eaglet,owlet,EQUAL
+tiger cub,eaglet,peachick,EQUAL
+tiger cub,eaglet,duckling,EQUAL
+tiger cub,eaglet,gosling,EQUAL
+tiger cub,eaglet,cygnet,EQUAL
+tiger cub,eaglet,codling,EQUAL
+tiger cub,eaglet,elver,EQUAL
+tiger cub,foal,piglet,EQUAL
+tiger cub,heifer,bullock [n02403820],EQUAL
+tiger cub,heifer,kid,EQUAL
+tiger cub,heifer,fawn,EQUAL
+tiger cub,damsel,kiddy,EQUAL
+tiger cub,damsel,little brother,EQUAL
+tiger cub,damsel,little sister,EQUAL
+tiger cub,damsel,princeling,EQUAL
+eaglet,wolf pup,puppy,EQUAL
+eaglet,wolf pup,lion cub,EQUAL
+eaglet,wolf pup,bear cub,EQUAL
+eaglet,wolf pup,tiger cub,EQUAL
+eaglet,wolf pup,heifer,EQUAL
+eaglet,wolf pup,bullock [n02403820],EQUAL
+eaglet,wolf pup,kid,EQUAL
+eaglet,wolf pup,fawn,EQUAL
+eaglet,wolf pup,codling,EQUAL
+eaglet,wolf pup,elver,EQUAL
+eaglet,peachick,duckling,EQUAL
+eaglet,peachick,gosling,EQUAL
+eaglet,peachick,cygnet,EQUAL
+eaglet,kitten,foal,EQUAL
+eaglet,kitten,piglet,EQUAL
+eaglet,damsel,kiddy,EQUAL
+eaglet,damsel,little brother,EQUAL
+eaglet,damsel,little sister,EQUAL
+eaglet,damsel,princeling,EQUAL
+owlet,wolf pup,heifer,EQUAL
+owlet,wolf pup,bullock [n02403820],EQUAL
+owlet,wolf pup,kid,EQUAL
+owlet,wolf pup,fawn,EQUAL
+owlet,wolf pup,codling,EQUAL
+owlet,wolf pup,elver,EQUAL
+owlet,peachick,duckling,EQUAL
+owlet,peachick,gosling,EQUAL
+owlet,peachick,cygnet,EQUAL
+owlet,kitten,foal,EQUAL
+owlet,kitten,piglet,EQUAL
+owlet,damsel,kiddy,EQUAL
+owlet,damsel,little brother,EQUAL
+owlet,damsel,little sister,EQUAL
+owlet,damsel,princeling,EQUAL
+peachick,wolf pup,heifer,EQUAL
+peachick,wolf pup,bullock [n02403820],EQUAL
+peachick,wolf pup,kid,EQUAL
+peachick,wolf pup,fawn,EQUAL
+peachick,wolf pup,codling,EQUAL
+peachick,wolf pup,elver,EQUAL
+peachick,eaglet,owlet,EQUAL
+peachick,eaglet,duckling,EQUAL
+peachick,eaglet,gosling,EQUAL
+peachick,eaglet,cygnet,EQUAL
+peachick,kitten,foal,EQUAL
+peachick,kitten,piglet,EQUAL
+peachick,damsel,kiddy,EQUAL
+peachick,damsel,little brother,EQUAL
+peachick,damsel,little sister,EQUAL
+peachick,damsel,princeling,EQUAL
+duckling,wolf pup,heifer,EQUAL
+duckling,wolf pup,bullock [n02403820],EQUAL
+duckling,wolf pup,kid,EQUAL
+duckling,wolf pup,fawn,EQUAL
+duckling,wolf pup,codling,EQUAL
+duckling,wolf pup,elver,EQUAL
+duckling,kitten,foal,EQUAL
+duckling,kitten,piglet,EQUAL
+duckling,damsel,kiddy,EQUAL
+duckling,damsel,little brother,EQUAL
+duckling,damsel,little sister,EQUAL
+duckling,damsel,princeling,EQUAL
+gosling,wolf pup,heifer,EQUAL
+gosling,wolf pup,bullock [n02403820],EQUAL
+gosling,wolf pup,kid,EQUAL
+gosling,wolf pup,fawn,EQUAL
+gosling,wolf pup,codling,EQUAL
+gosling,wolf pup,elver,EQUAL
+gosling,kitten,foal,EQUAL
+gosling,kitten,piglet,EQUAL
+gosling,damsel,kiddy,EQUAL
+gosling,damsel,little brother,EQUAL
+gosling,damsel,little sister,EQUAL
+gosling,damsel,princeling,EQUAL
+cygnet,wolf pup,heifer,EQUAL
+cygnet,wolf pup,bullock [n02403820],EQUAL
+cygnet,wolf pup,kid,EQUAL
+cygnet,wolf pup,fawn,EQUAL
+cygnet,wolf pup,codling,EQUAL
+cygnet,wolf pup,elver,EQUAL
+cygnet,duckling,gosling,EQUAL
+cygnet,kitten,foal,EQUAL
+cygnet,kitten,piglet,EQUAL
+cygnet,damsel,kiddy,EQUAL
+cygnet,damsel,little brother,EQUAL
+cygnet,damsel,little sister,EQUAL
+cygnet,damsel,princeling,EQUAL
+littleneck,wolf pup,puppy,EQUAL
+littleneck,wolf pup,lion cub,EQUAL
+littleneck,wolf pup,bear cub,EQUAL
+littleneck,wolf pup,tiger cub,EQUAL
+littleneck,wolf pup,eaglet,EQUAL
+littleneck,wolf pup,owlet,EQUAL
+littleneck,wolf pup,peachick,EQUAL
+littleneck,wolf pup,duckling,EQUAL
+littleneck,wolf pup,gosling,EQUAL
+littleneck,wolf pup,cygnet,EQUAL
+littleneck,wolf pup,kitten,EQUAL
+littleneck,wolf pup,foal,EQUAL
+littleneck,wolf pup,piglet,EQUAL
+littleneck,wolf pup,heifer,EQUAL
+littleneck,wolf pup,bullock [n02403820],EQUAL
+littleneck,wolf pup,kid,EQUAL
+littleneck,wolf pup,fawn,EQUAL
+littleneck,wolf pup,codling,EQUAL
+littleneck,wolf pup,elver,EQUAL
+littleneck,damsel,kiddy,EQUAL
+littleneck,damsel,little brother,EQUAL
+littleneck,damsel,little sister,EQUAL
+littleneck,damsel,princeling,EQUAL
+kitten,wolf pup,puppy,EQUAL
+kitten,wolf pup,bear cub,EQUAL
+kitten,lion cub,tiger cub,EQUAL
+kitten,eaglet,owlet,EQUAL
+kitten,eaglet,peachick,EQUAL
+kitten,eaglet,duckling,EQUAL
+kitten,eaglet,gosling,EQUAL
+kitten,eaglet,cygnet,EQUAL
+kitten,eaglet,codling,EQUAL
+kitten,eaglet,elver,EQUAL
+kitten,foal,piglet,EQUAL
+kitten,heifer,bullock [n02403820],EQUAL
+kitten,heifer,kid,EQUAL
+kitten,heifer,fawn,EQUAL
+kitten,damsel,kiddy,EQUAL
+kitten,damsel,little brother,EQUAL
+kitten,damsel,little sister,EQUAL
+kitten,damsel,princeling,EQUAL
+foal,wolf pup,puppy,EQUAL
+foal,wolf pup,lion cub,EQUAL
+foal,wolf pup,bear cub,EQUAL
+foal,wolf pup,tiger cub,EQUAL
+foal,eaglet,codling,EQUAL
+foal,eaglet,elver,EQUAL
+foal,heifer,bullock [n02403820],EQUAL
+foal,heifer,kid,EQUAL
+foal,heifer,fawn,EQUAL
+foal,damsel,kiddy,EQUAL
+foal,damsel,little brother,EQUAL
+foal,damsel,little sister,EQUAL
+foal,damsel,princeling,EQUAL
+piglet,eaglet,codling,EQUAL
+piglet,eaglet,elver,EQUAL
+piglet,heifer,bullock [n02403820],EQUAL
+piglet,heifer,kid,EQUAL
+piglet,heifer,fawn,EQUAL
+piglet,damsel,kiddy,EQUAL
+piglet,damsel,little brother,EQUAL
+piglet,damsel,little sister,EQUAL
+piglet,damsel,princeling,EQUAL
+heifer,wolf pup,puppy,EQUAL
+heifer,wolf pup,lion cub,EQUAL
+heifer,wolf pup,bear cub,EQUAL
+heifer,wolf pup,tiger cub,EQUAL
+heifer,eaglet,codling,EQUAL
+heifer,eaglet,elver,EQUAL
+heifer,damsel,kiddy,EQUAL
+heifer,damsel,little brother,EQUAL
+heifer,damsel,little sister,EQUAL
+heifer,damsel,princeling,EQUAL
+bullock [n02403820],eaglet,codling,EQUAL
+bullock [n02403820],eaglet,elver,EQUAL
+bullock [n02403820],damsel,kiddy,EQUAL
+bullock [n02403820],damsel,little brother,EQUAL
+bullock [n02403820],damsel,little sister,EQUAL
+bullock [n02403820],damsel,princeling,EQUAL
+kid,eaglet,codling,EQUAL
+kid,eaglet,elver,EQUAL
+kid,heifer,bullock [n02403820],EQUAL
+kid,damsel,kiddy,EQUAL
+kid,damsel,little brother,EQUAL
+kid,damsel,little sister,EQUAL
+kid,damsel,princeling,EQUAL
+fawn,eaglet,codling,EQUAL
+fawn,eaglet,elver,EQUAL
+fawn,heifer,bullock [n02403820],EQUAL
+fawn,heifer,kid,EQUAL
+fawn,damsel,kiddy,EQUAL
+fawn,damsel,little brother,EQUAL
+fawn,damsel,little sister,EQUAL
+fawn,damsel,princeling,EQUAL
+codling,damsel,kiddy,EQUAL
+codling,damsel,little brother,EQUAL
+codling,damsel,little sister,EQUAL
+codling,damsel,princeling,EQUAL
+elver,damsel,kiddy,EQUAL
+elver,damsel,little brother,EQUAL
+elver,damsel,little sister,EQUAL
+elver,damsel,princeling,EQUAL
+damsel,wolf pup,puppy,EQUAL
+damsel,wolf pup,lion cub,EQUAL
+damsel,wolf pup,bear cub,EQUAL
+damsel,wolf pup,tiger cub,EQUAL
+damsel,wolf pup,eaglet,EQUAL
+damsel,wolf pup,owlet,EQUAL
+damsel,wolf pup,peachick,EQUAL
+damsel,wolf pup,duckling,EQUAL
+damsel,wolf pup,gosling,EQUAL
+damsel,wolf pup,cygnet,EQUAL
+damsel,wolf pup,littleneck,EQUAL
+damsel,wolf pup,kitten,EQUAL
+damsel,wolf pup,foal,EQUAL
+damsel,wolf pup,piglet,EQUAL
+damsel,wolf pup,heifer,EQUAL
+damsel,wolf pup,bullock [n02403820],EQUAL
+damsel,wolf pup,kid,EQUAL
+damsel,wolf pup,fawn,EQUAL
+damsel,wolf pup,codling,EQUAL
+damsel,wolf pup,elver,EQUAL
+damsel,kiddy,little brother,EQUAL
+damsel,kiddy,princeling,EQUAL
+delinquent,wolf pup,puppy,EQUAL
+delinquent,wolf pup,lion cub,EQUAL
+delinquent,wolf pup,bear cub,EQUAL
+delinquent,wolf pup,tiger cub,EQUAL
+delinquent,wolf pup,eaglet,EQUAL
+delinquent,wolf pup,owlet,EQUAL
+delinquent,wolf pup,peachick,EQUAL
+delinquent,wolf pup,duckling,EQUAL
+delinquent,wolf pup,gosling,EQUAL
+delinquent,wolf pup,cygnet,EQUAL
+delinquent,wolf pup,littleneck,EQUAL
+delinquent,wolf pup,kitten,EQUAL
+delinquent,wolf pup,foal,EQUAL
+delinquent,wolf pup,piglet,EQUAL
+delinquent,wolf pup,heifer,EQUAL
+delinquent,wolf pup,bullock [n02403820],EQUAL
+delinquent,wolf pup,kid,EQUAL
+delinquent,wolf pup,fawn,EQUAL
+delinquent,wolf pup,codling,EQUAL
+delinquent,wolf pup,elver,EQUAL
+delinquent,wolf pup,damsel,EQUAL
+delinquent,wolf pup,kiddy,EQUAL
+delinquent,wolf pup,little brother,EQUAL
+delinquent,wolf pup,little sister,EQUAL
+delinquent,wolf pup,princeling,EQUAL
+kiddy,damsel,little brother,EQUAL
+kiddy,damsel,little sister,EQUAL
+kiddy,damsel,princeling,EQUAL
+little brother,damsel,little sister,EQUAL
+little sister,kiddy,princeling,EQUAL
+ex-gambler,ex-mayor,ex-president,EQUAL
+ex-mayor,ex-gambler,ex-president,EQUAL
+pause,diggings,bedfellow,EQUAL
+pause,diggings,sojourner,EQUAL
+pause,contingent,posse,EQUAL
+diggings,pause,contingent,EQUAL
+diggings,pause,posse,EQUAL
+diggings,pause,state of mind,EQUAL
+diggings,bedfellow,sojourner,EQUAL
+contingent,pause,state of mind,EQUAL
+contingent,diggings,bedfellow,EQUAL
+contingent,diggings,sojourner,EQUAL
+posse,pause,state of mind,EQUAL
+posse,diggings,bedfellow,EQUAL
+posse,diggings,sojourner,EQUAL
+bedfellow,pause,state of mind,EQUAL
+sojourner,pause,state of mind,EQUAL
+chef,hatchet man,prizefighter,EQUAL
+hatchet man,chef,prizefighter,EQUAL
+affray [n01176335],obstreperousness,yak,EQUAL
+obstreperousness,affray [n01176335],yak,EQUAL
+obstreperousness,affray [n01176335],affray [n07184545],EQUAL
+yak,affray [n01176335],affray [n07184545],EQUAL
+exorbitance,hyperbole,vaunt,EQUAL
+hyperbole,exorbitance,vaunt,EQUAL
+ovoid,chocolate egg,candy egg,EQUAL
+gib,gelding,bullock [n02403231],EQUAL
+myxine glutinosa,teredo,brachyuran,EQUAL
+migratory quail,teredo,brachyuran,EQUAL
+teredo,myxine glutinosa,migratory quail,EQUAL
+display,picturing,light,EQUAL
+common yellowthroat,bluewing,american gallinule,EQUAL
+common yellowthroat,bluewing,wilson's snipe,EQUAL
+bluewing,american gallinule,wilson's snipe,EQUAL
+american gallinule,bluewing,wilson's snipe,EQUAL
+ling,common yellowthroat,bluewing,EQUAL
+ling,common yellowthroat,american gallinule,EQUAL
+ling,common yellowthroat,wilson's snipe,EQUAL
+brookweed,common yellowthroat,bluewing,EQUAL
+brookweed,common yellowthroat,american gallinule,EQUAL
+brookweed,common yellowthroat,wilson's snipe,EQUAL
+brookweed,common yellowthroat,ling,EQUAL
+evening grosbeak,flicker,yellow-crowned night heron,EQUAL
+evening grosbeak,little chief hare,common raccoon,EQUAL
+evening grosbeak,canada wild rye,canada garlic,EQUAL
+evening grosbeak,canada wild rye,american dewberry,EQUAL
+evening grosbeak,canada wild rye,virginia chain fern,EQUAL
+new world jay,flicker,yellow-crowned night heron,EQUAL
+new world jay,little chief hare,common raccoon,EQUAL
+new world jay,canada wild rye,canada garlic,EQUAL
+new world jay,canada wild rye,american dewberry,EQUAL
+new world jay,canada wild rye,virginia chain fern,EQUAL
+flicker,evening grosbeak,new world jay,EQUAL
+flicker,evening grosbeak,yellow-crowned night heron,EQUAL
+flicker,little chief hare,common raccoon,EQUAL
+flicker,canada wild rye,canada garlic,EQUAL
+flicker,canada wild rye,american dewberry,EQUAL
+flicker,canada wild rye,virginia chain fern,EQUAL
+yellow-crowned night heron,little chief hare,common raccoon,EQUAL
+yellow-crowned night heron,canada wild rye,canada garlic,EQUAL
+yellow-crowned night heron,canada wild rye,american dewberry,EQUAL
+yellow-crowned night heron,canada wild rye,virginia chain fern,EQUAL
+bald-faced hornet,evening grosbeak,new world jay,EQUAL
+bald-faced hornet,evening grosbeak,flicker,EQUAL
+bald-faced hornet,evening grosbeak,yellow-crowned night heron,EQUAL
+bald-faced hornet,evening grosbeak,little chief hare,EQUAL
+bald-faced hornet,evening grosbeak,common raccoon,EQUAL
+bald-faced hornet,canada wild rye,canada garlic,EQUAL
+bald-faced hornet,canada wild rye,american dewberry,EQUAL
+bald-faced hornet,canada wild rye,virginia chain fern,EQUAL
+little chief hare,evening grosbeak,new world jay,EQUAL
+little chief hare,evening grosbeak,flicker,EQUAL
+little chief hare,evening grosbeak,yellow-crowned night heron,EQUAL
+little chief hare,canada wild rye,canada garlic,EQUAL
+little chief hare,canada wild rye,american dewberry,EQUAL
+little chief hare,canada wild rye,virginia chain fern,EQUAL
+common raccoon,canada wild rye,canada garlic,EQUAL
+common raccoon,canada wild rye,american dewberry,EQUAL
+common raccoon,canada wild rye,virginia chain fern,EQUAL
+canada wild rye,evening grosbeak,new world jay,EQUAL
+canada wild rye,evening grosbeak,flicker,EQUAL
+canada wild rye,evening grosbeak,yellow-crowned night heron,EQUAL
+canada wild rye,evening grosbeak,bald-faced hornet,EQUAL
+canada wild rye,evening grosbeak,little chief hare,EQUAL
+canada wild rye,evening grosbeak,common raccoon,EQUAL
+canada wild rye,canada garlic,american dewberry,EQUAL
+canada wild rye,canada garlic,virginia chain fern,EQUAL
+canada garlic,canada wild rye,american dewberry,EQUAL
+canada garlic,canada wild rye,virginia chain fern,EQUAL
+american dewberry,canada wild rye,virginia chain fern,EQUAL
+carancha,south american poison toad,crab-eating opossum,EQUAL
+carancha,south american poison toad,crab-eating raccoon,EQUAL
+south american poison toad,carancha,crab-eating opossum,EQUAL
+south american poison toad,carancha,crab-eating raccoon,EQUAL
+grigri,bush shrike,ring-necked parakeet,EQUAL
+bastard indigo,banded palm civet,taguan,EQUAL
+muzhik,dacha,sputnik,EQUAL
+luger,reich,luftwaffe,EQUAL
+spandau,reich,luftwaffe,EQUAL
+reich,luger,spandau,EQUAL
+john dory,old world jay,old world scops owl,EQUAL
+john dory,wild licorice,broad buckler-fern,EQUAL
+old world jay,john dory,allice shad,EQUAL
+old world jay,john dory,brill,EQUAL
+old world jay,wild licorice,broad buckler-fern,EQUAL
+old world scops owl,john dory,allice shad,EQUAL
+old world scops owl,john dory,brill,EQUAL
+old world scops owl,wild licorice,broad buckler-fern,EQUAL
+allice shad,wild licorice,broad buckler-fern,EQUAL
+brill,wild licorice,broad buckler-fern,EQUAL
+wild licorice,john dory,old world jay,EQUAL
+wild licorice,john dory,old world scops owl,EQUAL
+wild licorice,john dory,allice shad,EQUAL
+wild licorice,john dory,brill,EQUAL
+fleet street,dphil,downing street,EQUAL
+fleet street,dphil,windsor,EQUAL
+fleet street,dphil,whitehall,EQUAL
+dphil,downing street,windsor,EQUAL
+dphil,downing street,whitehall,EQUAL
+downing street,windsor,whitehall,EQUAL
+windsor,downing street,whitehall,EQUAL
+miniature schnauzer,mile,small fortune,EQUAL
+giant schnauzer,shoestring,nose,EQUAL
+jungle cock,tabby,jennet,EQUAL
+jungle cock,tabby,nanny,EQUAL
+jungle cock,bondwoman,masseuse,EQUAL
+jungle cock,bondwoman,spokeswoman,EQUAL
+jungle cock,goddaughter,granddaughter,EQUAL
+jungle cock,goddaughter,kinswoman,EQUAL
+jungle cock,goddaughter,poster girl,EQUAL
+jungle hen,tom,jack,EQUAL
+jungle hen,tom,billy,EQUAL
+jungle hen,bondman,masseur,EQUAL
+jungle hen,bondman,spokesman,EQUAL
+jungle hen,godson,grandson,EQUAL
+jungle hen,godson,kinsman,EQUAL
+jungle hen,godson,poster boy,EQUAL
+moorhen,tom,jack,EQUAL
+moorhen,tom,billy,EQUAL
+moorhen,bondman,masseur,EQUAL
+moorhen,bondman,spokesman,EQUAL
+moorhen,godson,grandson,EQUAL
+moorhen,godson,kinsman,EQUAL
+moorhen,godson,poster boy,EQUAL
+moorcock,tabby,jennet,EQUAL
+moorcock,tabby,nanny,EQUAL
+moorcock,bondwoman,masseuse,EQUAL
+moorcock,bondwoman,spokeswoman,EQUAL
+moorcock,goddaughter,granddaughter,EQUAL
+moorcock,goddaughter,kinswoman,EQUAL
+moorcock,goddaughter,poster girl,EQUAL
+tom,jungle hen,moorhen,EQUAL
+tom,jennet,nanny,EQUAL
+tom,bondwoman,masseuse,EQUAL
+tom,bondwoman,spokeswoman,EQUAL
+tom,goddaughter,granddaughter,EQUAL
+tom,goddaughter,kinswoman,EQUAL
+tom,goddaughter,poster girl,EQUAL
+tabby,jungle cock,moorcock,EQUAL
+tabby,jack,billy,EQUAL
+tabby,bondman,masseur,EQUAL
+tabby,bondman,spokesman,EQUAL
+tabby,godson,grandson,EQUAL
+tabby,godson,kinsman,EQUAL
+tabby,godson,poster boy,EQUAL
+jack,bondwoman,masseuse,EQUAL
+jack,bondwoman,spokeswoman,EQUAL
+jack,goddaughter,granddaughter,EQUAL
+jack,goddaughter,kinswoman,EQUAL
+jack,goddaughter,poster girl,EQUAL
+jennet,bondman,masseur,EQUAL
+jennet,bondman,spokesman,EQUAL
+jennet,godson,grandson,EQUAL
+jennet,godson,kinsman,EQUAL
+jennet,godson,poster boy,EQUAL
+billy,bondwoman,masseuse,EQUAL
+billy,bondwoman,spokeswoman,EQUAL
+billy,goddaughter,granddaughter,EQUAL
+billy,goddaughter,kinswoman,EQUAL
+billy,goddaughter,poster girl,EQUAL
+nanny,bondman,masseur,EQUAL
+nanny,bondman,spokesman,EQUAL
+nanny,godson,grandson,EQUAL
+nanny,godson,kinsman,EQUAL
+nanny,godson,poster boy,EQUAL
+baritone,jungle hen,moorhen,EQUAL
+baritone,jungle hen,tabby,EQUAL
+baritone,jungle hen,jennet,EQUAL
+baritone,jungle hen,nanny,EQUAL
+baritone,jungle hen,goddaughter,EQUAL
+baritone,jungle hen,granddaughter,EQUAL
+baritone,jungle hen,kinswoman,EQUAL
+baritone,jungle hen,poster girl,EQUAL
+baritone,jungle hen,gynoecium,EQUAL
+baritone,bondwoman,masseuse,EQUAL
+baritone,bondwoman,spokeswoman,EQUAL
+bondman,jungle hen,moorhen,EQUAL
+bondman,jungle hen,tabby,EQUAL
+bondman,jungle hen,jennet,EQUAL
+bondman,jungle hen,nanny,EQUAL
+bondman,goddaughter,granddaughter,EQUAL
+bondman,goddaughter,kinswoman,EQUAL
+bondman,goddaughter,poster girl,EQUAL
+bondman,masseuse,spokeswoman,EQUAL
+bondwoman,jungle cock,moorcock,EQUAL
+bondwoman,jungle cock,tom,EQUAL
+bondwoman,jungle cock,jack,EQUAL
+bondwoman,jungle cock,billy,EQUAL
+bondwoman,godson,grandson,EQUAL
+bondwoman,godson,kinsman,EQUAL
+bondwoman,godson,poster boy,EQUAL
+bondwoman,masseur,spokesman,EQUAL
+canary,jungle cock,moorcock,EQUAL
+canary,jungle cock,tom,EQUAL
+canary,jungle cock,jack,EQUAL
+canary,jungle cock,billy,EQUAL
+canary,jungle cock,godson,EQUAL
+canary,jungle cock,grandson,EQUAL
+canary,jungle cock,kinsman,EQUAL
+canary,jungle cock,poster boy,EQUAL
+canary,jungle cock,androecium,EQUAL
+canary,bondman,masseur,EQUAL
+canary,bondman,spokesman,EQUAL
+goddaughter,jungle cock,moorcock,EQUAL
+goddaughter,jungle cock,tom,EQUAL
+goddaughter,jungle cock,jack,EQUAL
+goddaughter,jungle cock,billy,EQUAL
+goddaughter,bondman,masseur,EQUAL
+goddaughter,bondman,spokesman,EQUAL
+godson,jungle hen,moorhen,EQUAL
+godson,jungle hen,tabby,EQUAL
+godson,jungle hen,jennet,EQUAL
+godson,jungle hen,nanny,EQUAL
+godson,bondwoman,masseuse,EQUAL
+godson,bondwoman,spokeswoman,EQUAL
+granddaughter,bondman,masseur,EQUAL
+granddaughter,bondman,spokesman,EQUAL
+grandson,bondwoman,masseuse,EQUAL
+grandson,bondwoman,spokeswoman,EQUAL
+kinsman,bondwoman,masseuse,EQUAL
+kinsman,bondwoman,spokeswoman,EQUAL
+kinsman,goddaughter,granddaughter,EQUAL
+kinswoman,bondman,masseur,EQUAL
+kinswoman,bondman,spokesman,EQUAL
+kinswoman,godson,grandson,EQUAL
+masseur,bondwoman,spokeswoman,EQUAL
+masseur,goddaughter,poster girl,EQUAL
+masseuse,bondman,spokesman,EQUAL
+masseuse,godson,poster boy,EQUAL
+poster boy,bondwoman,spokeswoman,EQUAL
+poster boy,goddaughter,granddaughter,EQUAL
+poster boy,goddaughter,kinswoman,EQUAL
+poster girl,bondman,spokesman,EQUAL
+poster girl,godson,grandson,EQUAL
+poster girl,godson,kinsman,EQUAL
+spokesman,bondwoman,masseuse,EQUAL
+gynoecium,jungle cock,moorcock,EQUAL
+gynoecium,jungle cock,tom,EQUAL
+gynoecium,jungle cock,jack,EQUAL
+gynoecium,jungle cock,billy,EQUAL
+gynoecium,jungle cock,godson,EQUAL
+gynoecium,jungle cock,grandson,EQUAL
+gynoecium,jungle cock,kinsman,EQUAL
+gynoecium,jungle cock,poster boy,EQUAL
+gynoecium,bondman,masseur,EQUAL
+gynoecium,bondman,spokesman,EQUAL
+androecium,jungle hen,moorhen,EQUAL
+androecium,jungle hen,tabby,EQUAL
+androecium,jungle hen,jennet,EQUAL
+androecium,jungle hen,nanny,EQUAL
+androecium,jungle hen,goddaughter,EQUAL
+androecium,jungle hen,granddaughter,EQUAL
+androecium,jungle hen,kinswoman,EQUAL
+androecium,jungle hen,poster girl,EQUAL
+androecium,bondwoman,masseuse,EQUAL
+androecium,bondwoman,spokeswoman,EQUAL
+lion cub,peahen,pen,EQUAL
+tiger cub,peahen,pen,EQUAL
+peachick,lioness,tigress,EQUAL
+peachick,lioness,nanny,EQUAL
+peahen,lion cub,tiger cub,EQUAL
+peahen,lion cub,kid,EQUAL
+pen,lion cub,kid,EQUAL
+cygnet,lioness,tigress,EQUAL
+cygnet,lioness,nanny,EQUAL
+lioness,peachick,cygnet,EQUAL
+kid,lioness,tigress,EQUAL
+nanny,lion cub,tiger cub,EQUAL
+glare,static,quarrel,SECOND
+streak,standard,imprint,SECOND
+nude,skinny-dip,skinny-dipper,SECOND
+flying colors,extinction,span,FIRST
+extinction,flying colors,checkmate,SECOND
+hail,smack,acclaim,SECOND
+identity,match,contrary,SECOND
+sucker punch,sleeper,skid,SECOND
+flophouse,hash house,pennywhistle,FIRST
+prune,raisin,powdered milk,FIRST
+powdered milk,prune,nonfat dry milk,SECOND
+camp chair,tick,downiness,FIRST
+stricture,reprobation,castigation,SECOND
+stricture,castigation,excoriation,FIRST
+castigation,stricture,berating,SECOND
+munch,giant schnauzer,cannon cracker,FIRST
+giant schnauzer,munch,sawmill,SECOND
+cannon cracker,munch,size,SECOND
+cannon cracker,munch,small fortune,SECOND
+sawmill,giant schnauzer,schooner,SECOND
+schooner,sawmill,scoop,SECOND
+size,munch,mile,SECOND
+size,cannon cracker,numerousness,SECOND
+legion,cannon cracker,armada,SECOND
+mile,munch,small fortune,SECOND
+notch,protoceratops,cubbyhole,SECOND
+protoceratops,notch,tubule,SECOND
+protoceratops,notch,valvule,SECOND
+protoceratops,notch,snatch,SECOND
+protoceratops,sip,appendicle,SECOND
+protoceratops,sip,snatch,SECOND
+protoceratops,toucanet,aegina,FIRST
+protoceratops,aegina,baby grand,FIRST
+protoceratops,aegina,cell,FIRST
+protoceratops,aegina,valvule,FIRST
+protoceratops,aegina,snatch,FIRST
+protoceratops,appendicle,baby grand,SECOND
+protoceratops,appendicle,tubule,FIRST
+toucanet,protoceratops,least bittern,SECOND
+appendicle,notch,valvule,SECOND
+appendicle,notch,snatch,SECOND
+appendicle,sip,snatch,SECOND
+baby grand,notch,valvule,SECOND
+baby grand,notch,snatch,SECOND
+baby grand,sip,snatch,SECOND
+baby grand,protoceratops,kitchenette,SECOND
+baby grand,brad,capsule,FIRST
+baby grand,capsule,cell,FIRST
+baby grand,capsule,kitchenette,FIRST
+baby grand,capsule,snatch,FIRST
+baby grand,cell,valvule,SECOND
+brad,baby grand,stove bolt,SECOND
+brad,stove bolt,valvule,FIRST
+capsule,notch,valvule,SECOND
+capsule,baby grand,gripsack,SECOND
+capsule,cell,valvule,SECOND
+capsule,gripsack,valvule,FIRST
+cell,notch,spherule,SECOND
+cell,sip,spherule,SECOND
+cell,protoceratops,spherule,SECOND
+cell,appendicle,spherule,SECOND
+cell,narrow margin,spherule,SECOND
+cell,tubule,spherule,SECOND
+cubbyhole,notch,narrow margin,SECOND
+cubbyhole,sip,narrow margin,SECOND
+cubbyhole,sip,nose,SECOND
+cubbyhole,protoceratops,nose,SECOND
+cubbyhole,narrow margin,recess,SECOND
+cubbyhole,nose,recess,SECOND
+dinky,baby grand,doodlebug,SECOND
+dinky,doodlebug,valvule,FIRST
+kitchenette,notch,valvule,SECOND
+kitchenette,baby grand,knobble,SECOND
+kitchenette,knobble,valvule,FIRST
+kitchenette,knobble,snatch,FIRST
+kitchenette,knobble,spherule,FIRST
+slip,notch,nodule,SECOND
+slip,sip,shoestring,SECOND
+slip,protoceratops,shoestring,SECOND
+slip,cell,nodule,SECOND
+slip,nodule,shoestring,FIRST
+narrow margin,sip,nose,SECOND
+narrow margin,protoceratops,nose,SECOND
+tubule,notch,valvule,SECOND
+tubule,notch,snatch,SECOND
+tubule,sip,valvule,SECOND
+tubule,sip,brooklet,SECOND
+tubule,protoceratops,brooklet,SECOND
+tubule,cell,snatch,SECOND
+tubule,cell,brooklet,SECOND
+tubule,lunate bone,snatch,FIRST
+tubule,lunate bone,brooklet,FIRST
+lunate bone,notch,valvule,SECOND
+lunate bone,sip,valvule,SECOND
+valvule,notch,brooklet,SECOND
+valvule,sip,brooklet,SECOND
+manual,notch,snatch,SECOND
+manual,sip,snatch,SECOND
+snatch,notch,brooklet,SECOND
+snatch,cell,brooklet,SECOND
+squad,notch,few,SECOND
+squad,sip,few,SECOND
+squad,cell,few,SECOND
+squad,escadrille,few,FIRST
+brooklet,tubule,pond,SECOND
+brooklet,valvule,pond,SECOND
+brooklet,snatch,pond,SECOND
+brooklet,pond,rivulet,SECOND
+starlet,protoceratops,nutlet,SECOND
+starlet,cell,nutlet,SECOND
+starlet,valvule,nutlet,SECOND
+starlet,snatch,nutlet,SECOND
+nybble,protoceratops,shoestring,SECOND
+nybble,cell,shoestring,SECOND
+shoestring,protoceratops,nose,SECOND
+shoestring,cell,nose,SECOND
+run,camisole,step,SECOND
+camisole,run,jimmy,SECOND
+camisole,jacket,jimmy,FIRST
+jungle cock,turkey cock,wood drake,FIRST
+jungle cock,wood drake,tom,FIRST
+jungle cock,tom,bondman,FIRST
+jungle cock,tom,godson,FIRST
+jungle cock,baritone,androecium,SECOND
+jungle cock,godson,androecium,FIRST
+blackcock,jungle cock,moorcock,SECOND
+tom,jungle cock,jack,SECOND
+jack,tom,billy,SECOND
+billy,jack,roebuck,SECOND
+bondman,jungle cock,man [n10289176],SECOND
+bondman,godson,man [n10289176],SECOND
+bondman,man [n10289176],androecium,FIRST
+godson,jungle cock,kinsman,SECOND
+godson,jungle cock,poster boy,SECOND
+godson,bondman,grandson,SECOND
+godson,grandson,kinsman,FIRST
+godson,grandson,poster boy,FIRST
+jungle hen,moorhen,shelduck,FIRST
+jungle hen,shelduck,tabby,FIRST
+jungle hen,tabby,actress,FIRST
+jungle hen,tabby,flibbertigibbet,FIRST
+jungle hen,giantess,actress,SECOND
+jungle hen,giantess,canary,SECOND
+jungle hen,canary,gynoecium,SECOND
+jungle hen,flibbertigibbet,gynoecium,FIRST
+moorhen,jungle hen,peahen,SECOND
+shelduck,jungle hen,pen,SECOND
+tabby,jungle hen,jennet,SECOND
+tabby,leopardess,jennet,FIRST
+leopardess,tabby,lioness,SECOND
+jennet,tabby,nanny,SECOND
+giantess,jungle hen,goddess,SECOND
+giantess,ogress,goddess,FIRST
+actress,jungle hen,ballerina,SECOND
+actress,jungle hen,barmaid,SECOND
+actress,giantess,canary,SECOND
+actress,giantess,confidante,SECOND
+actress,giantess,flibbertigibbet,SECOND
+actress,giantess,kinswoman,SECOND
+actress,giantess,gynoecium,SECOND
+actress,ballerina,confidante,FIRST
+actress,ballerina,flibbertigibbet,FIRST
+actress,ballerina,gynoecium,FIRST
+actress,barmaid,flibbertigibbet,FIRST
+actress,barmaid,gynoecium,FIRST
+barmaid,jungle hen,check girl,SECOND
+barmaid,giantess,usherette,SECOND
+barmaid,canary,check girl,SECOND
+barmaid,check girl,flibbertigibbet,FIRST
+barmaid,check girl,gynoecium,FIRST
+canary,jungle hen,confidante,SECOND
+canary,barmaid,comedienne,SECOND
+canary,comedienne,confidante,FIRST
+check girl,giantess,usherette,SECOND
+flibbertigibbet,jungle hen,goddaughter,SECOND
+goddaughter,jungle hen,kinswoman,SECOND
+goddaughter,actress,granddaughter,SECOND
+goddaughter,flibbertigibbet,granddaughter,SECOND
+goddaughter,granddaughter,kinswoman,FIRST
+kinswoman,jungle hen,lesbian,SECOND
+momism,overindulgence,overload,FIRST
+momism,overload,severity,SECOND
+overindulgence,overload,severity,SECOND
+overindulgence,overload,hirsuteness,SECOND
+overload,momism,hypersecretion,SECOND
+severity,momism,hirsuteness,SECOND
+severity,overfeeding,hirsuteness,SECOND
+crumbliness,overindulgence,hyperacidity,SECOND
+crumbliness,severity,hyperacidity,SECOND
+overcompensation,momism,hypervelocity,SECOND
+overcompensation,overfeeding,hypervelocity,SECOND
+hypersecretion,overload,overheating,SECOND
+nihil obstat,last word,interdiction,SECOND
+nihil obstat,pronouncement,interdiction,SECOND
+wolf pup,puppy,lion cub,FIRST
+wolf pup,puppy,kitten,FIRST
+wolf pup,lion cub,foal,FIRST
+wolf pup,lion cub,heifer,FIRST
+wolf pup,eaglet,littleneck,FIRST
+wolf pup,eaglet,heifer,SECOND
+wolf pup,littleneck,damsel,FIRST
+wolf pup,kitten,damsel,FIRST
+wolf pup,foal,damsel,FIRST
+wolf pup,damsel,delinquent,FIRST
+lion cub,wolf pup,tiger cub,SECOND
+lion cub,tiger cub,kitten,FIRST
+lion cub,kitten,damsel,FIRST
+eaglet,wolf pup,peachick,SECOND
+eaglet,owlet,peachick,FIRST
+eaglet,peachick,kitten,FIRST
+eaglet,kitten,damsel,FIRST
+duckling,eaglet,cygnet,SECOND
+duckling,gosling,cygnet,FIRST
+kitten,eaglet,foal,SECOND
+kitten,littleneck,foal,SECOND
+kitten,heifer,damsel,FIRST
+foal,wolf pup,piglet,SECOND
+foal,eaglet,piglet,SECOND
+foal,littleneck,piglet,SECOND
+foal,heifer,damsel,FIRST
+piglet,heifer,damsel,FIRST
+heifer,wolf pup,fawn,SECOND
+heifer,kitten,fawn,SECOND
+heifer,foal,fawn,SECOND
+heifer,piglet,fawn,SECOND
+heifer,bullock [n02403820],kid,FIRST
+heifer,kid,fawn,FIRST
+codling,wolf pup,elver,SECOND
+codling,kitten,elver,SECOND
+damsel,wolf pup,kiddy,SECOND
+damsel,kiddy,little sister,SECOND
+little brother,damsel,princeling,SECOND
+pause,diggings,contingent,SECOND
+pause,diggings,state of mind,SECOND
+diggings,pause,bedfellow,SECOND
+contingent,pause,posse,SECOND
+bedfellow,diggings,sojourner,SECOND
+affray [n01176335],obstreperousness,affray [n07184545],SECOND
+chocolate egg,candy egg,ovoid,FIRST
+gelding,gib,bullock [n02403231],SECOND
+myxine glutinosa,migratory quail,teredo,FIRST
+teredo,myxine glutinosa,brachyuran,SECOND
+picturing,display,light,SECOND
+common yellowthroat,bluewing,ling,FIRST
+common yellowthroat,ling,brookweed,FIRST
+bluewing,common yellowthroat,american gallinule,SECOND
+evening grosbeak,new world jay,flicker,FIRST
+evening grosbeak,flicker,little chief hare,FIRST
+evening grosbeak,bald-faced hornet,little chief hare,SECOND
+evening grosbeak,bald-faced hornet,canada wild rye,FIRST
+little chief hare,evening grosbeak,common raccoon,SECOND
+canada wild rye,evening grosbeak,canada garlic,SECOND
+crab-eating opossum,carancha,crab-eating raccoon,SECOND
+bush shrike,ring-necked parakeet,grigri,FIRST
+banded palm civet,taguan,bastard indigo,FIRST
+dacha,sputnik,muzhik,FIRST
+luger,spandau,reich,FIRST
+reich,luger,luftwaffe,SECOND
+john dory,old world jay,allice shad,SECOND
+john dory,old world jay,brill,SECOND
+john dory,old world jay,wild licorice,FIRST
+old world jay,john dory,old world scops owl,SECOND
+allice shad,old world jay,brill,SECOND
+wild licorice,john dory,broad buckler-fern,SECOND
+dphil,fleet street,downing street,SECOND
+downing street,dphil,windsor,SECOND
+miniature schnauzer,giant schnauzer,mile,FIRST
+giant schnauzer,miniature schnauzer,shoestring,FIRST
+shoestring,giant schnauzer,mile,SECOND
+shoestring,giant schnauzer,small fortune,SECOND
+shoestring,nose,mile,FIRST
+nose,giant schnauzer,mile,SECOND
+nose,giant schnauzer,small fortune,SECOND
+nose,shoestring,small fortune,FIRST
+mile,miniature schnauzer,shoestring,SECOND
+mile,miniature schnauzer,nose,SECOND
+mile,shoestring,small fortune,SECOND
+small fortune,miniature schnauzer,shoestring,SECOND
+small fortune,miniature schnauzer,nose,SECOND
+small fortune,nose,mile,SECOND
+jungle cock,jungle hen,moorhen,FIRST
+jungle cock,moorhen,tabby,FIRST
+jungle cock,moorcock,tabby,FIRST
+jungle cock,tom,bondwoman,FIRST
+jungle cock,tom,goddaughter,FIRST
+jungle cock,tabby,bondwoman,FIRST
+jungle cock,tabby,goddaughter,FIRST
+jungle cock,bondman,canary,FIRST
+jungle cock,canary,gynoecium,SECOND
+jungle cock,canary,androecium,SECOND
+jungle cock,goddaughter,gynoecium,FIRST
+jungle cock,godson,gynoecium,FIRST
+jungle hen,jungle cock,moorcock,FIRST
+jungle hen,moorhen,tom,FIRST
+jungle hen,moorcock,tom,FIRST
+jungle hen,tom,bondman,FIRST
+jungle hen,tom,godson,FIRST
+jungle hen,tabby,bondman,FIRST
+jungle hen,tabby,godson,FIRST
+jungle hen,baritone,bondwoman,SECOND
+jungle hen,baritone,gynoecium,SECOND
+jungle hen,baritone,androecium,SECOND
+jungle hen,goddaughter,androecium,FIRST
+jungle hen,godson,androecium,FIRST
+moorhen,jungle cock,moorcock,SECOND
+moorhen,jungle cock,tom,FIRST
+moorcock,jungle hen,moorhen,SECOND
+moorcock,jungle hen,tabby,FIRST
+tom,jungle hen,jack,SECOND
+tom,jungle hen,jennet,SECOND
+tom,jungle hen,bondwoman,FIRST
+tom,jungle hen,goddaughter,FIRST
+tom,tabby,jennet,FIRST
+tabby,jungle cock,jack,SECOND
+tabby,jungle cock,jennet,SECOND
+tabby,jungle cock,bondman,FIRST
+tabby,jungle cock,godson,FIRST
+tabby,tom,jack,FIRST
+jack,jungle hen,tabby,SECOND
+jack,tabby,billy,SECOND
+jack,tabby,nanny,SECOND
+jack,jennet,nanny,FIRST
+jennet,jungle cock,tom,SECOND
+jennet,tom,billy,SECOND
+jennet,tom,nanny,SECOND
+jennet,jack,billy,FIRST
+billy,tabby,jennet,SECOND
+billy,jennet,nanny,SECOND
+nanny,tom,jack,SECOND
+nanny,jack,billy,SECOND
+baritone,jungle hen,canary,SECOND
+baritone,bondwoman,canary,SECOND
+bondman,jungle cock,gynoecium,FIRST
+bondman,jungle hen,bondwoman,SECOND
+bondman,jungle hen,godson,SECOND
+bondman,jungle hen,kinsman,SECOND
+bondman,jungle hen,masseuse,SECOND
+bondman,bondwoman,canary,FIRST
+bondman,bondwoman,gynoecium,FIRST
+bondman,canary,masseur,SECOND
+bondman,goddaughter,kinsman,SECOND
+bondman,goddaughter,masseur,SECOND
+bondman,godson,gynoecium,FIRST
+bondman,kinsman,gynoecium,FIRST
+bondman,masseur,masseuse,FIRST
+bondman,masseuse,gynoecium,FIRST
+bondwoman,jungle cock,bondman,SECOND
+bondwoman,jungle cock,goddaughter,SECOND
+bondwoman,jungle cock,kinswoman,SECOND
+bondwoman,jungle cock,masseur,SECOND
+bondwoman,jungle hen,androecium,FIRST
+bondwoman,baritone,bondman,SECOND
+bondwoman,baritone,masseuse,SECOND
+bondwoman,bondman,androecium,FIRST
+bondwoman,goddaughter,androecium,FIRST
+bondwoman,godson,kinswoman,SECOND
+bondwoman,godson,masseuse,SECOND
+bondwoman,kinswoman,androecium,FIRST
+bondwoman,masseur,masseuse,SECOND
+bondwoman,masseur,androecium,FIRST
+canary,jungle cock,baritone,SECOND
+canary,baritone,bondman,FIRST
+goddaughter,jungle cock,kinsman,SECOND
+goddaughter,jungle cock,kinswoman,SECOND
+goddaughter,jungle cock,poster boy,SECOND
+goddaughter,jungle cock,poster girl,SECOND
+goddaughter,jungle cock,androecium,FIRST
+goddaughter,baritone,bondwoman,SECOND
+goddaughter,bondman,granddaughter,SECOND
+goddaughter,bondman,grandson,SECOND
+goddaughter,godson,grandson,FIRST
+goddaughter,granddaughter,kinsman,FIRST
+goddaughter,granddaughter,poster boy,FIRST
+goddaughter,grandson,kinsman,FIRST
+goddaughter,grandson,poster boy,FIRST
+godson,jungle hen,kinsman,SECOND
+godson,jungle hen,kinswoman,SECOND
+godson,jungle hen,poster boy,SECOND
+godson,jungle hen,poster girl,SECOND
+godson,jungle hen,gynoecium,FIRST
+godson,bondman,canary,FIRST
+godson,bondwoman,granddaughter,SECOND
+godson,bondwoman,grandson,SECOND
+godson,goddaughter,granddaughter,FIRST
+godson,granddaughter,kinswoman,FIRST
+godson,granddaughter,poster girl,FIRST
+godson,grandson,kinswoman,FIRST
+godson,grandson,poster girl,FIRST
+granddaughter,bondman,godson,SECOND
+granddaughter,godson,grandson,SECOND
+granddaughter,godson,kinsman,FIRST
+granddaughter,godson,poster boy,FIRST
+grandson,bondwoman,goddaughter,SECOND
+grandson,goddaughter,granddaughter,SECOND
+grandson,goddaughter,kinswoman,FIRST
+grandson,goddaughter,poster girl,FIRST
+kinsman,jungle hen,goddaughter,SECOND
+kinsman,jungle hen,kinswoman,SECOND
+kinsman,bondman,bondwoman,FIRST
+kinsman,bondman,canary,FIRST
+kinswoman,jungle cock,godson,SECOND
+kinswoman,jungle cock,kinsman,SECOND
+kinswoman,baritone,bondwoman,SECOND
+kinswoman,bondman,bondwoman,SECOND
+masseur,jungle hen,masseuse,SECOND
+masseur,canary,masseuse,SECOND
+masseur,masseuse,gynoecium,FIRST
+masseuse,jungle cock,masseur,SECOND
+masseuse,baritone,masseur,SECOND
+masseuse,masseur,androecium,FIRST
+poster boy,jungle hen,goddaughter,SECOND
+poster boy,bondwoman,poster girl,SECOND
+poster boy,goddaughter,poster girl,SECOND
+poster girl,jungle cock,godson,SECOND
+poster girl,bondman,poster boy,SECOND
+poster girl,godson,poster boy,SECOND
+spokesman,jungle hen,spokeswoman,SECOND
+spokesman,canary,spokeswoman,SECOND
+spokesman,spokeswoman,gynoecium,FIRST
+spokeswoman,jungle cock,spokesman,SECOND
+spokeswoman,baritone,spokesman,SECOND
+spokeswoman,spokesman,androecium,FIRST
+gynoecium,jungle cock,baritone,FIRST
+gynoecium,jungle cock,androecium,SECOND
+gynoecium,baritone,bondwoman,SECOND
+gynoecium,bondman,androecium,SECOND
+androecium,jungle hen,canary,FIRST
+androecium,jungle hen,gynoecium,SECOND
+androecium,bondman,canary,FIRST
+androecium,bondwoman,gynoecium,SECOND
+lion cub,tiger cub,nanny,FIRST
+lion cub,peahen,kid,SECOND
+lion cub,peahen,nanny,SECOND
+lion cub,lioness,tigress,FIRST
+lion cub,tigress,nanny,FIRST
+tiger cub,lioness,tigress,SECOND
+tiger cub,lioness,nanny,FIRST
+peachick,peahen,pen,FIRST
+peachick,pen,lioness,FIRST
+peachick,cygnet,lioness,FIRST
+peahen,lion cub,pen,SECOND
+peahen,lion cub,cygnet,SECOND
+peahen,peachick,cygnet,FIRST
+pen,lion cub,peachick,SECOND
+pen,peachick,cygnet,SECOND
+cygnet,peahen,pen,SECOND
+cygnet,peahen,lioness,FIRST
+lioness,lion cub,tiger cub,FIRST
+lioness,tiger cub,kid,FIRST
+lioness,peachick,kid,SECOND
+lioness,peachick,nanny,SECOND
+lioness,tigress,kid,FIRST
+tigress,lion cub,tiger cub,SECOND
+tigress,lion cub,kid,FIRST
+kid,peahen,lioness,SECOND
+kid,lioness,nanny,SECOND
+nanny,lion cub,peachick,FIRST
+nanny,lion cub,kid,SECOND

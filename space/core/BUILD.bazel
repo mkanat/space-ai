@@ -51,6 +51,12 @@ py_library(
     name = "observer",
     srcs = ["observer.py"],
     imports = ["../.."],
+    visibility = [
+        "//space:__pkg__",
+        "//space/inference:__pkg__",
+        "//space/papers/vocabulary:__pkg__",
+        "//space/test_utils:__pkg__",
+    ],
     deps = [
         ":concepts",
         ":question",
@@ -106,6 +112,12 @@ py_library(
     name = "universe",
     srcs = ["universe.py"],
     imports = ["../.."],
+    visibility = [
+        "//space:__pkg__",
+        "//space/inference:__pkg__",
+        "//space/papers/vocabulary:__pkg__",
+        "//space/test_utils:__pkg__",
+    ],
     deps = [
         ":concepts",
         ":question",
