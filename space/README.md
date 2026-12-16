@@ -2,7 +2,14 @@
 
 The goal is to build an AI from the axioms of the [Space Paper](../../axioms/space/space_from_reason_alone.md) and its [mathematical formalization](../../axioms/space/formalized.md).
 
-Run the demo and tests from the repository root. Bazel also checks the Lean proofs.
+Ask about comparisons left out of [words.csv](words.csv), or supply three distinct words from the file. The first word is the subject.
+
+```sh
+uv run --locked python -m space.demo --words
+uv run --locked python -m space.demo --words cat dog man
+```
+
+Run the random demo and tests from the repository root. Bazel also checks the Lean proofs.
 
 ```sh
 uv run --locked python -m space.demo

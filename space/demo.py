@@ -1,4 +1,4 @@
-"""Build random consistent Universes and ask what follows from each one."""
+"""Ask what follows from random decisions or the judgments in words.csv."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ import random
 import sys
 from typing import TYPE_CHECKING
 
+from space import words
 from space.core.concepts import Collection, Question, Similarity
 from space.core.observer import Observer
 from space.core.universe import Universe
@@ -26,6 +27,42 @@ def _statement(subject: str, first: str, second: str, choice: Similarity) -> str
 
 def _random_similarity() -> Similarity:
     return random.choice(tuple(Similarity))
+
+
+def _show_answer(
+    subject: str, first: str, second: str, answer: Similarity | None
+) -> None:
+    _ = sys.stdout.write(f"\nIs {subject} more like {first} or {second}?\n")
+    if answer is None:
+        _ = sys.stdout.write("  The given relationships leave this open.\n")
+    else:
+        _ = sys.stdout.write(f"  {_statement(subject, first, second, answer)}\n")
+
+
+def _show_words(labels: list[str], parser: argparse.ArgumentParser) -> None:
+    universe, entities = words.load()
+    if labels and (
+        len(labels) != 3
+        or len(set(labels)) != 3
+        or any(word not in entities for word in labels)
+    ):
+        parser.error(f"Choose three distinct words from {', '.join(entities)}")
+
+    _ = sys.stdout.write(
+        f"{len(entities)} words, {len(universe.decisions)} decisions in words.csv\n"
+    )
+    if labels:
+        queries = [labels]
+    else:
+        queries = [
+            ["cat", "dog", "man"],
+            ["car", "bus", "truck"],
+            ["woman", "cat", "dog"],
+        ]
+        _ = sys.stdout.write("These questions were left out of the file.\n")
+    for subject, first, second in queries:
+        question = Question(entities[subject], entities[first], entities[second])
+        _show_answer(subject, first, second, universe.forced(question))
 
 
 def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
@@ -84,30 +121,36 @@ def _show_universe(
         _ = sys.stdout.write(f"  {statement}\n")
 
     for question, answer in answers:
-        subject = name(question.subject)
-        first = name(question.first)
-        second = name(question.second)
-        _ = sys.stdout.write(f"\nIs {subject} more like {first} or {second}?\n")
-        if answer is None:
-            _ = sys.stdout.write("  The given relationships leave this open.\n")
-        else:
-            _ = sys.stdout.write(f"  {_statement(subject, first, second, answer)}\n")
+        _show_answer(
+            name(question.subject), name(question.first), name(question.second), answer
+        )
 
 
 class _Args(argparse.Namespace):
     benchmark: int | None = None
+    words: list[str] | None = None
 
 
 def run() -> None:
-    """Show three Universes or run the same workload silently for profiling."""
+    """Run the word demo, random Universes, or a silent benchmark."""
     parser = argparse.ArgumentParser(description=__doc__)
-    _ = parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    _ = mode.add_argument(
+        "--words",
+        nargs="*",
+        metavar="WORD",
+        help="Ask three questions absent from words.csv or supply a subject and two alternatives.",
+    )
+    _ = mode.add_argument(
         "--benchmark",
         type=int,
         metavar="COUNT",
         help="Generate COUNT Universes and answer their questions without printing.",
     )
     args = parser.parse_args(namespace=_Args())
+    if args.words is not None:
+        _show_words(args.words, parser)
+        return
     if args.benchmark is not None:
         if args.benchmark < 1:
             parser.error("--benchmark requires a positive count")
