@@ -66,7 +66,7 @@ private theorem realize [Fintype I] (r : Pair I → ℝ) :
 /-- If neither pair reaches the other, either strict order or a tie can be
 chosen by comparing arbitrary scores x and y. The new drawing preserves
 every recorded comparison. -/
-theorem decide [Fintype I] (h : Fits edge rank)
+theorem free_choice [Fintype I] (h : Fits edge rank)
     (ab : ¬ ReflTransGen edge a b) (ba : ¬ ReflTransGen edge b a) (x y : ℝ) :
     ∃ (s : Laws I) (p : I → EuclideanSpace ℝ (I ⊕ I × I)),
       RepresentsAll p s ∧ Fits edge (length p) ∧

@@ -22,17 +22,6 @@ py_library(
 )
 
 py_library(
-    name = "geometry",
-    srcs = ["geometry.py"],
-    imports = ["../.."],
-    deps = [
-        "//space/core:concepts",
-        "//space/core:observer",
-        "//space/core:universe",
-    ],
-)
-
-py_library(
     name = "regrouping",
     srcs = [
         "__init__.py",
@@ -79,7 +68,6 @@ pyright_test(
     name = "pyright_test",
     deps = [
         ":audit",
-        ":geometry",
         ":regrouping",
         ":regrouping_test",
         ":verify",

@@ -8,3 +8,11 @@ Run the demo and tests from the repository root. Bazel also checks the Lean proo
 uv run --locked python -m space.demo
 bazelisk test //space/...
 ```
+
+To profile generation and question answering without printing the demo, run
+
+```sh
+mkdir -p tmp
+uv run --locked python -m profiling.sampling run --blocking -r 997 \
+  --flamegraph -o tmp/space.html -m space.demo --benchmark 1000000
+```

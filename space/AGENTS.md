@@ -8,12 +8,14 @@ differ from the proof, provided they preserve the mathematical results and give
 the Observer only the operations allowed by the axioms.
 
 Generate decisions that preserve a common geometric realization of the Universe
-by construction. Keep general feasibility checking in test utilities and the
-axiomatic core geometry-neutral.
+by construction. The Universe maintains the comparison graph as relationships
+are added. Keep general feasibility checking in test utilities.
 
 Add behavior to production code only when a current production use requires it.
 Keep checks needed only for testing in tests or test utilities.
 Test implemented behavior. Skip tests that only confirm a feature is unimplemented.
+
+Do not add defensive code that production does not need.
 
 In Python, including tests and stubs, import modules for standalone functions
 and use `module.function`. Import classes, types and constants directly from

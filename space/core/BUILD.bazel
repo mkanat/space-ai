@@ -1,3 +1,4 @@
+load("@rules_lean//lean:lean.bzl", "lean_axiom_test")
 load("@rules_py//py:defs.bzl", "py_library")
 load("//tools/bzl:build_file_checks.bzl", "check_build_file")
 load("//tools/bzl:py_test.bzl", "py_test")
@@ -5,9 +6,39 @@ load("//tools/bzl:pyright.bzl", "pyright_test")
 
 package(default_visibility = [
     "//space:__pkg__",
-    "//space/euclidean:__pkg__",
     "//space/test_utils:__pkg__",
 ])
+
+py_library(
+    name = "comparison_graph",
+    srcs = ["comparison_graph.py"],
+    imports = ["../.."],
+    visibility = ["//visibility:private"],
+    deps = [":concepts"],
+)
+
+lean_axiom_test(
+    name = "comparison_graph_axioms_test",
+    size = "small",
+    srcs = ["comparison_graph.lean"],
+    theorems = [
+        "Space.forced",
+        "Space.free_choice",
+    ],
+    deps = ["//space:reason_space"],
+)
+
+py_test(
+    name = "comparison_graph_test",
+    size = "small",
+    srcs = ["comparison_graph_test.py"],
+    deps = [
+        ":comparison_graph",
+        ":concepts",
+        "//space:conftest",
+        "//space/test_utils:verify",
+    ],
+)
 
 py_library(
     name = "concepts",
@@ -51,17 +82,35 @@ py_library(
     name = "universe",
     srcs = ["universe.py"],
     imports = ["../.."],
-    deps = [":concepts"],
+    deps = [
+        ":comparison_graph",
+        ":concepts",
+    ],
+)
+
+py_test(
+    name = "universe_test",
+    size = "small",
+    srcs = ["universe_test.py"],
+    deps = [
+        ":concepts",
+        ":observer",
+        ":universe",
+        "//space:conftest",
+    ],
 )
 
 pyright_test(
     name = "pyright_test",
     deps = [
+        ":comparison_graph",
+        ":comparison_graph_test",
         ":concepts",
         ":concepts_test",
         ":observer",
         ":observer_test",
         ":universe",
+        ":universe_test",
     ],
 )
 

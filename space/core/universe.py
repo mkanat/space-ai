@@ -1,19 +1,29 @@
-"""The Entities and explicit Similarity relationships of one universe."""
+"""Entities, established relationships and the answers they imply."""
 
 from __future__ import annotations
 
-import dataclasses
 from typing import TYPE_CHECKING
 
+from space.core.comparison_graph import ComparisonGraph
+
 if TYPE_CHECKING:
-    from space.core.concepts import Entity, SimilarityRelationship
+    from space.core.concepts import Entity, Question, Similarity, SimilarityRelationship
 
 
-@dataclasses.dataclass(eq=False)
 class Universe:
-    """Entities and relationships are appended in the order established."""
+    """Keep the comparison graph in step with the established relationships."""
 
-    entities: list[Entity] = dataclasses.field(default_factory=list)
-    relationships: list[SimilarityRelationship] = dataclasses.field(
-        default_factory=list
-    )
+    def __init__(self) -> None:
+        """Start with no Entities or relationships."""
+        self.entities: list[Entity] = []
+        self.relationships: list[SimilarityRelationship] = []
+        self._graph: ComparisonGraph = ComparisonGraph()
+
+    def add_relationship(self, relationship: SimilarityRelationship) -> None:
+        """Record a relationship and update the comparison graph."""
+        self._graph.add(relationship)
+        self.relationships.append(relationship)
+
+    def forced(self, question: Question) -> Similarity | None:
+        """Return the answer implied by the comparison graph, if any."""
+        return self._graph.forced(question)

@@ -11,7 +11,7 @@ py_library(
         "conftest.py",
     ],
     visibility = [
-        "//space/euclidean:__pkg__",
+        "//space/core:__pkg__",
         "//space/test_utils:__pkg__",
     ],
     deps = ["//space/test_utils:audit"],
@@ -20,7 +20,7 @@ py_library(
 lean_library(
     name = "reason_space",
     srcs = ["@reason_space//:sources"],
-    visibility = ["//space/euclidean:__pkg__"],
+    visibility = ["//space/core:__pkg__"],
     deps = [
         "@space_lean//:LeanSearchClient",
         "@space_lean//:Qq",
@@ -44,7 +44,6 @@ py_library(
         "//space/core:concepts",
         "//space/core:observer",
         "//space/core:universe",
-        "//space/euclidean",
     ],
 )
 
