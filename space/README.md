@@ -14,5 +14,5 @@ To profile generation and question answering without printing the demo, run
 ```sh
 mkdir -p tmp
 uv run --locked python -m profiling.sampling run --blocking -r 997 \
-  --flamegraph -o tmp/space.html -m space.demo --benchmark 1000000
+  --flamegraph -o tmp/space.html -m space.demo --benchmark 350000
 ```

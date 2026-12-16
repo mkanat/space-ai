@@ -8,7 +8,7 @@ import random
 import sys
 from typing import TYPE_CHECKING
 
-from space.core.concepts import Question, Similarity
+from space.core.concepts import Collection, Question, Similarity
 from space.core.observer import Observer
 from space.core.universe import Universe
 
@@ -34,17 +34,37 @@ def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
     for _ in range(4):
         _ = Observer.create(universe)
 
+    # These Collections compare AB/2 with CD/2. This lets us decide the order
+    # of two distances that share no Entity (§28).
+    a, b, c, d = random.sample(universe.entities, 4)
+    ac = Observer.collect(a, c)
+    bc = Observer.collect(b, c)
+    ad = Observer.collect(a, d)
+    bd = Observer.collect(b, d)
+    disjoint = Question(ac, bc, ad)
+    Observer.decide(universe, disjoint.with_answer(_random_similarity()))
+
     # Each triple has three possible subjects. Swapping alternatives repeats a question.
     questions: list[Question] = []
-    for a, b, c in itertools.combinations(universe.entities, 3):
-        questions.extend((Question(a, b, c), Question(b, c, a), Question(c, a, b)))
+    for x, y, z in itertools.combinations(universe.entities, 3):
+        questions.extend((Question(x, y, z), Question(y, z, x), Question(z, x, y)))
     random.shuffle(questions)
-    queries, givens = questions[:3], questions[3:]
-
-    for question in givens:
+    for question in questions[2:]:
         if universe.forced(question) is None:
             Observer.decide(universe, question.with_answer(_random_similarity()))
 
+    # Halving both distances preserves the second held-out question. Changing
+    # the subject from (A,C) to (B,D) gives a new way to compare AB and CD.
+    held = questions[1]
+    queries = [
+        questions[0],
+        Question(
+            held.subject,
+            Observer.collect(held.subject, held.first),
+            Observer.collect(held.subject, held.second),
+        ),
+        Question(bd, ad, bc),
+    ]
     return universe, [(q, universe.forced(q)) for q in queries]
 
 
@@ -52,17 +72,23 @@ def _show_universe(
     universe: Universe, answers: list[tuple[Question, Similarity | None]]
 ) -> None:
     names: dict[Participant, str] = dict(zip(universe.entities, "ABCD", strict=True))
+
+    def name(p: Participant) -> str:
+        if isinstance(p, Collection):
+            return f"({name(p.left)}, {name(p.right)})"
+        return names[p]
+
     _ = sys.stdout.write("Given:\n")
-    for fact in universe.relationships:
+    for fact in universe.decisions:
         statement = _statement(
-            names[fact.subject], names[fact.first], names[fact.second], fact.similarity
+            name(fact.subject), name(fact.first), name(fact.second), fact.similarity
         )
         _ = sys.stdout.write(f"  {statement}\n")
 
     for question, answer in answers:
-        subject = names[question.subject]
-        first = names[question.first]
-        second = names[question.second]
+        subject = name(question.subject)
+        first = name(question.first)
+        second = name(question.second)
         _ = sys.stdout.write(f"\nIs {subject} more like {first} or {second}?\n")
         if answer is None:
             _ = sys.stdout.write("  The given relationships leave this open.\n")

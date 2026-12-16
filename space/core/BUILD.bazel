@@ -22,6 +22,7 @@ lean_axiom_test(
     size = "small",
     srcs = ["comparison_graph.lean"],
     theorems = [
+        "Space.compare_scaled",
         "Space.forced",
         "Space.free_choice",
     ],

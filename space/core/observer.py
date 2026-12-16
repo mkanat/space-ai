@@ -30,4 +30,4 @@ class Observer:
     @staticmethod
     def decide(universe: Universe, relationship: SimilarityRelationship) -> None:
         """Record the decision for one new question."""
-        universe.add_relationship(relationship)
+        universe.add_decision(relationship)

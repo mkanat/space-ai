@@ -53,7 +53,7 @@ def audit_questions(monkeypatch: pytest.MonkeyPatch) -> None:
     decide = Observer.decide
 
     def establish(universe: Universe, fact: SimilarityRelationship) -> None:
-        if any(_same_question(fact, old) for old in universe.relationships):
+        if any(_same_question(fact, old) for old in universe.decisions):
             pytest.fail("Attempted to decide the same question twice")
         decide(universe, fact)
 

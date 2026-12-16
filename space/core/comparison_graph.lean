@@ -3,19 +3,40 @@ import Mathlib.Data.Sym.Sym2
 import Mathlib.Logic.Relation
 import ReasonSpace.Certificates
 
-/-! Entity-only decisions. The vertices are distances between distinct Entities.
+/-! Collection comparisons reduce to comparisons of contribution differences.
+Free choice applies when all vertices are distances between distinct Entities.
 An edge goes from shorter to longer. A tie supplies both directions. -/
 noncomputable section
 namespace Space
 open Relation ReasonSpace.Paper
 open scoped Classical
 
-abbrev Pair (I : Type*) := {e : Sym2 I // ¬ e.IsDiag}
+section Collections
+variable {I V : Type*} [Fintype I] [NormedAddCommGroup V] [InnerProductSpace ℝ V]
+  {s : Laws I} {p : I → V} {z x y a b c d : W I} {k : ℝ}
 
-variable {I : Type*} {edge : Pair I → Pair I → Prop} {rank : Pair I → ℝ}
-  {a b : Pair I}
+private theorem scaled_distance (p : I → V) (hk : 0 < k) (h : z - x = k • (a - b)) :
+    dist (mark p z) (mark p x) = k * dist (mark p a) (mark p b) := by
+  have e : mark p z - mark p x = k • (mark p a - mark p b) := by
+    have eq : mark p (z - x) = mark p (k • (a - b)) := congrArg (mark p) h
+    simpa only [mark, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, mul_smul, sub_smul,
+      Finset.sum_sub_distrib, Finset.smul_sum, smul_sub] using eq
+  rw [dist_eq_norm, e, norm_smul, Real.norm_eq_abs, abs_of_pos hk, dist_eq_norm]
 
-def Fits (edge : Pair I → Pair I → Prop) (rank : Pair I → ℝ) : Prop :=
+/-- Cancel shared contributions and a common positive scale. The resulting
+differences need not themselves form a permissible Observer question. -/
+theorem compare_scaled (h : RepresentsAll p s) (q : Ask z x y) (hk : 0 < k)
+    (first : z - x = k • (a - b)) (second : z - y = k • (c - d)) :
+    s.r z x y ↔ dist (mark p a) (mark p b) ≤ dist (mark p c) (mark p d) := by
+  rw [h.weak q, scaled_distance p hk first, scaled_distance p hk second,
+    mul_le_mul_iff_right₀ hk]
+
+end Collections
+
+section Graph
+variable {α : Type*} {edge : α → α → Prop} {rank : α → ℝ} {a b : α}
+
+def Fits (edge : α → α → Prop) (rank : α → ℝ) : Prop :=
   ∀ ⦃u v⦄, edge u v → rank u ≤ rank v ∧ (rank v ≤ rank u → edge v u)
 
 /-- A path forces a weak comparison. It forces equality exactly when
@@ -34,7 +55,7 @@ theorem forced (h : Fits edge rank) (path : ReflTransGen edge a b) :
     exact .head ((h step).2 (back.trans (along path))) (ih ((h step).1.trans back))
 
 /-- Raising a vertex and everything reachable from it preserves all decisions. -/
-private theorem raise (h : Fits edge rank) (start : Pair I) {amount : ℝ}
+private theorem raise (h : Fits edge rank) (start : α) {amount : ℝ}
     (nonneg : 0 ≤ amount) :
     Fits edge (fun e => rank e + if ReflTransGen edge start e then amount else 0) := by
   intro u v step
@@ -44,6 +65,13 @@ private theorem raise (h : Fits edge rank) (start : Pair I) {amount : ℝ}
     · simp [p, p.tail step]
     · by_cases q : ReflTransGen edge start v <;> simp [p, q, nonneg]
   exact ⟨add_le_add (h step).1 mono, fun back => (h step).2 (by linarith)⟩
+
+end Graph
+
+abbrev Pair (I : Type*) := {e : Sym2 I // ¬ e.IsDiag}
+
+variable {I : Type*} {edge : Pair I → Pair I → Prop} {rank : Pair I → ℝ}
+  {a b : Pair I}
 
 def length {V : Type*} [MetricSpace V] (p : I → V) (e : Pair I) : ℝ :=
   Sym2.lift ⟨fun i j => dist (p i) (p j), fun _ _ => dist_comm _ _⟩ e.val

@@ -12,17 +12,18 @@ pytestmark = pytest.mark.usefixtures("audit_questions")
 
 
 def test_retention() -> None:
-    """Deductions leave the recorded relationships unchanged."""
+    """An Entity deduction leaves the original Collection decision intact."""
     u = Universe()
     a, b, c = (Observer.create(u) for _ in range(3))
     q = Question(a, b, c)
     assert u.forced(q) is None
-    relationship = q.with_answer(Similarity.FIRST)
+    question = Question(a, Observer.collect(a, b), Observer.collect(a, c))
+    relationship = question.with_answer(Similarity.FIRST)
     Observer.decide(u, relationship)
     _ = Observer.create(u)
     assert u.forced(q) is Similarity.FIRST
     assert u.forced(Question(a, c, b)) is Similarity.SECOND
-    assert u.relationships == [relationship]
+    assert u.decisions == [relationship]
 
 
 def test_forced_answer_survives_consistent_additions() -> None:
@@ -36,4 +37,4 @@ def test_forced_answer_survives_consistent_additions() -> None:
     assert u.forced(q) is Similarity.SECOND
     Observer.decide(u, Question(a, c, d).with_answer(Similarity.EQUAL))
     assert u.forced(q) is Similarity.SECOND
-    assert len(u.relationships) == 2
+    assert len(u.decisions) == 2

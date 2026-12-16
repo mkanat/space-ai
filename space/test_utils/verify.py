@@ -12,12 +12,13 @@ from typing import TYPE_CHECKING
 
 import z3
 
-from space.core.concepts import Entity, Similarity
+from space.core import concepts
+from space.core.concepts import Collection, Similarity
 
 if TYPE_CHECKING:
     from collections.abc import Sequence
 
-    from space.core.concepts import Participant, SimilarityRelationship
+    from space.core.concepts import Entity, Participant, SimilarityRelationship
 
 
 class UnresolvedError(RuntimeError):
@@ -28,16 +29,15 @@ def _entities(premises: Sequence[SimilarityRelationship]) -> list[Entity]:
     """List participating Entities in order of first appearance."""
     entities: list[Entity] = []
     for fact in premises:
-        for entity in (fact.subject, fact.first, fact.second):
-            if not isinstance(entity, Entity):
-                raise TypeError("This checker requires Entity comparisons")
-            if entity not in entities:
-                entities.append(entity)
+        for participant in (fact.subject, fact.first, fact.second):
+            for entity in concepts.leaves(participant):
+                if entity not in entities:
+                    entities.append(entity)
     return entities
 
 
 def feasible(premises: Sequence[SimilarityRelationship]) -> bool:
-    """Check whether a single Euclidean drawing satisfies all Entity comparisons."""
+    """Check whether a single Euclidean drawing satisfies all comparisons."""
     entities = _entities(premises)
     if len(entities) < 2:
         return True
@@ -45,15 +45,20 @@ def feasible(premises: Sequence[SimilarityRelationship]) -> bool:
     solver = z3.SolverFor("QF_NRA")
     solver.set(timeout=4500)
     axes = range(len(entities) - 1)
-    coordinates: dict[Participant, tuple[z3.ArithRef, ...]] = {
+    coordinates: dict[Entity, tuple[z3.ArithRef, ...]] = {
         entity: tuple(z3.Real(f"x{n}_{k}") if k < n else z3.RealVal(0) for k in axes)
         for n, entity in enumerate(entities)
     }
     # Choose the first two Entities' separation as the unit of length.
     solver.add(coordinates[entities[1]][0] == 1)
 
+    def coordinate(p: Participant, k: int) -> z3.ArithRef:
+        if isinstance(p, Collection):
+            return (coordinate(p.left, k) + coordinate(p.right, k)) / 2
+        return coordinates[p][k]
+
     def squared(p: Participant, q: Participant) -> z3.ArithRef:
-        differences = (coordinates[p][k] - coordinates[q][k] for k in axes)
+        differences = (coordinate(p, k) - coordinate(q, k) for k in axes)
         return z3.Sum([d * d for d in differences])
 
     for i, j in itertools.combinations(entities, 2):

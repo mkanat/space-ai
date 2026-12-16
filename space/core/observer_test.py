@@ -17,7 +17,7 @@ def test_separate_universes() -> None:
     observer.decide(left, SimilarityRelationship(a, b, c, Similarity.EQUAL))
     assert left.entities == [a, b, c]
     assert right.entities == [d]
-    assert not right.relationships
+    assert not right.decisions
 
 
 def test_collect() -> None:
@@ -29,4 +29,4 @@ def test_collect() -> None:
     assert group.left is c
     assert group.right is ab
     assert u.entities == [a, b, c]
-    assert not u.relationships
+    assert not u.decisions
