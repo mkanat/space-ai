@@ -11,6 +11,7 @@ py_library(
     visibility = ["//space/core/graph:__pkg__"],
     deps = [
         ":signs",
+        ":triangle",
         "//space/core:concepts",
         "//space/core:question",
         "@pypi//sympy",
@@ -64,6 +65,40 @@ py_test(
     ],
 )
 
+py_library(
+    name = "triangle",
+    srcs = ["triangle.py"],
+    imports = ["../.."],
+    deps = [
+        "//space/core:concepts",
+        "//space/core:question",
+    ],
+)
+
+lean_axiom_test(
+    name = "triangle_axioms_test",
+    size = "small",
+    srcs = ["triangle.lean"],
+    theorems = [
+        "Space.Triangle.area_bound",
+        "Space.Triangle.tie_line",
+    ],
+    deps = ["//space:reason_space"],
+)
+
+py_test(
+    name = "triangle_test",
+    size = "small",
+    srcs = ["triangle_test.py"],
+    deps = [
+        ":triangle",
+        "//space:conftest",
+        "//space/core:concepts",
+        "//space/core:question",
+        "//space/test_utils:verify",
+    ],
+)
+
 pyright_test(
     name = "pyright_test",
     deps = [
@@ -71,6 +106,8 @@ pyright_test(
         ":exact_test",
         ":signs",
         ":signs_test",
+        ":triangle",
+        ":triangle_test",
         "//space:sympy",
     ],
 )

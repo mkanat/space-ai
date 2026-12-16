@@ -8,7 +8,7 @@ from typing import TYPE_CHECKING
 lazy import sympy
 
 from space.core.concepts import Similarity
-from space.inference import signs
+from space.inference import signs, triangle
 
 if TYPE_CHECKING:
     from collections.abc import Sequence
@@ -156,6 +156,10 @@ def infer_answer(
         return None
     entities.update(constrained)
     entity_pairs = [frozenset(pair) for pair in itertools.combinations(entities, 2)]
+    total = sum(terms.values())
+    balanced = all(sum(f.values()) == 0 for f, _ in facts)
+    if len(entities) == 3 and balanced and total:
+        return triangle.infer_answer(entity_pairs, facts, terms)
     # Scale the first squared distance to 1. All comparisons are homogeneous.
     variables = sympy.symbols(f"d1:{len(entity_pairs)}")
     distances = dict(zip(entity_pairs, (sympy.S.One, *variables), strict=True))
@@ -190,7 +194,7 @@ def infer_answer(
     if answer is not None:
         return answer
     # A common shift realizes both signs for balanced comparisons (§30).
-    if sum(terms.values()) == 0 and all(sum(f.values()) == 0 for f, _ in facts):
+    if not total and balanced:
         return None
     return _infer_from_signs(
         positive, _compute_principal_minors(entities, distances), target, free
