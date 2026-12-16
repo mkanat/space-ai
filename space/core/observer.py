@@ -16,9 +16,9 @@ class Observer:
     """Stateless operations. Each decision establishes a Similarity relationship."""
 
     @staticmethod
-    def create(universe: Universe) -> Entity:
-        """Create one Entity in the supplied universe."""
-        entity = Entity()
+    def create(universe: Universe, symbol: str | None = None) -> Entity:
+        """Create a distinct Entity with an optional symbol."""
+        entity = Entity(symbol)
         universe.entities.append(entity)
         return entity
 

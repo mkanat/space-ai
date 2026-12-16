@@ -11,8 +11,11 @@ if typing.TYPE_CHECKING:
 
 
 @typing.final
+@dataclasses.dataclass(eq=False)
 class Entity:
-    """A bare reference. Each creation yields a distinct Entity."""
+    """An individual Entity whose optional symbol has no bearing on identity."""
+
+    symbol: str | None = None
 
 
 type Participant = Entity | Collection

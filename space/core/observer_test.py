@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from space.core.concepts import Similarity, SimilarityRelationship
+from space.core.concepts import Question, Similarity, SimilarityRelationship
 from space.core.observer import Observer
 from space.core.universe import Universe
 
@@ -18,6 +18,19 @@ def test_separate_universes() -> None:
     assert left.entities == [a, b, c]
     assert right.entities == [d]
     assert not right.decisions
+
+
+def test_shared_symbol() -> None:
+    """A decision about one Entity does not apply to another with the same symbol."""
+    u = Universe()
+    cat = Observer.create(u, "cat")
+    dog = Observer.create(u, "dog")
+    man = Observer.create(u, "man")
+    other_cat = Observer.create(u, "cat")
+    Observer.decide(u, Question(cat, dog, man).with_answer(Similarity.FIRST))
+    assert cat.symbol == other_cat.symbol == "cat"
+    assert u.forced(Question(cat, dog, man)) is Similarity.FIRST
+    assert u.forced(Question(other_cat, dog, man)) is None
 
 
 def test_collect() -> None:

@@ -31,8 +31,8 @@ def _random_similarity() -> Similarity:
 def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
     """Build one Universe and answer three questions held out of its givens."""
     universe = Universe()
-    for _ in range(4):
-        _ = Observer.create(universe)
+    for symbol in "ABCD":
+        _ = Observer.create(universe, symbol)
 
     # These Collections compare AB/2 with CD/2. This lets us decide the order
     # of two distances that share no Entity (§28).
@@ -71,12 +71,10 @@ def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
 def _show_universe(
     universe: Universe, answers: list[tuple[Question, Similarity | None]]
 ) -> None:
-    names: dict[Participant, str] = dict(zip(universe.entities, "ABCD", strict=True))
-
     def name(p: Participant) -> str:
         if isinstance(p, Collection):
             return f"({name(p.left)}, {name(p.right)})"
-        return names[p]
+        return str(p.symbol)
 
     _ = sys.stdout.write("Given:\n")
     for fact in universe.decisions:
