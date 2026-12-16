@@ -63,11 +63,36 @@ py_library(
     visibility = ["//space/inference:__pkg__"],
 )
 
+py_binary(
+    name = "validate_words",
+    srcs = ["validate_words.py"],
+    imports = [".."],
+    visibility = ["//space/papers/vocabulary:__pkg__"],
+    deps = [
+        ":space",
+        ":words",
+        "//space/core:concepts",
+    ],
+)
+
+py_test(
+    name = "validate_words_test",
+    size = "small",
+    srcs = ["validate_words_test.py"],
+    deps = [
+        ":conftest",
+        ":validate_words",
+        ":words",
+        "//space/core:concepts",
+    ],
+)
+
 py_library(
     name = "words",
     srcs = ["words.py"],
     data = ["words.csv"],
     imports = [".."],
+    visibility = ["//space/papers/vocabulary:__pkg__"],
     deps = [
         "//space/core:concepts",
         "//space/core:observer",
@@ -106,6 +131,8 @@ pyright_test(
         ":demo",
         ":space",
         ":sympy",
+        ":validate_words",
+        ":validate_words_test",
         ":words",
         ":words_test",
         ":z3",

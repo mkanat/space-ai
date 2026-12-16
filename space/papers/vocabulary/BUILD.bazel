@@ -34,6 +34,101 @@ py_binary(
 )
 
 py_library(
+    name = "joint",
+    testonly = True,
+    srcs = ["joint.py"],
+    imports = ["../../.."],
+    deps = [
+        ":comparisons",
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:question",
+        "//space/core:universe",
+        "//space/test_utils:geometry",
+        "//space/test_utils:regrouping",
+        "//space/test_utils:verify",
+    ],
+)
+
+lean_axiom_test(
+    name = "joint_axioms_test",
+    size = "small",
+    srcs = [
+        "joint.lean",
+        "layers.lean",
+    ],
+    theorems = [
+        "Space.Joint.block_forcing",
+        "Space.Joint.discovered_midpoint",
+        "Space.Joint.drop_iff",
+        "Space.Joint.endpoints",
+        "Space.Joint.joint_minimum",
+        "Space.Joint.layer_order",
+        "Space.Joint.lift_free",
+        "Space.Joint.minimize_optimal",
+        "Space.Joint.minimize_sound",
+        "Space.Joint.same_drawings",
+    ],
+    deps = ["//space:reason_space"],
+)
+
+py_binary(
+    name = "joint_benchmark",
+    testonly = True,
+    srcs = ["joint_benchmark.py"],
+    imports = ["../../.."],
+    deps = [
+        ":comparisons",
+        ":joint",
+        ":layers",
+        ":modifiers",
+        "//space:words",
+        "//space/core:concepts",
+        "//space/core:question",
+    ],
+)
+
+py_test(
+    name = "joint_test",
+    size = "small",
+    srcs = ["joint_test.py"],
+    deps = [
+        ":comparisons",
+        ":joint",
+        ":joint_benchmark",
+        "//space/core:concepts",
+        "//space/core:question",
+    ],
+)
+
+py_library(
+    name = "layers",
+    testonly = True,
+    srcs = ["layers.py"],
+    imports = ["../../.."],
+    deps = [
+        ":comparisons",
+        ":joint",
+        "//space/core:observer",
+        "//space/core:question",
+        "//space/core:universe",
+    ],
+)
+
+py_test(
+    name = "layers_test",
+    size = "small",
+    srcs = ["layers_test.py"],
+    deps = [
+        ":joint",
+        ":joint_benchmark",
+        ":layers",
+        "//space:validate_words",
+        "//space/core:concepts",
+    ],
+)
+
+py_library(
     name = "modifiers",
     srcs = ["modifiers.py"],
     imports = ["../../.."],
@@ -118,6 +213,11 @@ pyright_test(
         ":comparisons",
         ":comparisons_test",
         ":compress",
+        ":joint",
+        ":joint_benchmark",
+        ":joint_test",
+        ":layers",
+        ":layers_test",
         ":modifiers",
         ":modifiers_test",
         ":parallel",

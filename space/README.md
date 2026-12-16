@@ -9,6 +9,13 @@ uv run --locked python -m space.demo --words
 uv run --locked python -m space.demo --words cat dog man
 ```
 
+Check that all decisions admit a single Euclidean drawing, in any number of dimensions. The optional file uses the same columns as `words.csv`.
+
+```sh
+bazelisk run //space:validate_words
+bazelisk run //space:validate_words -- "$PWD/custom.csv"
+```
+
 Run the random demo and tests from the repository root. Bazel also checks the Lean proofs.
 
 ```sh
