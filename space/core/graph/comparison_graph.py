@@ -10,9 +10,9 @@ from space.core.question import Question
 from space.inference import exact
 
 if TYPE_CHECKING:
-    from collections.abc import Iterator
+    from collections.abc import Iterable
 
-    from space.core.question import Comparison, EntityPair, Pair, SimilarityRelationship
+    from space.core.question import Comparison, Pair, SimilarityRelationship
 
 
 class ComparisonGraph:
@@ -22,26 +22,33 @@ class ComparisonGraph:
         """Share the new Universe's initially empty decision list."""
         self._decisions: list[SimilarityRelationship] = decisions
         self._order: dict[Pair, set[Pair]] = {}
-        self._reachable_pairs: dict[EntityPair, set[Pair]] = {}
+        self._reachable_pairs: dict[Pair, set[Pair]] = {}
         self._only_pair_orders: bool = True
         self._pending: list[tuple[Question, Question, Similarity]] = []
 
     def add(self, relationship: SimilarityRelationship) -> None:
         """Record one explicit decision and propagate its consequences."""
+        comparisons = tuple(relationship.iter_comparisons())
         if self._only_pair_orders:
-            self._only_pair_orders = relationship.compares_entity_distances()
-        self._record(relationship)
+            # Only the first comparison has any common scale cancelled.
+            first, second = comparisons[0]
+            self._only_pair_orders = all(
+                isinstance(entity, Entity) for entity in (*first, *second)
+            )
+        self._cache_answer(comparisons, relationship.similarity)
+        self._queue_member_questions(relationship, relationship.similarity)
         while (deduction := self._deduce_next_member_answer()) is not None:
-            self._record(deduction)
+            question, answer = deduction
+            self._cache_answer(question.iter_comparisons(), answer)
+            self._queue_member_questions(question, answer)
         self._decisions.append(relationship)
 
-    def _record(self, relationship: SimilarityRelationship) -> None:
-        self._cache_answer(relationship)
-        members = relationship.form_member_questions()
+    def _queue_member_questions(self, question: Question, answer: Similarity) -> None:
+        members = question.form_member_questions()
         if members is not None:
-            self._pending.append((*members, relationship.similarity))
+            self._pending.append((*members, answer))
 
-    def _deduce_next_member_answer(self) -> SimilarityRelationship | None:
+    def _deduce_next_member_answer(self) -> tuple[Question, Similarity] | None:
         """Keep a Collection answer pending until either member is known."""
         for i in reversed(range(len(self._pending))):
             left, right, whole = self._pending[i]
@@ -55,13 +62,15 @@ class ComparisonGraph:
                     answer is not None
                     and self._infer_from_paths_and_agreement(other) is None
                 ):
-                    return other.with_answer(answer)
+                    return other, answer
                 break
         return None
 
-    def _cache_answer(self, relationship: SimilarityRelationship) -> None:
+    def _cache_answer(
+        self, comparisons: Iterable[tuple[Pair, Pair]], answer: Similarity
+    ) -> None:
         """Add a directed edge for a strict comparison or both directions for a tie."""
-        for first, second in relationship.iter_comparisons():
+        for first, second in comparisons:
             # A new edge can extend an existing path only if that path
             # already reaches one of its endpoints.
             if any(
@@ -69,9 +78,9 @@ class ComparisonGraph:
                 for reached in self._reachable_pairs.values()
             ):
                 self._reachable_pairs.clear()
-            if relationship.similarity is not Similarity.SECOND:
+            if answer is not Similarity.SECOND:
                 self._order.setdefault(first, set()).add(second)
-            if relationship.similarity is not Similarity.FIRST:
+            if answer is not Similarity.FIRST:
                 self._order.setdefault(second, set()).add(first)
 
     def forced(self, question: Question) -> Similarity | None:
@@ -80,15 +89,16 @@ class ComparisonGraph:
         if answer is not None:
             return answer
 
-        if question.is_about_entities():
-            # With only Entity distance orders, a missing path means free choice (§30).
-            if self._only_pair_orders:
-                return None
-        else:
-            terms = question.expand_squared_distance_difference()
+        about_entities = question.is_about_entities()
+        # With only Entity distance orders, a missing path means free choice (§30).
+        if about_entities and self._only_pair_orders:
+            return None
+
+        terms = question.expand_squared_distance_difference()
+        if not about_entities:
             for pair in terms:
                 if pair not in self._reachable_pairs:
-                    self._reachable_pairs[pair] = set(self._iter_reachable_pairs(pair))
+                    self._reachable_pairs[pair] = self._find_reachable_pairs(pair)
             answer = matching.infer_answer(terms, self._reachable_pairs)
             if answer is None:
                 answer = self._infer_midpoint_preference(question)
@@ -96,9 +106,9 @@ class ComparisonGraph:
                 return None
 
         if answer is None:
-            answer = exact.infer_answer(self._decisions, question)
+            answer = exact.infer_answer(self._decisions, question, terms)
         if answer is not None:
-            self._cache_answer(question.with_answer(answer))
+            self._cache_answer(question.iter_comparisons(), answer)
         return answer
 
     def _proves_open(self, terms: Comparison) -> bool:
@@ -144,11 +154,13 @@ class ComparisonGraph:
     def _infer_from_paths_and_agreement(self, question: Question) -> Similarity | None:
         """Follow existing paths and combine member answers by Agreement."""
         for first, second in question.iter_comparisons():
-            if second in self._iter_reachable_pairs(first):
-                if first in self._iter_reachable_pairs(second):
-                    return Similarity.EQUAL
+            forward = second in self._find_reachable_pairs(first, second)
+            backward = first in self._find_reachable_pairs(second, first)
+            if forward and backward:
+                return Similarity.EQUAL
+            if forward:
                 return Similarity.FIRST
-            if first in self._iter_reachable_pairs(second):
+            if backward:
                 return Similarity.SECOND
         members = question.form_member_questions()
         if members is None:
@@ -161,17 +173,22 @@ class ComparisonGraph:
         if a is not None and b is not None:
             answer = agreement.infer_collection_answer(a, b)
             if answer is not None:
-                self._cache_answer(question.with_answer(answer))
+                self._cache_answer(question.iter_comparisons(), answer)
             return answer
         return None
 
-    def _iter_reachable_pairs(self, start: Pair) -> Iterator[Pair]:
-        """Follow comparisons from shorter to longer distances, with ties both ways."""
+    def _find_reachable_pairs(self, start: Pair, stop: Pair | None = None) -> set[Pair]:
+        """Follow edges from shorter to longer, stopping early for a single lookup."""
+        if start in self._reachable_pairs:
+            return self._reachable_pairs[start]
         pending = [start]
-        seen: set[Pair] = set()
+        seen = {start}
         while pending:
             pair = pending.pop()
-            if pair not in seen:
-                yield pair
-                seen.add(pair)
-                pending.extend(self._order.get(pair, ()))
+            if pair == stop:
+                break
+            for other in self._order.get(pair, ()):
+                if other not in seen:
+                    seen.add(other)
+                    pending.append(other)
+        return seen

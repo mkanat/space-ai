@@ -10,9 +10,9 @@ from space.core.concepts import Similarity
 if TYPE_CHECKING:
     from collections.abc import Container, Mapping
 
-    from space.core.question import Comparison, EntityPair
+    from space.core.question import Comparison, EntityPair, Pair
 
-type Order = Mapping[EntityPair, Container[EntityPair]]
+type Order = Mapping[Pair, Container[Pair]]
 
 
 def _can_match_all_terms(left: Comparison, right: Comparison, order: Order) -> bool:

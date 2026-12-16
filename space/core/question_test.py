@@ -11,7 +11,6 @@ def test_common_scale_cancels() -> None:
     a, b, c, d = (Entity() for _ in range(4))
     question = Question(Collection(a, c), Collection(b, c), Collection(a, d))
     assert not question.is_about_entities()
-    assert question.compares_entity_distances()
     ab, cd = frozenset((a, b)), frozenset((c, d))
     assert next(question.iter_comparisons()) == (ab, cd)
     assert question.expand_squared_distance_difference() == {ab: 1, cd: -1}
@@ -22,7 +21,6 @@ def test_different_scales_survive_reversal() -> None:
     a, b, c = Entity(), Entity(), Entity()
     midpoint = Collection(a, b)
     question = Question(a, midpoint, c)
-    assert not question.compares_entity_distances()
     ab, ac = frozenset((a, b)), frozenset((a, c))
     assert question.expand_squared_distance_difference() == {ab: 1, ac: -4}
     reverse = Question(a, c, midpoint)
@@ -33,7 +31,6 @@ def test_shared_terms_cancel_after_squaring() -> None:
     """AB² cancels when A compares (B,C) with (B,D)."""
     a, b, c, d = (Entity() for _ in range(4))
     question = Question(a, Collection(b, c), Collection(b, d))
-    assert not question.compares_entity_distances()
     assert question.expand_squared_distance_difference() == {
         frozenset((a, c)): 2,
         frozenset((b, c)): -1,

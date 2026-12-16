@@ -11,7 +11,7 @@ def test_reassign_units() -> None:
     a, b, c, d, e = (Entity() for _ in range(5))
     ab, ac, ad, ae = (frozenset((a, x)) for x in (b, c, d, e))
     terms = {ab: 3, ac: 1, ad: -2, ae: -2}
-    order = {ab: {ab, ad, ae}, ac: {ac, ad}, ad: {ad}, ae: {ae}}
+    order: matching.Order = {ab: {ab, ad, ae}, ac: {ac, ad}, ad: {ad}, ae: {ae}}
     assert matching.infer_answer(terms, order) is Similarity.FIRST
 
     # Every left term still has a partner, but three units cannot fit into two.

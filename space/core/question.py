@@ -71,16 +71,6 @@ class Question:
         second = _subtract(subject, contribution.totals(self.second, units))
         return units, first, second
 
-    def compares_entity_distances(self) -> bool:
-        """Check whether both distances reduce to Entity pairs at the same scale."""
-        if self.is_about_entities():
-            return True
-        _, first, second = self._compute_contribution_differences()
-        if len(first) != 2 or len(second) != 2:
-            return False
-        # Each difference sums to zero, so two entries must be +k and -k.
-        return max(first.values()) == max(second.values())
-
     def iter_comparisons(self) -> Iterator[tuple[Pair, Pair]]:
         """Yield normalized distance keys, then the original keys if the scale changed."""
         if self.is_about_entities():
@@ -130,8 +120,12 @@ def _subtract[K](left: dict[K, int], right: dict[K, int]) -> dict[K, int]:
     """Subtract contributions or distance coefficients, dropping cancelled terms."""
     result = left.copy()
     for key, value in right.items():
-        result[key] = result.get(key, 0) - value
-    return {key: value for key, value in result.items() if value}
+        difference = result.get(key, 0) - value
+        if difference:
+            result[key] = difference
+        else:
+            del result[key]
+    return result
 
 
 def _make_pair(difference: _Shares, scale: int) -> Pair:

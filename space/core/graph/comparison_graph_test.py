@@ -31,6 +31,20 @@ def test_cross_subject_chain() -> None:
     assert graph.forced(Question(a, c, d)) is None
 
 
+def test_new_decision_extends_cached_path() -> None:
+    """An Entity lookup must see an edge added after matching cached AB's paths."""
+    graph = ComparisonGraph([])
+    a, b, c, d, e = (Entity() for _ in range(5))
+    graph.add(Question(a, b, e).with_answer(Similarity.FIRST))
+    assert graph.forced(Question(Collection(a, d), b, c)) is None
+    assert graph.forced(Question(a, b, c)) is None
+
+    # AB < AE now extends to AB < AC.
+    graph.add(Question(a, e, c).with_answer(Similarity.EQUAL))
+    assert graph.forced(Question(a, b, c)) is Similarity.FIRST
+    assert graph.forced(Question(a, c, b)) is Similarity.SECOND
+
+
 @pytest.mark.parametrize("first", Similarity)
 @pytest.mark.parametrize("second", Similarity)
 def test_generated_triangles(first: Similarity, second: Similarity) -> None:

@@ -15,19 +15,6 @@ type Row = dict[Expr, int]
 type Cell = tuple[Expr | None, Row]
 
 
-def _compute_remainder(f: Expr, g: Expr, x: Expr, degree: int) -> Expr:
-    """Preserve the sign of f at roots of g without dividing by a variable."""
-    lead = g.coeff(x, degree)
-    steps = int(sympy.degree(f, x)) - degree + 1
-    result = f
-    for shift in reversed(range(steps)):
-        result = sympy.expand(
-            lead * result - result.coeff(x, degree + shift) * x**shift * g
-        )
-    # The multiplier at a root must be a positive power with even exponent.
-    return result * lead if steps % 2 else result
-
-
 class _Projection:
     """Lower-degree polynomials needed to find signs between and at real roots."""
 
@@ -38,18 +25,18 @@ class _Projection:
         self._tail: dict[Expr, Expr] = {}
         self._remainders: dict[tuple[Expr, Expr], Expr] = {}
         self.expressions: list[Expr] = [self._register(expr) for expr in expressions]
-        higher: list[Expr] = []
+        dividends: list[tuple[Expr, int]] = []
         for degree in range(max(self._by_degree), 0, -1):
             # Each new polynomial has lower degree than the current divisor.
             current = self._by_degree.get(degree, [])
+            dividends.extend((f, degree) for f in current)
             for g in current:
                 self._tail[g] = self._register(g - self._lead[g] * x**degree)
                 _ = self._register(g.diff(x))
-                for f in higher + current:
+                for f, f_degree in dividends:
                     if f != g:
-                        remainder = _compute_remainder(f, g, x, degree)
+                        remainder = self._compute_remainder(f, g, f_degree, degree)
                         self._remainders[(f, g)] = self._register(remainder)
-            higher.extend(current)
         self.coefficients: list[Expr] = list(dict.fromkeys(self._lead.values()))
 
     def _register(self, expr: Expr) -> Expr:
@@ -60,6 +47,20 @@ class _Projection:
             self._by_degree.setdefault(degree, []).append(expr)
             self._lead[expr] = polynomial.LC()
         return expr
+
+    def _compute_remainder(self, f: Expr, g: Expr, f_degree: int, g_degree: int) -> Expr:
+        """Preserve the sign of f at roots of g without dividing by a variable."""
+        x = self._variable
+        lead = self._lead[g]
+        steps = f_degree - g_degree + 1
+        result = f
+        for shift in reversed(range(steps)):
+            result = sympy.expand(
+                lead * result - result.coeff(x, g_degree + shift) * x**shift * g
+            )
+        # Multiplying by an even power of the nonzero leading coefficient
+        # preserves the sign even when that coefficient is negative.
+        return result * lead if steps % 2 else result
 
     def lift(self, base: Row) -> Iterator[Row]:
         """Extend one coefficient sign pattern to every attainable sign pattern in x."""
@@ -110,8 +111,6 @@ def _scan_roots(expressions: list[Expr], x: Expr) -> Iterator[tuple[int, ...]]:
         lead = int(sympy.sign(p.LC()))
         row.append(-lead if lead and int(p.degree()) % 2 else lead)
     yield tuple(row)
-    if not any(x in expr.free_symbols for expr in expressions):
-        return
     for _, multiplicities in sympy.intervals(expressions):
         at_root = row.copy()
         for i, multiplicity in multiplicities.items():
@@ -126,6 +125,8 @@ def enumerate_signs(
     expressions: list[Expr], variables: list[Expr]
 ) -> Iterator[tuple[int, ...]]:
     """Yield simultaneous signs, including zero at every boundary."""
+    while variables and not any(variables[-1] in e.free_symbols for e in expressions):
+        variables = variables[:-1]
     if not variables:
         yield tuple(int(sympy.sign(e)) for e in expressions)
     elif len(variables) == 1:

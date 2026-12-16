@@ -25,7 +25,7 @@ if TYPE_CHECKING:
 
 
 def _infer_from_signs(
-    positive: list[Expr], nonnegative: list[Expr], target: Expr, variables: list[Expr]
+    positive: set[Expr], nonnegative: list[Expr], target: Expr, variables: list[Expr]
 ) -> Similarity | None:
     """Stop at the first two different answers compatible with all constraints."""
     polynomials = [*positive, *nonnegative, target]
@@ -45,10 +45,10 @@ def _infer_from_signs(
 
 
 def _select_facts(
-    decisions: Sequence[SimilarityRelationship], terms: Comparison
-) -> tuple[list[Entity], list[tuple[Comparison, Similarity]]]:
+    decisions: Sequence[SimilarityRelationship], asked: set[Entity]
+) -> tuple[set[Entity], list[tuple[Comparison, Similarity]]]:
     """Omit disconnected drawings, which can be translated apart independently."""
-    entities = set(itertools.chain.from_iterable(terms))
+    constrained: set[Entity] = set()
     pending: list[tuple[set[Entity], Comparison, Similarity]] = []
     for decision in decisions:
         fact = decision.expand_squared_distance_difference()
@@ -59,20 +59,20 @@ def _select_facts(
     while pending:
         remaining: list[tuple[set[Entity], Comparison, Similarity]] = []
         for members, fact, choice in pending:
-            if members.isdisjoint(entities):
+            if members.isdisjoint(asked) and members.isdisjoint(constrained):
                 remaining.append((members, fact, choice))
             else:
-                entities.update(members)
+                constrained.update(members)
                 facts.append((fact, choice))
         if len(remaining) == len(pending):
             break
         pending = remaining
-    return list(entities), facts
+    return constrained, facts
 
 
-def _can_be_positive(positive: list[Expr], target: Expr, variables: list[Expr]) -> bool:
+def _can_be_positive(positive: set[Expr], target: Expr, variables: list[Expr]) -> bool:
     """Eliminate variables from strict linear inequalities by Fourier-Motzkin."""
-    constraints = {sympy.expand(p) for p in [*positive, target]}
+    constraints = positive | {target}
     for x in variables:
         lower: set[Expr] = set()
         upper: set[Expr] = set()
@@ -87,7 +87,8 @@ def _can_be_positive(positive: list[Expr], target: Expr, variables: list[Expr]) 
                 rest.add(expr)
         # Some x lies strictly between the bounds iff every lower bound is
         # smaller than every upper bound. One-sided bounds impose no condition.
-        constraints = rest | {b - a for a in lower for b in upper}
+        rest.update(b - a for a in lower for b in upper)
+        constraints = rest
     return all(int(sympy.sign(c)) > 0 for c in constraints)
 
 
@@ -96,11 +97,13 @@ def _substitute_ties(variables: tuple[Expr, ...], ties: list[Expr]) -> dict[Expr
     if not ties:
         return {}
     values = next(iter(sympy.linsolve(ties, variables)))
-    return dict(zip(variables, values, strict=True))
+    return {
+        v: sympy.expand(d) for v, d in zip(variables, values, strict=True) if v != d
+    }
 
 
 def _infer_from_linear_constraints(
-    positive: list[Expr], target: Expr, free: list[Expr]
+    positive: set[Expr], target: Expr, free: list[Expr]
 ) -> Similarity | None:
     """Check for a unique sign even without the Euclidean drawing constraint."""
     if target == sympy.S.Zero:
@@ -115,7 +118,7 @@ def _infer_from_linear_constraints(
 
 
 def _compute_principal_minors(
-    entities: list[Entity], distances: dict[EntityPair, Expr]
+    entities: set[Entity], distances: dict[EntityPair, Expr]
 ) -> list[Expr]:
     """Anchor one Entity at zero and require a positive semidefinite Gram matrix."""
     origin, *rest = entities
@@ -142,55 +145,53 @@ def _compute_principal_minors(
 
 
 def infer_answer(
-    decisions: Sequence[SimilarityRelationship], question: Question
+    decisions: Sequence[SimilarityRelationship], question: Question, terms: Comparison
 ) -> Similarity | None:
     """Determine the unique sign of the question over a consistent record, if any."""
-    terms = question.expand_squared_distance_difference()
-    entities, facts = _select_facts(decisions, terms)
-    if question.is_about_entities():
+    entities = set(itertools.chain.from_iterable(terms))
+    constrained, facts = _select_facts(decisions, entities)
+    if question.is_about_entities() and not entities <= constrained:
         # A free Entity can move near either of the other two or arbitrarily
         # far away. A Collection in its place could have a fixed mark.
-        constrained = {e for fact, _ in facts for pair in fact for e in pair}
-        if any(e not in constrained for e in entities):
-            return None
+        return None
+    entities.update(constrained)
     entity_pairs = [frozenset(pair) for pair in itertools.combinations(entities, 2)]
     # Scale the first squared distance to 1. All comparisons are homogeneous.
     variables = sympy.symbols(f"d1:{len(entity_pairs)}")
     distances = dict(zip(entity_pairs, (sympy.S.One, *variables), strict=True))
 
     def expand(coefficients: Comparison) -> Expr:
-        return sum(
-            (c * distances[pair] for pair, c in coefficients.items()), sympy.S.Zero
+        return sympy.expand(
+            sum((c * distances[pair] for pair, c in coefficients.items()), sympy.S.Zero)
         )
 
-    ties: list[Expr] = []
-    positive = list(distances.values())
-    for fact, choice in facts:
-        delta = expand(fact)
-        if choice is Similarity.EQUAL:
-            ties.append(delta)
-        elif choice is Similarity.FIRST:
-            positive.append(-delta)
-        else:
-            positive.append(delta)
-
+    ties = [expand(fact) for fact, choice in facts if choice is Similarity.EQUAL]
     assignment = _substitute_ties(variables, ties)
-    if ties:
+    if assignment:
+        for pair, distance in distances.items():
+            distances[pair] = assignment.get(distance, distance)
         # When the alternatives share a mark, every subject ties them.
-        separation = question.expand_squared_distance_between_alternatives()
-        if sympy.expand(expand(separation).xreplace(assignment)) == sympy.S.Zero:
+        if (
+            expand(question.expand_squared_distance_between_alternatives())
+            == sympy.S.Zero
+        ):
             return Similarity.EQUAL
 
-    free = [v for v in variables if assignment.get(v, v) == v]
-    target = sympy.expand(expand(terms).xreplace(assignment))
-    positive = [p.xreplace(assignment) for p in positive]
+    free = [v for v in variables if v not in assignment]
+    target = expand(terms)
+    positive = set(distances.values())
+    positive.remove(sympy.S.One)
+    for fact, choice in facts:
+        if choice is Similarity.FIRST:
+            positive.add(-expand(fact))
+        elif choice is Similarity.SECOND:
+            positive.add(expand(fact))
     answer = _infer_from_linear_constraints(positive, target, free)
     if answer is not None:
         return answer
     # A common shift realizes both signs for balanced comparisons (§30).
     if sum(terms.values()) == 0 and all(sum(f.values()) == 0 for f, _ in facts):
         return None
-    distances = {pair: d.xreplace(assignment) for pair, d in distances.items()}
     return _infer_from_signs(
         positive, _compute_principal_minors(entities, distances), target, free
     )
