@@ -1,0 +1,70 @@
+load("@rules_lean//lean:lean.bzl", "lean_library")
+load("@rules_py//py:defs.bzl", "py_library")
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+load("//tools/bzl:pyright.bzl", "pyright_test")
+
+py_library(
+    name = "conftest",
+    testonly = True,
+    srcs = [
+        "__init__.py",
+        "conftest.py",
+    ],
+    visibility = [
+        "//space/euclidean:__pkg__",
+        "//space/test_utils:__pkg__",
+    ],
+    deps = ["//space/test_utils:audit"],
+)
+
+lean_library(
+    name = "reason_space",
+    srcs = ["@reason_space//:sources"],
+    visibility = ["//space/euclidean:__pkg__"],
+    deps = [
+        "@space_lean//:LeanSearchClient",
+        "@space_lean//:Qq",
+        "@space_lean//:aesop",
+        "@space_lean//:batteries",
+        "@space_lean//:importGraph",
+        "@space_lean//:mathlib",
+        "@space_lean//:plausible",
+        "@space_lean//:proofwidgets",
+    ],
+)
+
+py_library(
+    name = "space",
+    srcs = [
+        "__init__.py",
+        "demo.py",
+    ],
+    imports = [".."],
+    deps = [
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:universe",
+        "//space/euclidean",
+    ],
+)
+
+py_library(
+    name = "z3",
+    testonly = True,
+    srcs = ["typings/z3.pyi"],
+    imports = ["typings"],
+    visibility = [
+        "//space/test_utils:__pkg__",
+    ],
+)
+
+pyright_test(
+    name = "pyright_test",
+    deps = [
+        ":conftest",
+        ":space",
+        ":z3",
+    ],
+)
+
+check_build_file()

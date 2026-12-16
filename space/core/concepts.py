@@ -15,13 +15,11 @@ if typing.TYPE_CHECKING:
 class Entity:
     """A bare reference. Each creation yields a distinct Entity."""
 
-    __slots__ = ()
-
 
 type Participant = Entity | Collection
 
 
-@dataclasses.dataclass(frozen=True, slots=True)
+@dataclasses.dataclass(frozen=True)
 class Collection:
     """A binary grouping that retains both of its original members."""
 
@@ -62,7 +60,7 @@ class Similarity(enum.Enum):
     SECOND = enum.auto()
 
 
-@dataclasses.dataclass(frozen=True, slots=True)
+@dataclasses.dataclass(frozen=True)
 class SimilarityRelationship:
     """A subject's similarity to two alternatives in the supplied order."""
 
@@ -72,7 +70,7 @@ class SimilarityRelationship:
     similarity: Similarity
 
 
-@dataclasses.dataclass(frozen=True, slots=True)
+@dataclasses.dataclass(frozen=True)
 class Question:
     """A Similarity question about a subject and two ordered alternatives."""
 

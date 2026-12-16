@@ -9,7 +9,7 @@ if TYPE_CHECKING:
     from space.core.concepts import Entity, SimilarityRelationship
 
 
-@dataclasses.dataclass(eq=False, slots=True)
+@dataclasses.dataclass(eq=False)
 class Universe:
     """Entities and relationships are appended in the order established."""
 

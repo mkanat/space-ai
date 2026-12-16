@@ -1,0 +1,91 @@
+load("@rules_py//py:defs.bzl", "py_library")
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+load("//tools/bzl:py_test.bzl", "py_test")
+load("//tools/bzl:pyright.bzl", "pyright_test")
+
+package(
+    default_testonly = True,
+    default_visibility = ["//space:__subpackages__"],
+)
+
+py_library(
+    name = "audit",
+    srcs = ["audit.py"],
+    imports = ["../.."],
+    deps = [
+        ":regrouping",
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:universe",
+        "@pypi//pytest",
+    ],
+)
+
+py_library(
+    name = "geometry",
+    srcs = ["geometry.py"],
+    imports = ["../.."],
+    deps = [
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:universe",
+    ],
+)
+
+py_library(
+    name = "regrouping",
+    srcs = [
+        "__init__.py",
+        "regrouping.py",
+    ],
+    imports = ["../.."],
+    deps = ["//space/core:concepts"],
+)
+
+py_test(
+    name = "regrouping_test",
+    size = "small",
+    srcs = ["regrouping_test.py"],
+    deps = [
+        ":regrouping",
+        "//space:conftest",
+        "//space/core:concepts",
+    ],
+)
+
+py_library(
+    name = "verify",
+    srcs = ["verify.py"],
+    imports = ["../.."],
+    deps = [
+        "//space/core:concepts",
+        "@pypi//z3_solver",
+    ],
+)
+
+py_test(
+    name = "verify_test",
+    size = "small",
+    srcs = ["verify_test.py"],
+    deps = [
+        ":verify",
+        "//space:conftest",
+        "//space/core:concepts",
+        "@pypi//z3_solver",
+    ],
+)
+
+pyright_test(
+    name = "pyright_test",
+    deps = [
+        ":audit",
+        ":geometry",
+        ":regrouping",
+        ":regrouping_test",
+        ":verify",
+        ":verify_test",
+        "//space:z3",
+    ],
+)
+
+check_build_file()

@@ -15,8 +15,6 @@ if typing.TYPE_CHECKING:
 class Observer:
     """Stateless operations. Each decision establishes a Similarity relationship."""
 
-    __slots__ = ()
-
     @staticmethod
     def create(universe: Universe) -> Entity:
         """Create one Entity in the supplied universe."""
@@ -30,6 +28,6 @@ class Observer:
         return Collection(x, y)
 
     @staticmethod
-    def decide(universe: Universe, *relationships: SimilarityRelationship) -> None:
-        """Record the first and only decision for each question."""
-        universe.relationships.extend(relationships)
+    def decide(universe: Universe, relationship: SimilarityRelationship) -> None:
+        """Record the decision for one new question."""
+        universe.relationships.append(relationship)
