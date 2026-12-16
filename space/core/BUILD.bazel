@@ -1,0 +1,55 @@
+load("@rules_py//py:defs.bzl", "py_library")
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+load("//tools/bzl:py_test.bzl", "py_test")
+load("//tools/bzl:pyright.bzl", "pyright_test")
+
+package(default_visibility = ["//space:__pkg__"])
+
+py_library(
+    name = "concepts",
+    srcs = [
+        "__init__.py",
+        "concepts.py",
+    ],
+    imports = ["../.."],
+)
+
+py_library(
+    name = "observer",
+    srcs = ["observer.py"],
+    imports = ["../.."],
+    deps = [
+        ":concepts",
+        ":universe",
+    ],
+)
+
+py_test(
+    name = "observer_test",
+    size = "small",
+    srcs = ["observer_test.py"],
+    deps = [
+        ":concepts",
+        ":observer",
+        ":universe",
+    ],
+)
+
+py_library(
+    name = "universe",
+    srcs = ["universe.py"],
+    imports = ["../.."],
+    deps = [":concepts"],
+)
+
+pyright_test(
+    name = "pyright_test",
+    deps = [
+        ":concepts",
+        ":observer",
+        ":observer_test",
+        ":universe",
+    ],
+)
+
+check_build_file()
