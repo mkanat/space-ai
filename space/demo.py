@@ -1,13 +1,19 @@
-"""Ask the same question in three consistent Universes."""
+"""Build random consistent Universes and ask what follows from each one."""
 
 from __future__ import annotations
 
+import itertools
+import random
 import sys
+from typing import TYPE_CHECKING
 
 from space.core.concepts import Question, Similarity
 from space.core.observer import Observer
 from space.core.universe import Universe
 from space.euclidean.geometry import Geometry
+
+if TYPE_CHECKING:
+    from space.core.concepts import Participant
 
 
 def _statement(subject: str, first: str, second: str, choice: Similarity) -> str:
@@ -18,28 +24,49 @@ def _statement(subject: str, first: str, second: str, choice: Similarity) -> str
     return f"{subject} is more like {first} than {second}."
 
 
-def run() -> None:
-    """Make decisions about A and B and ask what follows for C."""
-    _ = sys.stdout.write("Is C more like A or B?\n")
-    for i, choice in enumerate(Similarity, 1):
-        universe = Universe()
-        geometry = Geometry(universe)
-        a, b, c = (Observer.create(universe) for _ in range(3))
-        question = Question(c, a, b)
-        # An unordered pair of Entity distances admits all three comparisons (T4).
-        count = len(Similarity) if geometry.forced(question) is None else 1
-        _ = sys.stdout.write(f"\nUniverse {i} starts with {count} possible answers.\n")
+def _show_universe() -> None:
+    universe = Universe()
+    geometry = Geometry(universe)
+    names: dict[Participant, str] = {Observer.create(universe): name for name in "ABCD"}
 
-        geometry.decide(Question(a, b, c), choice)
-        geometry.decide(Question(b, c, a), choice)
-        _ = sys.stdout.write(f"  {_statement('A', 'B', 'C', choice)}\n")
-        _ = sys.stdout.write(f"  {_statement('B', 'C', 'A', choice)}\n")
+    # Each triple has three possible subjects. Swapping alternatives repeats a question.
+    questions: list[Question] = []
+    for a, b, c in itertools.combinations(universe.entities, 3):
+        questions.extend((Question(a, b, c), Question(b, c, a), Question(c, a, b)))
+    rng = random.SystemRandom()
+    rng.shuffle(questions)
+    queries, givens = questions[:3], questions[3:]
 
-        forced = geometry.forced(question)
-        if forced is None:
-            _ = sys.stdout.write("  The question is still open.\n")
+    for question in givens:
+        if geometry.forced(question) is None:
+            geometry.decide(question, rng.choice(tuple(Similarity)))
+
+    _ = sys.stdout.write("Given:\n")
+    for fact in universe.relationships:
+        statement = _statement(
+            names[fact.subject], names[fact.first], names[fact.second], fact.similarity
+        )
+        _ = sys.stdout.write(f"  {statement}\n")
+
+    for question in queries:
+        subject = names[question.subject]
+        first = names[question.first]
+        second = names[question.second]
+        _ = sys.stdout.write(f"\nIs {subject} more like {first} or {second}?\n")
+        answer = geometry.forced(question)
+        if answer is None:
+            _ = sys.stdout.write("  The given relationships leave this open.\n")
         else:
-            _ = sys.stdout.write(f"  Therefore {_statement('C', 'A', 'B', forced)}\n")
+            _ = sys.stdout.write(f"  {_statement(subject, first, second, answer)}\n")
+
+
+def run() -> None:
+    """Show three independent Universes with random decisions and questions."""
+    for number in range(1, 4):
+        if number > 1:
+            _ = sys.stdout.write("\n")
+        _ = sys.stdout.write(f"Universe {number}\n")
+        _show_universe()
 
 
 if __name__ == "__main__":
