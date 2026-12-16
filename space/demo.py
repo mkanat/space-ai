@@ -9,8 +9,9 @@ import sys
 from typing import TYPE_CHECKING
 
 from space import words
-from space.core.concepts import Collection, Question, Similarity
+from space.core.concepts import Collection, Similarity
 from space.core.observer import Observer
+from space.core.question import Question
 from space.core.universe import Universe
 
 if TYPE_CHECKING:
@@ -29,12 +30,19 @@ def _random_similarity() -> Similarity:
     return random.choice(tuple(Similarity))
 
 
-def _show_answer(
-    subject: str, first: str, second: str, answer: Similarity | None
-) -> None:
+def _name(p: Participant) -> str:
+    if isinstance(p, Collection):
+        return f"({_name(p.left)}, {_name(p.right)})"
+    return str(p.symbol)
+
+
+def _show_answer(question: Question, answer: Similarity | None) -> None:
+    subject = _name(question.subject)
+    first = _name(question.first)
+    second = _name(question.second)
     _ = sys.stdout.write(f"\nIs {subject} more like {first} or {second}?\n")
     if answer is None:
-        _ = sys.stdout.write("  The given relationships leave this open.\n")
+        _ = sys.stdout.write("  I can't deduce an answer.\n")
     else:
         _ = sys.stdout.write(f"  {_statement(subject, first, second, answer)}\n")
 
@@ -52,17 +60,30 @@ def _show_words(labels: list[str], parser: argparse.ArgumentParser) -> None:
         f"{len(entities)} words, {len(universe.decisions)} decisions in words.csv\n"
     )
     if labels:
-        queries = [labels]
+        subject, first, second = (entities[label] for label in labels)
+        queries = [Question(subject, first, second)]
     else:
+        cat = entities["cat"]
+        dog = entities["dog"]
+        man = entities["man"]
+        car = entities["car"]
+        truck = entities["truck"]
+        kitten = entities["kitten"]
         queries = [
-            ["cat", "dog", "man"],
-            ["car", "bus", "truck"],
-            ["woman", "cat", "dog"],
+            Question(cat, dog, man),
+            Question(car, entities["bus"], truck),
+            Question(entities["woman"], cat, dog),
+            Question(Observer.collect(cat, kitten), entities["lion"], man),
+            Question(
+                Observer.collect(cat, car),
+                Observer.collect(dog, truck),
+                Observer.collect(man, entities["bicycle"]),
+            ),
+            Question(cat, kitten, Observer.collect(cat, dog)),
         ]
         _ = sys.stdout.write("These questions were left out of the file.\n")
-    for subject, first, second in queries:
-        question = Question(entities[subject], entities[first], entities[second])
-        _show_answer(subject, first, second, universe.forced(question))
+    for question in queries:
+        _show_answer(question, universe.forced(question))
 
 
 def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
@@ -108,22 +129,15 @@ def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:
 def _show_universe(
     universe: Universe, answers: list[tuple[Question, Similarity | None]]
 ) -> None:
-    def name(p: Participant) -> str:
-        if isinstance(p, Collection):
-            return f"({name(p.left)}, {name(p.right)})"
-        return str(p.symbol)
-
     _ = sys.stdout.write("Given:\n")
     for fact in universe.decisions:
         statement = _statement(
-            name(fact.subject), name(fact.first), name(fact.second), fact.similarity
+            _name(fact.subject), _name(fact.first), _name(fact.second), fact.similarity
         )
         _ = sys.stdout.write(f"  {statement}\n")
 
     for question, answer in answers:
-        _show_answer(
-            name(question.subject), name(question.first), name(question.second), answer
-        )
+        _show_answer(question, answer)
 
 
 class _Args(argparse.Namespace):
@@ -139,7 +153,7 @@ def run() -> None:
         "--words",
         nargs="*",
         metavar="WORD",
-        help="Ask three questions absent from words.csv or supply a subject and two alternatives.",
+        help="Ask questions absent from words.csv or supply a subject and two alternatives.",
     )
     _ = mode.add_argument(
         "--benchmark",

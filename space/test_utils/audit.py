@@ -8,8 +8,9 @@ from typing import TYPE_CHECKING
 import pytest
 
 from space.core import concepts
-from space.core.concepts import Collection, Question, SimilarityRelationship
+from space.core.concepts import Collection
 from space.core.observer import Observer
+from space.core.question import Question, SimilarityRelationship
 from space.test_utils import regrouping
 
 if TYPE_CHECKING:

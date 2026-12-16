@@ -1,0 +1,78 @@
+load("@rules_lean//lean:lean.bzl", "lean_axiom_test")
+load("@rules_py//py:defs.bzl", "py_library")
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+load("//tools/bzl:py_test.bzl", "py_test")
+load("//tools/bzl:pyright.bzl", "pyright_test")
+
+py_library(
+    name = "exact",
+    srcs = ["exact.py"],
+    imports = ["../.."],
+    visibility = ["//space/core/graph:__pkg__"],
+    deps = [
+        ":signs",
+        "//space/core:concepts",
+        "//space/core:question",
+        "@pypi//sympy",
+    ],
+)
+
+lean_axiom_test(
+    name = "exact_axioms_test",
+    size = "small",
+    srcs = ["exact.lean"],
+    theorems = [
+        "Space.Inference.drawing_iff",
+        "Space.Inference.forced_iff",
+        "Space.Inference.possible_iff",
+    ],
+    deps = ["//space:reason_space"],
+)
+
+py_test(
+    name = "exact_test",
+    size = "small",
+    srcs = ["exact_test.py"],
+    deps = [
+        ":exact",
+        "//space:conftest",
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:question",
+        "//space/core:universe",
+        "//space/test_utils:verify",
+    ],
+)
+
+py_library(
+    name = "signs",
+    srcs = [
+        "__init__.py",
+        "signs.py",
+    ],
+    imports = ["../.."],
+    deps = ["@pypi//sympy"],
+)
+
+py_test(
+    name = "signs_test",
+    size = "small",
+    srcs = ["signs_test.py"],
+    deps = [
+        ":signs",
+        "@pypi//sympy",
+    ],
+)
+
+pyright_test(
+    name = "pyright_test",
+    deps = [
+        ":exact",
+        ":exact_test",
+        ":signs",
+        ":signs_test",
+        "//space:sympy",
+    ],
+)
+
+check_build_file()

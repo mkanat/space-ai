@@ -18,10 +18,11 @@ from space.core.concepts import Collection, Similarity
 if TYPE_CHECKING:
     from collections.abc import Sequence
 
-    from space.core.concepts import Entity, Participant, SimilarityRelationship
+    from space.core.concepts import Entity, Participant
+    from space.core.question import SimilarityRelationship
 
 
-class UnresolvedError(RuntimeError):
+class InconclusiveError(RuntimeError):
     """The checker did not decide feasibility. Do not infer impossibility."""
 
 
@@ -76,5 +77,5 @@ def feasible(premises: Sequence[SimilarityRelationship]) -> bool:
 
     result = solver.check()
     if result == z3.unknown:
-        raise UnresolvedError(solver.reason_unknown())
+        raise InconclusiveError(solver.reason_unknown())
     return result == z3.sat

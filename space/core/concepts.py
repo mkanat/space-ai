@@ -1,4 +1,4 @@
-"""Entities, Collections, Similarity questions and relationships."""
+"""Entities, Collections and Similarity."""
 
 from __future__ import annotations
 
@@ -46,26 +46,3 @@ class Similarity(enum.Enum):
     FIRST = enum.auto()
     EQUAL = enum.auto()
     SECOND = enum.auto()
-
-
-@dataclasses.dataclass(frozen=True)
-class SimilarityRelationship:
-    """A subject's similarity to two alternatives in the supplied order."""
-
-    subject: Participant
-    first: Participant
-    second: Participant
-    similarity: Similarity
-
-
-@dataclasses.dataclass(frozen=True)
-class Question:
-    """A Similarity question about a subject and two ordered alternatives."""
-
-    subject: Participant
-    first: Participant
-    second: Participant
-
-    def with_answer(self, similarity: Similarity) -> SimilarityRelationship:
-        """Express an answer in the order of this question."""
-        return SimilarityRelationship(self.subject, self.first, self.second, similarity)

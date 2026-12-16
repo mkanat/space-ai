@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
-from space.core.concepts import Question, Similarity, SimilarityRelationship
+from space.core.concepts import Similarity
 from space.core.observer import Observer
+from space.core.question import Question, SimilarityRelationship
 from space.core.universe import Universe
 
 

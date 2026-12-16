@@ -1,0 +1,1 @@
+"""Deductions from similarity comparisons."""

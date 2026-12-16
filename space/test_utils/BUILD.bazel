@@ -1,3 +1,4 @@
+load("@rules_lean//lean:lean.bzl", "lean_axiom_test")
 load("@rules_py//py:defs.bzl", "py_library")
 load("//tools/bzl:build_file_checks.bzl", "check_build_file")
 load("//tools/bzl:py_test.bzl", "py_test")
@@ -16,8 +17,47 @@ py_library(
         ":regrouping",
         "//space/core:concepts",
         "//space/core:observer",
+        "//space/core:question",
         "//space/core:universe",
         "@pypi//pytest",
+    ],
+)
+
+py_library(
+    name = "geometry",
+    srcs = ["geometry.py"],
+    imports = ["../.."],
+    deps = [
+        ":verify",
+        "//space/core:concepts",
+        "//space/core:question",
+        "@pypi//z3_solver",
+    ],
+)
+
+lean_axiom_test(
+    name = "geometry_axioms_test",
+    size = "small",
+    srcs = ["geometry.lean"],
+    theorems = [
+        "Space.balanced",
+        "Space.shifted",
+    ],
+    deps = ["//space:reason_space"],
+)
+
+py_test(
+    name = "geometry_test",
+    size = "small",
+    srcs = ["geometry_test.py"],
+    deps = [
+        ":geometry",
+        ":verify",
+        "//space:conftest",
+        "//space/core:concepts",
+        "//space/core:observer",
+        "//space/core:question",
+        "//space/core:universe",
     ],
 )
 
@@ -49,6 +89,7 @@ py_library(
     imports = ["../.."],
     deps = [
         "//space/core:concepts",
+        "//space/core:question",
         "@pypi//z3_solver",
     ],
 )
@@ -61,6 +102,7 @@ py_test(
         ":verify",
         "//space:conftest",
         "//space/core:concepts",
+        "//space/core:question",
         "@pypi//z3_solver",
     ],
 )
@@ -69,6 +111,8 @@ pyright_test(
     name = "pyright_test",
     deps = [
         ":audit",
+        ":geometry",
+        ":geometry_test",
         ":regrouping",
         ":regrouping_test",
         ":verify",

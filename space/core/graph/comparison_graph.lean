@@ -1,37 +1,20 @@
 import Mathlib.Basic.Real.Basic
 import Mathlib.Data.Sym.Sym2
 import Mathlib.Logic.Relation
+import Mathlib.Tactic.Linarith
 import ReasonSpace.Certificates
 
-/-! Collection comparisons reduce to comparisons of contribution differences.
-Free choice applies when all vertices are distances between distinct Entities.
+/-! Free choice applies when all vertices are distances between distinct Entities.
 An edge goes from shorter to longer. A tie supplies both directions. -/
 noncomputable section
 namespace Space
 open Relation ReasonSpace.Paper
 open scoped Classical
 
-section Collections
-variable {I V : Type*} [Fintype I] [NormedAddCommGroup V] [InnerProductSpace ℝ V]
-  {s : Laws I} {p : I → V} {z x y a b c d : W I} {k : ℝ}
-
-private theorem scaled_distance (p : I → V) (hk : 0 < k) (h : z - x = k • (a - b)) :
-    dist (mark p z) (mark p x) = k * dist (mark p a) (mark p b) := by
-  have e : mark p z - mark p x = k • (mark p a - mark p b) := by
-    have eq : mark p (z - x) = mark p (k • (a - b)) := congrArg (mark p) h
-    simpa only [mark, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, mul_smul, sub_smul,
-      Finset.sum_sub_distrib, Finset.smul_sum, smul_sub] using eq
-  rw [dist_eq_norm, e, norm_smul, Real.norm_eq_abs, abs_of_pos hk, dist_eq_norm]
-
-/-- Cancel shared contributions and a common positive scale. The resulting
-differences need not themselves form a permissible Observer question. -/
-theorem compare_scaled (h : RepresentsAll p s) (q : Ask z x y) (hk : 0 < k)
-    (first : z - x = k • (a - b)) (second : z - y = k • (c - d)) :
-    s.r z x y ↔ dist (mark p a) (mark p b) ≤ dist (mark p c) (mark p d) := by
-  rw [h.weak q, scaled_distance p hk first, scaled_distance p hk second,
-    mul_le_mul_iff_right₀ hk]
-
-end Collections
+/-- If C favors B over A, its distance from A exceeds half of AB. -/
+theorem closer_midpoint {X : Type*} [MetricSpace X] {a b c m : X} (half : 2 * dist a m = dist a b)
+    (closer : dist c b < dist c a) : dist a m < dist a c := by
+  linarith [dist_triangle a c b, dist_comm c a]
 
 section Graph
 variable {α : Type*} {edge : α → α → Prop} {rank : α → ℝ} {a b : α}

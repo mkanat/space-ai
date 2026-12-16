@@ -7,7 +7,9 @@ import itertools
 import pytest
 
 from space import words
-from space.core.concepts import Question, Similarity
+from space.core.concepts import Collection, Similarity
+from space.core.question import Question
+from space.test_utils import geometry
 
 pytestmark = pytest.mark.usefixtures("audit_questions")
 
@@ -43,3 +45,39 @@ def test_unstated_comparisons(
         if fact.subject is question.subject:
             assert {fact.first, fact.second} != {question.first, question.second}
     assert universe.forced(question) is expected
+
+
+def test_word_collections() -> None:
+    """Combine separate word judgments, including three disjoint Collections."""
+    u, words_by_name = words.load()
+    cat, kitten, lion, dog, puppy, man, car, truck, bicycle = (
+        words_by_name[name]
+        for name in (
+            "cat",
+            "kitten",
+            "lion",
+            "dog",
+            "puppy",
+            "man",
+            "car",
+            "truck",
+            "bicycle",
+        )
+    )
+    assert u.forced(Question(Collection(cat, kitten), lion, man)) is Similarity.FIRST
+    assert u.forced(Question(cat, Collection(kitten, lion), dog)) is Similarity.FIRST
+    q = Question(Collection(cat, car), Collection(dog, truck), Collection(man, bicycle))
+    assert u.forced(q) is Similarity.FIRST
+    assert u.forced(Question(q.subject, q.second, q.first)) is Similarity.SECOND
+    tie = Question(
+        Collection(cat, kitten),
+        Collection(man, car),
+        Collection(words_by_name["woman"], truck),
+    )
+    assert u.forced(tie) is Similarity.EQUAL
+    open_question = Question(
+        Collection(cat, dog), Collection(kitten, dog), Collection(cat, puppy)
+    )
+    for question in (open_question, Question(cat, kitten, Collection(cat, dog))):
+        assert u.forced(question) is None
+        assert geometry.possible(u.decisions, question) == tuple(Similarity)

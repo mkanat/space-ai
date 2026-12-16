@@ -2,7 +2,7 @@
 
 The goal is to build an AI from the axioms of the [Space Paper](../../axioms/space/space_from_reason_alone.md) and its [mathematical formalization](../../axioms/space/formalized.md).
 
-Ask about comparisons left out of [words.csv](words.csv), or supply three distinct words from the file. The first word is the subject.
+Ask about words and Collections using the decisions in [words.csv](words.csv), or supply three distinct words from the file. The first word is the subject.
 
 ```sh
 uv run --locked python -m space.demo --words

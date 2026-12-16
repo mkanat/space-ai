@@ -7,9 +7,10 @@ from unittest import mock
 import pytest
 import z3
 
-from space.core.concepts import Entity, Question, Similarity
+from space.core.concepts import Entity, Similarity
+from space.core.question import Question
 from space.test_utils import verify
-from space.test_utils.verify import UnresolvedError
+from space.test_utils.verify import InconclusiveError
 
 pytestmark = pytest.mark.usefixtures("audit_questions")
 
@@ -20,6 +21,6 @@ def test_unknown() -> None:
     with (
         mock.patch.object(z3.Solver, "check", return_value=z3.unknown),
         mock.patch.object(z3.Solver, "reason_unknown", return_value="timeout"),
-        pytest.raises(UnresolvedError, match="timeout"),
+        pytest.raises(InconclusiveError, match="timeout"),
     ):
         _ = verify.feasible([fact])

@@ -14,8 +14,12 @@ are added. Keep general feasibility checking in test utilities.
 Add behavior to production code only when a current production use requires it.
 Keep checks needed only for testing in tests or test utilities.
 Test implemented behavior. Skip tests that only confirm a feature is unimplemented.
+Run tests through Bazel. Use `bazelisk test //space/...` for the full Space suite.
 
 Do not add defensive code that production does not need.
+
+Name Python methods and functions with verb phrases that describe what they do.
+Never use words with the stem `resolv-` in code, documentation, or replies.
 
 In Python, including tests and stubs, import modules for standalone functions
 and use `module.function`. Import classes, types and constants directly from

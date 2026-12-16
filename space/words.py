@@ -6,8 +6,9 @@ import csv
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from space.core.concepts import Question, Similarity
+from space.core.concepts import Similarity
 from space.core.observer import Observer
+from space.core.question import Question
 from space.core.universe import Universe
 
 if TYPE_CHECKING:

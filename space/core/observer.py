@@ -7,7 +7,8 @@ import typing
 from space.core.concepts import Collection, Entity
 
 if typing.TYPE_CHECKING:
-    from space.core.concepts import Participant, SimilarityRelationship
+    from space.core.concepts import Participant
+    from space.core.question import SimilarityRelationship
     from space.core.universe import Universe
 
 

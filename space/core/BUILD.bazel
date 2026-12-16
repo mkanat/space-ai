@@ -6,43 +6,9 @@ load("//tools/bzl:pyright.bzl", "pyright_test")
 
 package(default_visibility = [
     "//space:__pkg__",
+    "//space/inference:__pkg__",
     "//space/test_utils:__pkg__",
 ])
-
-py_library(
-    name = "comparison_graph",
-    srcs = ["comparison_graph.py"],
-    imports = ["../.."],
-    visibility = ["//visibility:private"],
-    deps = [
-        ":concepts",
-        ":contribution",
-    ],
-)
-
-lean_axiom_test(
-    name = "comparison_graph_axioms_test",
-    size = "small",
-    srcs = ["comparison_graph.lean"],
-    theorems = [
-        "Space.compare_scaled",
-        "Space.forced",
-        "Space.free_choice",
-    ],
-    deps = ["//space:reason_space"],
-)
-
-py_test(
-    name = "comparison_graph_test",
-    size = "small",
-    srcs = ["comparison_graph_test.py"],
-    deps = [
-        ":comparison_graph",
-        ":concepts",
-        "//space:conftest",
-        "//space/test_utils:verify",
-    ],
-)
 
 py_library(
     name = "concepts",
@@ -65,6 +31,9 @@ py_library(
     name = "contribution",
     srcs = ["contribution.py"],
     imports = ["../.."],
+    visibility = [
+        "//space/test_utils:__pkg__",
+    ],
     deps = [":concepts"],
 )
 
@@ -84,6 +53,7 @@ py_library(
     imports = ["../.."],
     deps = [
         ":concepts",
+        ":question",
         ":universe",
     ],
 )
@@ -95,7 +65,40 @@ py_test(
     deps = [
         ":concepts",
         ":observer",
+        ":question",
         ":universe",
+    ],
+)
+
+py_library(
+    name = "question",
+    srcs = ["question.py"],
+    imports = ["../.."],
+    visibility = ["//space:__subpackages__"],
+    deps = [
+        ":concepts",
+        ":contribution",
+    ],
+)
+
+lean_axiom_test(
+    name = "question_axioms_test",
+    size = "small",
+    srcs = ["question.lean"],
+    theorems = [
+        "Space.compare_scaled",
+        "Space.distance_sum",
+    ],
+    deps = ["//space:reason_space"],
+)
+
+py_test(
+    name = "question_test",
+    size = "small",
+    srcs = ["question_test.py"],
+    deps = [
+        ":concepts",
+        ":question",
     ],
 )
 
@@ -104,8 +107,9 @@ py_library(
     srcs = ["universe.py"],
     imports = ["../.."],
     deps = [
-        ":comparison_graph",
         ":concepts",
+        ":question",
+        "//space/core/graph:comparison_graph",
     ],
 )
 
@@ -116,6 +120,7 @@ py_test(
     deps = [
         ":concepts",
         ":observer",
+        ":question",
         ":universe",
         "//space:conftest",
     ],
@@ -124,14 +129,14 @@ py_test(
 pyright_test(
     name = "pyright_test",
     deps = [
-        ":comparison_graph",
-        ":comparison_graph_test",
         ":concepts",
         ":concepts_test",
         ":contribution",
         ":contribution_test",
         ":observer",
         ":observer_test",
+        ":question",
+        ":question_test",
         ":universe",
         ":universe_test",
     ],

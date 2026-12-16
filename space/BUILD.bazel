@@ -12,7 +12,8 @@ py_library(
         "conftest.py",
     ],
     visibility = [
-        "//space/core:__pkg__",
+        "//space/core:__subpackages__",
+        "//space/inference:__pkg__",
         "//space/test_utils:__pkg__",
     ],
     deps = ["//space/test_utils:audit"],
@@ -21,7 +22,7 @@ py_library(
 lean_library(
     name = "reason_space",
     srcs = ["@reason_space//:sources"],
-    visibility = ["//space/core:__pkg__"],
+    visibility = ["//space:__subpackages__"],
     deps = [
         "@space_lean//:LeanSearchClient",
         "@space_lean//:Qq",
@@ -45,8 +46,17 @@ py_library(
         ":words",
         "//space/core:concepts",
         "//space/core:observer",
+        "//space/core:question",
         "//space/core:universe",
     ],
+)
+
+py_library(
+    name = "sympy",
+    testonly = True,
+    srcs = ["typings/sympy.pyi"],
+    imports = ["typings"],
+    visibility = ["//space/inference:__pkg__"],
 )
 
 py_library(
@@ -57,6 +67,7 @@ py_library(
     deps = [
         "//space/core:concepts",
         "//space/core:observer",
+        "//space/core:question",
         "//space/core:universe",
     ],
 )
@@ -69,6 +80,8 @@ py_test(
         ":conftest",
         ":words",
         "//space/core:concepts",
+        "//space/core:question",
+        "//space/test_utils:geometry",
     ],
 )
 
@@ -87,6 +100,7 @@ pyright_test(
     deps = [
         ":conftest",
         ":space",
+        ":sympy",
         ":words",
         ":words_test",
         ":z3",
