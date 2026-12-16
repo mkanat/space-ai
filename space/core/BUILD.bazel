@@ -3,7 +3,10 @@ load("//tools/bzl:build_file_checks.bzl", "check_build_file")
 load("//tools/bzl:py_test.bzl", "py_test")
 load("//tools/bzl:pyright.bzl", "pyright_test")
 
-package(default_visibility = ["//space:__pkg__"])
+package(default_visibility = [
+    "//space:__pkg__",
+    "//space/geometry:__pkg__",
+])
 
 py_library(
     name = "concepts",
@@ -12,6 +15,14 @@ py_library(
         "concepts.py",
     ],
     imports = ["../.."],
+    visibility = ["//space:__subpackages__"],
+)
+
+py_test(
+    name = "concepts_test",
+    size = "small",
+    srcs = ["concepts_test.py"],
+    deps = [":concepts"],
 )
 
 py_library(
@@ -46,6 +57,7 @@ pyright_test(
     name = "pyright_test",
     deps = [
         ":concepts",
+        ":concepts_test",
         ":observer",
         ":observer_test",
         ":universe",
