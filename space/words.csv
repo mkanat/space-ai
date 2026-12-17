@@ -3549,3 +3549,185 @@ kid,peahen,lioness,SECOND
 kid,lioness,nanny,SECOND
 nanny,lion cub,peachick,FIRST
 nanny,lion cub,kid,SECOND
+young,puppy,dog,FIRST
+young,kitten,cat,FIRST
+young,foal,horse,FIRST
+young,kid,goat,FIRST
+young,fawn,deer,FIRST
+young,child,adult,FIRST
+young,seedling,tree,FIRST
+horse,foal,goat,FIRST
+goat,kid,sheep,FIRST
+deer,fawn,goat,FIRST
+pig,piglet,goat,FIRST
+sheep,lamb,goat,FIRST
+cattle,calf,goat,FIRST
+wolf,wolf pup,dog,FIRST
+lion,lion cub,cat,FIRST
+bear,bear cub,lion,FIRST
+tiger,tiger cub,lion,FIRST
+duck,duckling,goose,FIRST
+goose,gosling,duck,FIRST
+swan,cygnet,goose,FIRST
+eagle,eaglet,owl,FIRST
+owl,owlet,eagle,FIRST
+puppy,dog,young,FIRST
+kitten,cat,young,FIRST
+foal,horse,young,FIRST
+kid,goat,young,FIRST
+fawn,deer,young,FIRST
+piglet,pig,young,FIRST
+lamb,sheep,young,FIRST
+calf,cattle,young,FIRST
+wolf pup,wolf,young,FIRST
+lion cub,lion,young,FIRST
+bear cub,bear,young,FIRST
+tiger cub,tiger,young,FIRST
+duckling,duck,young,FIRST
+gosling,goose,young,FIRST
+cygnet,swan,young,FIRST
+eaglet,eagle,young,FIRST
+owlet,owl,young,FIRST
+young,piglet,pig,FIRST
+young,lamb,sheep,FIRST
+young,calf,cattle,FIRST
+young,wolf pup,wolf,FIRST
+young,lion cub,lion,FIRST
+young,bear cub,bear,FIRST
+young,tiger cub,tiger,FIRST
+young,duckling,duck,FIRST
+young,gosling,goose,FIRST
+young,cygnet,swan,FIRST
+young,eaglet,eagle,FIRST
+young,owlet,owl,FIRST
+foal,horse,deer,FIRST
+kid,goat,sheep,FIRST
+fawn,deer,goat,FIRST
+piglet,pig,goat,FIRST
+lamb,sheep,goat,FIRST
+calf,cattle,horse,FIRST
+wolf pup,wolf,dog,FIRST
+lion cub,lion,tiger,FIRST
+bear cub,bear,wolf,FIRST
+tiger cub,tiger,lion,FIRST
+duckling,duck,goose,FIRST
+gosling,goose,duck,FIRST
+cygnet,swan,duck,FIRST
+eaglet,eagle,owl,FIRST
+owlet,owl,eagle,FIRST
+horse,foal,calf,FIRST
+goat,kid,lamb,FIRST
+deer,fawn,calf,FIRST
+pig,piglet,calf,FIRST
+sheep,lamb,kid,FIRST
+cattle,calf,foal,FIRST
+dog,puppy,wolf pup,FIRST
+cat,kitten,lion cub,FIRST
+lion,lion cub,tiger cub,FIRST
+tiger,tiger cub,lion cub,FIRST
+bear,bear cub,tiger cub,FIRST
+duck,duckling,gosling,FIRST
+goose,gosling,duckling,FIRST
+swan,cygnet,gosling,FIRST
+eagle,eaglet,owlet,FIRST
+owl,owlet,eaglet,FIRST
+puppy,young,adult,FIRST
+kitten,young,adult,FIRST
+foal,young,adult,FIRST
+kid,young,adult,FIRST
+fawn,young,adult,FIRST
+piglet,young,adult,FIRST
+lamb,young,adult,FIRST
+calf,young,adult,FIRST
+wolf pup,young,adult,FIRST
+lion cub,young,adult,FIRST
+bear cub,young,adult,FIRST
+tiger cub,young,adult,FIRST
+duckling,young,adult,FIRST
+gosling,young,adult,FIRST
+cygnet,young,adult,FIRST
+eaglet,young,adult,FIRST
+owlet,young,adult,FIRST
+child,young,adult,FIRST
+child,adult,old,FIRST
+adult,child,seedling,FIRST
+young,child,old,FIRST
+young,baby,adult,FIRST
+young,teenager,adult,FIRST
+young,toddler,adult,FIRST
+young,infant,adult,FIRST
+baby,infant,adult,FIRST
+baby,young,old,FIRST
+infant,baby,child,FIRST
+infant,child,adult,FIRST
+infant,young,old,FIRST
+toddler,child,adult,FIRST
+toddler,baby,teenager,FIRST
+toddler,young,old,FIRST
+teenager,child,infant,FIRST
+teenager,young,old,FIRST
+child,toddler,teenager,FIRST
+child,teenager,adult,FIRST
+adult,teenager,baby,FIRST
+adult,teenager,toddler,FIRST
+adult,teenager,infant,FIRST
+adult,teenager,child,FIRST
+old,adult,child,FIRST
+old,oldster,adult,FIRST
+old,old-timer,adult,FIRST
+oldster,adult,child,FIRST
+old-timer,adult,child,FIRST
+oldster,old,young,FIRST
+old-timer,old,young,FIRST
+young,sapling,tree,FIRST
+seedling,plant,animal,FIRST
+seedling,young,old,FIRST
+seedling,sapling,tree,FIRST
+seedling,seed,tree,FIRST
+sapling,tree,seed,FIRST
+sapling,young,old,FIRST
+tree,sapling,seedling,FIRST
+tree,seedling,seed,FIRST
+tree,plant,animal,FIRST
+plant,tree,horse,FIRST
+plant,seedling,puppy,FIRST
+plant,sapling,foal,FIRST
+seed,plant,animal,FIRST
+seed,seedling,sapling,FIRST
+seed,sapling,tree,FIRST
+animal,dog,tree,FIRST
+animal,cat,plant,FIRST
+animal,horse,tree,FIRST
+animal,goat,plant,FIRST
+animal,deer,tree,FIRST
+animal,pig,plant,FIRST
+animal,sheep,tree,FIRST
+animal,cattle,plant,FIRST
+animal,puppy,seedling,FIRST
+animal,kitten,sapling,FIRST
+animal,foal,seedling,FIRST
+animal,wolf,tree,FIRST
+animal,lion,plant,FIRST
+animal,bear,tree,FIRST
+animal,tiger,plant,FIRST
+animal,bird,tree,FIRST
+bird,duck,horse,FIRST
+bird,goose,goat,FIRST
+bird,swan,deer,FIRST
+bird,eagle,wolf,FIRST
+bird,owl,cat,FIRST
+bird,duckling,puppy,FIRST
+bird,gosling,kitten,FIRST
+bird,cygnet,fawn,FIRST
+bird,eaglet,wolf pup,FIRST
+bird,owlet,lion cub,FIRST
+duck,goose,eagle,FIRST
+goose,duck,owl,FIRST
+swan,goose,eagle,FIRST
+eagle,owl,duck,FIRST
+owl,eagle,goose,FIRST
+duck,bird,plant,FIRST
+goose,bird,plant,FIRST
+swan,bird,plant,FIRST
+eagle,bird,plant,FIRST
+owl,bird,plant,FIRST
