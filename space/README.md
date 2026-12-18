@@ -16,6 +16,14 @@ bazelisk run //space:validate_words
 bazelisk run //space:validate_words -- "$PWD/custom.csv"
 ```
 
+Add `--complete` to require a forced answer for each subject in every triple
+of distinct words. The check exits with an error and shows an open question
+if the file is incomplete.
+
+```sh
+bazelisk run //space:validate_words -- --complete
+```
+
 Run the random demo and tests from the repository root. Bazel also checks the Lean proofs.
 
 ```sh
@@ -32,3 +40,8 @@ mkdir -p tmp
 uv run --locked python -m profiling.sampling run --blocking -r 997 \
   --flamegraph -o tmp/space.html -m space.demo --benchmark 160000
 ```
+
+`words.csv` includes 1,199 comparisons derived from [SimVerb-3500](https://doi.org/10.17863/CAM.9391)
+by Daniela Gerz, Ivan Vulić, Felix Hill, Roi Reichart and Anna Korhonen
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). For pairs sharing a verb,
+we kept a preference only when every rating for one pair exceeded every rating for the other.

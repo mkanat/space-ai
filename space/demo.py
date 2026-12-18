@@ -70,6 +70,13 @@ def _make_word_questions(entities: dict[str, Entity]) -> list[Question]:
         Question(woman, cat, dog),
         Question(entities["white"], entities["gray"], entities["black"]),
         Question(entities["noon"], entities["breakfast"], entities["midnight"]),
+        Question(entities["young"], entities["kitten"], entities["horse"]),
+        Question(entities["apple"], entities["pear"], entities["meat"]),
+        Question(
+            entities["spill the beans"],
+            entities["let the cat out of the bag"],
+            entities["cook"],
+        ),
         Question(entities["gray"], cat, dog),
         Question(cats, entities["lion"], man),
         Question(cats, man, woman),
@@ -84,11 +91,15 @@ def _make_word_questions(entities: dict[str, Entity]) -> list[Question]:
             Observer.collect(man, entities["bicycle"]),
         ),
         Question(cat, kitten, Observer.collect(cat, dog)),
+        # Keep these triangles independent so exact midpoint inference only
+        # needs to consider the three distances in each example.
         *_make_midpoint_questions(
-            entities["black"], entities["white"], entities["gray"]
+            entities["ice cold"], entities["piping hot"], entities["lukewarm"]
         ),
         *_make_midpoint_questions(
-            entities["midnight"], entities["noon"], entities["breakfast"]
+            entities["free of charge"],
+            entities["worth a fortune"],
+            entities["dirt cheap"],
         ),
     ]
 

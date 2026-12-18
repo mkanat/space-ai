@@ -6,6 +6,7 @@ import argparse
 import collections
 import graphlib
 import itertools
+import math
 import sys
 import typing
 from pathlib import Path
@@ -39,7 +40,51 @@ class Drawing(NamedTuple):
         return self.dot(x, x) + self.dot(y, y) - 2 * self.dot(x, y)
 
 
-def _rank(rows: Sequence[words.Row]) -> dict[Pair, int]:
+def _require_complete(
+    classes: dict[Pair, Pair],
+    levels: dict[Pair, int],
+    strict: list[tuple[Pair, Pair, int]],
+) -> None:
+    """Check adjacent distances in each subject's ordering, including implied ties."""
+    names = sorted({word for pair in classes for word in pair})
+    missing = math.comb(len(names), 2) - len(classes)
+    if missing:
+        # An unused distance can be inserted anywhere in the order (§30).
+        a, b = next(p for p in itertools.combinations(names, 2) if p not in classes)
+        c = next(x for x in names if x not in {a, b})
+        raise ValueError(
+            f"{missing:,} word pairs never occur as distances. Open question — is {a!r} closer to {b!r} or {c!r}?"
+        )
+
+    longer: dict[Pair, set[Pair]] = collections.defaultdict(set)
+    for x, y, _ in strict:
+        longer[classes[x]].add(classes[y])
+
+    def reaches(start: Pair, end: Pair) -> bool:
+        if start == end:
+            return True
+        pending = [start]
+        seen = {start}
+        while pending:
+            for other in longer[pending.pop()]:
+                if other == end:
+                    return True
+                if other not in seen and levels[other] < levels[end]:
+                    seen.add(other)
+                    pending.append(other)
+        return False
+
+    for a in names:
+        # The drawing only suggests an order. Each adjacent comparison must
+        # follow from the record itself. Transitivity then covers every pair.
+        order = [(classes[_order_pair(a, b)], b) for b in names if b != a]
+        order.sort(key=lambda item: levels[item[0]])
+        for (left, b), (right, c) in itertools.pairwise(order):
+            if not reaches(left, right):
+                raise ValueError(f"Open question — is {a!r} closer to {b!r} or {c!r}?")
+
+
+def _rank(rows: Sequence[words.Row], *, complete: bool) -> dict[Pair, int]:
     parent: dict[Pair, Pair] = {}
 
     def find_root(p: Pair) -> Pair:
@@ -74,21 +119,24 @@ def _rank(rows: Sequence[words.Row]) -> dict[Pair, int]:
         raise ValueError(
             f"Strict order cycle after merging ties at CSV rows {lines}"
         ) from error
-    ranks: dict[Pair, int] = {}
+    classes = {p: find_root(p) for p in pairs}
+    ranks = dict.fromkeys(classes.values(), 0)
     level = 0
     while order.is_active():
         ready = order.get_ready()
         ranks.update(dict.fromkeys(ready, level))
         order.done(*ready)
         level += 1
-    return {p: ranks.get(find_root(p), 0) for p in pairs}
+    if complete:
+        _require_complete(classes, ranks, strict)
+    return {p: ranks[root] for p, root in classes.items()}
 
 
-def construct(rows: Sequence[words.Row]) -> Drawing:
+def construct(rows: Sequence[words.Row], *, complete: bool = False) -> Drawing:
     """Build a positive definite Gram matrix and replay every original row."""
     if not rows:
         raise ValueError("Expected at least one word comparison")
-    ranks = _rank(rows)
+    ranks = _rank(rows, complete=complete)
     incident: collections.Counter[str] = collections.Counter()
     for (x, y), rank in ranks.items():
         incident[x] += rank
@@ -111,22 +159,33 @@ def construct(rows: Sequence[words.Row]) -> Drawing:
 
 class _Args(argparse.Namespace):
     path: Path = words.DEFAULT_PATH
+    complete: bool = False
 
 
 def main() -> None:
     """Validate the demonstration vocabulary or a supplied four-column file."""
     parser = argparse.ArgumentParser(description=__doc__)
     _ = parser.add_argument("path", nargs="?", type=Path, default=words.DEFAULT_PATH)
-    path = parser.parse_args(namespace=_Args()).path
+    _ = parser.add_argument(
+        "--complete",
+        action="store_true",
+        help="require a forced answer for each subject in every triple of distinct Entities",
+    )
+    args = parser.parse_args(namespace=_Args())
+    path = args.path
     try:
         rows = list(words.read_rows(path))
-        drawing = construct(rows)
+        drawing = construct(rows, complete=args.complete)
     except (KeyError, OSError, ValueError) as error:
         parser.error(f"{path.name} — {error}")
     n = len({word for row in rows for word in row[:3]})
     _ = sys.stdout.write(
         f"{path.name} admits a Euclidean drawing. All {len(rows):,} decisions on {n:,} words agree with one integer Gram matrix (diagonal {drawing.diagonal:,}).\n"
     )
+    if args.complete:
+        _ = sys.stdout.write(
+            f"All {n * math.comb(n - 1, 2):,} Entity comparisons are forced.\n"
+        )
 
 
 if __name__ == "__main__":

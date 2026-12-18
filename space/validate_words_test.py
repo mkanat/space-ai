@@ -49,3 +49,37 @@ def test_repeated_word() -> None:
     """Reject a row that would compare a distance to the diagonal."""
     with pytest.raises(ValueError, match="three distinct words"):
         _ = validate_words.construct([("a", "a", "b", Similarity.FIRST)])
+
+
+def test_missing_distance() -> None:
+    """A distance missing from the file leaves an Entity question open."""
+    with pytest.raises(ValueError, match="never occur"):
+        _ = validate_words.construct([("a", "b", "c", Similarity.FIRST)], complete=True)
+
+
+def test_open_order() -> None:
+    """Two distances at the same rank in one drawing need not be tied."""
+    rows = [
+        ("a", "b", "c", Similarity.FIRST),
+        ("b", "a", "c", Similarity.FIRST),
+    ]
+    with pytest.raises(ValueError, match="is 'c' closer"):
+        _ = validate_words.construct(rows, complete=True)
+
+
+def test_transitive_order() -> None:
+    """An omitted Entity comparison can follow through a different subject."""
+    rows = [
+        ("a", "b", "c", Similarity.FIRST),
+        ("c", "a", "b", Similarity.FIRST),
+    ]
+    _ = validate_words.construct(rows, complete=True)
+
+
+def test_equal_distances() -> None:
+    """Two ties force the third Entity comparison to be a tie."""
+    rows = [
+        ("a", "b", "c", Similarity.EQUAL),
+        ("c", "a", "b", Similarity.EQUAL),
+    ]
+    _ = validate_words.construct(rows, complete=True)

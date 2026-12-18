@@ -52,9 +52,16 @@ def audit_questions(monkeypatch: pytest.MonkeyPatch) -> None:
     question_init = Question.__init__
     relationship_init = SimilarityRelationship.__init__
     decide = Observer.decide
+    entity_questions: set[tuple[Universe, Participant, frozenset[Participant]]] = set()
 
     def establish(universe: Universe, fact: SimilarityRelationship) -> None:
-        if any(_same_question(fact, old) for old in universe.decisions):
+        # Scanning all prior rows for each word comparison makes the CSV audit quadratic.
+        if fact.is_about_entities():
+            key = (universe, fact.subject, frozenset((fact.first, fact.second)))
+            if key in entity_questions:
+                pytest.fail("Attempted to decide the same question twice")
+            entity_questions.add(key)
+        elif any(_same_question(fact, old) for old in universe.decisions):
             pytest.fail("Attempted to decide the same question twice")
         decide(universe, fact)
 
