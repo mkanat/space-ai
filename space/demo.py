@@ -36,10 +36,15 @@ def _name(p: Participant) -> str:
     return str(p.symbol)
 
 
-def _show_answer(question: Question, answer: Similarity | None) -> None:
-    subject = _name(question.subject)
-    first = _name(question.first)
-    second = _name(question.second)
+def _show_answer(
+    question: Question, answer: Similarity | None, labels: list[str] | None = None
+) -> None:
+    # An Entity's symbol alone omits the sense number supplied at the command line.
+    subject, first, second = labels or (
+        _name(question.subject),
+        _name(question.first),
+        _name(question.second),
+    )
     _ = sys.stdout.write(f"\nIs {subject} more like {first} or {second}?\n")
     if answer is None:
         _ = sys.stdout.write("  I can't deduce an answer.\n")
@@ -123,7 +128,7 @@ def _show_words(labels: list[str], parser: argparse.ArgumentParser) -> None:
         queries = _make_word_questions(entities)
         _ = sys.stdout.write("These questions were left out of the file.\n")
     for question in queries:
-        _show_answer(question, universe.forced(question))
+        _show_answer(question, universe.forced(question), labels)
 
 
 def _generate() -> tuple[Universe, list[tuple[Question, Similarity | None]]]:

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import itertools
+from typing import TYPE_CHECKING
 
 import pytest
 
@@ -11,7 +12,32 @@ from space.core.concepts import Collection, Similarity
 from space.core.question import Question
 from space.test_utils import geometry
 
+if TYPE_CHECKING:
+    from pathlib import Path
+
 pytestmark = pytest.mark.usefixtures("audit_questions")
+
+
+def test_numbered_senses(tmp_path: Path) -> None:
+    """Only the explicit first sense shares the bare spelling's comparisons."""
+    path = tmp_path / "words.csv"
+    _ = path.write_text(
+        """subject,first,second,similarity
+spring,summer,fall,FIRST
+spring[1],fall,snow,FIRST
+spring[2],bounce,fall,FIRST
+""",
+        encoding="utf-8",
+    )
+    universe, entities = words.load(path)
+    season = entities["spring"]
+    jump = entities["spring[2]"]
+    assert season.symbol == jump.symbol == "spring"
+    snow = entities["snow"]
+    assert (
+        universe.forced(Question(season, entities["summer"], snow)) is Similarity.FIRST
+    )
+    assert universe.forced(Question(jump, entities["bounce"], snow)) is None
 
 
 def test_word_orderings() -> None:
@@ -98,3 +124,19 @@ def test_word_collections() -> None:
     for question in (open_question, Question(cat, kitten, Collection(cat, dog))):
         assert u.forced(question) is None
         assert geometry.possible(u.decisions, question) == tuple(Similarity)
+
+
+def test_imported_senses() -> None:
+    """A comparison about jumping cannot supply a premise about spring weather."""
+    universe, entities = words.load()
+
+    def ask(a: str, b: str, c: str) -> Similarity | None:
+        return universe.forced(Question(entities[a], entities[b], entities[c]))
+
+    assert ask("spring[2]", "bounce", "fall[2]") is Similarity.FIRST
+    assert ask("spring", "fall", "snow") is Similarity.FIRST
+    assert ask("spring", "bounce", "snow") is None
+    assert ask("spring[2]", "bounce", "snow") is None
+    assert ask("kid", "goat", "sheep") is Similarity.FIRST
+    assert ask("kid[2]", "child", "parent") is Similarity.FIRST
+    assert ask("pen[2]", "pencil", "paper") is None

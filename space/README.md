@@ -9,6 +9,8 @@ uv run --locked python -m space.demo --words
 uv run --locked python -m space.demo --words cat dog man
 ```
 
+Use `spring` for the season and `spring[2]` for the verb. The first sense of each word takes no suffix.
+
 Check that all decisions admit a single Euclidean drawing, in any number of dimensions. The optional file uses the same columns as `words.csv`.
 
 ```sh

@@ -136,23 +136,23 @@ pig,horse,sheep,EQUAL
 pig,male,young,EQUAL
 sheep,male,young,EQUAL
 static,glare,quarrel,EQUAL
-standard,streak,imprint,EQUAL
+standard[2],streak,imprint,EQUAL
 skinny-dip,nude,skinny-dipper,EQUAL
 flying colors,extinction,checkmate,EQUAL
-span,flying colors,extinction,EQUAL
-span,flying colors,checkmate,EQUAL
+span[2],flying colors,extinction,EQUAL
+span[2],flying colors,checkmate,EQUAL
 enthusiasm,alertness,allegro con spirito,EQUAL
 highland fling,riot act,knock,EQUAL
 riot act,highland fling,knock,EQUAL
-smack,hail,acclaim,EQUAL
-match,identity,contrary,EQUAL
+smack,hail[2],acclaim,EQUAL
+match[2],identity[2],contrary,EQUAL
 sleeper,sucker punch,skid,EQUAL
 pennywhistle,flophouse,hash house,EQUAL
 prune,powdered milk,nonfat dry milk,EQUAL
 raisin,powdered milk,nonfat dry milk,EQUAL
 powdered milk,prune,raisin,EQUAL
-break,explosion,caprice,EQUAL
-explosion,break,caprice,EQUAL
+break[2],explosion[2],caprice,EQUAL
+explosion[2],break[2],caprice,EQUAL
 downiness,camp chair,tick,EQUAL
 reprobation,stricture,castigation,EQUAL
 reprobation,stricture,berating,EQUAL
@@ -168,13 +168,13 @@ munch,cannon cracker,size,EQUAL
 munch,cannon cracker,numerousness,EQUAL
 munch,cannon cracker,legion,EQUAL
 munch,cannon cracker,armada,EQUAL
-munch,cannon cracker,mile,EQUAL
+munch,cannon cracker,mile[2],EQUAL
 munch,cannon cracker,small fortune,EQUAL
 giant schnauzer,cannon cracker,size,EQUAL
 giant schnauzer,cannon cracker,numerousness,EQUAL
 giant schnauzer,cannon cracker,legion,EQUAL
 giant schnauzer,cannon cracker,armada,EQUAL
-giant schnauzer,cannon cracker,mile,EQUAL
+giant schnauzer,cannon cracker,mile[2],EQUAL
 giant schnauzer,cannon cracker,small fortune,EQUAL
 giant schnauzer,sawmill,schooner,EQUAL
 giant schnauzer,sawmill,scoop,EQUAL
@@ -187,12 +187,12 @@ cannon cracker,munch,windjammer,EQUAL
 cannon cracker,size,numerousness,EQUAL
 cannon cracker,size,legion,EQUAL
 cannon cracker,size,armada,EQUAL
-cannon cracker,size,mile,EQUAL
+cannon cracker,size,mile[2],EQUAL
 sawmill,cannon cracker,size,EQUAL
 sawmill,cannon cracker,numerousness,EQUAL
 sawmill,cannon cracker,legion,EQUAL
 sawmill,cannon cracker,armada,EQUAL
-sawmill,cannon cracker,mile,EQUAL
+sawmill,cannon cracker,mile[2],EQUAL
 sawmill,cannon cracker,small fortune,EQUAL
 sawmill,schooner,scoop,EQUAL
 sawmill,schooner,windjammer,EQUAL
@@ -200,21 +200,21 @@ schooner,cannon cracker,size,EQUAL
 schooner,cannon cracker,numerousness,EQUAL
 schooner,cannon cracker,legion,EQUAL
 schooner,cannon cracker,armada,EQUAL
-schooner,cannon cracker,mile,EQUAL
+schooner,cannon cracker,mile[2],EQUAL
 schooner,cannon cracker,small fortune,EQUAL
 schooner,sawmill,windjammer,EQUAL
 scoop,cannon cracker,size,EQUAL
 scoop,cannon cracker,numerousness,EQUAL
 scoop,cannon cracker,legion,EQUAL
 scoop,cannon cracker,armada,EQUAL
-scoop,cannon cracker,mile,EQUAL
+scoop,cannon cracker,mile[2],EQUAL
 scoop,cannon cracker,small fortune,EQUAL
 scoop,sawmill,windjammer,EQUAL
 windjammer,cannon cracker,size,EQUAL
 windjammer,cannon cracker,numerousness,EQUAL
 windjammer,cannon cracker,legion,EQUAL
 windjammer,cannon cracker,armada,EQUAL
-windjammer,cannon cracker,mile,EQUAL
+windjammer,cannon cracker,mile[2],EQUAL
 windjammer,cannon cracker,small fortune,EQUAL
 size,cannon cracker,legion,EQUAL
 size,cannon cracker,armada,EQUAL
@@ -222,13 +222,13 @@ size,cannon cracker,small fortune,EQUAL
 numerousness,cannon cracker,legion,EQUAL
 numerousness,cannon cracker,armada,EQUAL
 numerousness,cannon cracker,small fortune,EQUAL
-legion,cannon cracker,mile,EQUAL
+legion,cannon cracker,mile[2],EQUAL
 legion,cannon cracker,small fortune,EQUAL
-armada,cannon cracker,mile,EQUAL
+armada,cannon cracker,mile[2],EQUAL
 armada,cannon cracker,small fortune,EQUAL
-mile,size,numerousness,EQUAL
+mile[2],size,numerousness,EQUAL
 notch,protoceratops,toucanet,EQUAL
-notch,protoceratops,aegina,EQUAL
+notch,protoceratops,Aegina,EQUAL
 notch,protoceratops,least bittern,EQUAL
 notch,protoceratops,miniature schnauzer,EQUAL
 notch,protoceratops,lemon sole,EQUAL
@@ -262,17 +262,17 @@ notch,protoceratops,rivulet,EQUAL
 notch,protoceratops,starlet,EQUAL
 notch,protoceratops,nutlet,EQUAL
 notch,protoceratops,bracteole,EQUAL
-notch,cell,spherule,EQUAL
+notch,cell[2],spherule,EQUAL
 notch,cubbyhole,slip,EQUAL
 notch,cubbyhole,narrow margin,EQUAL
 notch,cubbyhole,nodule,EQUAL
 notch,cubbyhole,bit part,EQUAL
 notch,cubbyhole,squad,EQUAL
 notch,cubbyhole,escadrille,EQUAL
-notch,cubbyhole,few,EQUAL
+notch,cubbyhole,few[2],EQUAL
 notch,cubbyhole,nybble,EQUAL
 notch,cubbyhole,shoestring,EQUAL
-notch,cubbyhole,nose,EQUAL
+notch,cubbyhole,nose[2],EQUAL
 notch,cubbyhole,recess,EQUAL
 notch,cubbyhole,circlet,EQUAL
 sip,notch,cubbyhole,EQUAL
@@ -282,13 +282,13 @@ sip,notch,nodule,EQUAL
 sip,notch,bit part,EQUAL
 sip,notch,squad,EQUAL
 sip,notch,escadrille,EQUAL
-sip,notch,few,EQUAL
+sip,notch,few[2],EQUAL
 sip,notch,shoestring,EQUAL
-sip,notch,nose,EQUAL
+sip,notch,nose[2],EQUAL
 sip,notch,recess,EQUAL
 sip,notch,circlet,EQUAL
 sip,protoceratops,toucanet,EQUAL
-sip,protoceratops,aegina,EQUAL
+sip,protoceratops,Aegina,EQUAL
 sip,protoceratops,least bittern,EQUAL
 sip,protoceratops,miniature schnauzer,EQUAL
 sip,protoceratops,lemon sole,EQUAL
@@ -321,7 +321,7 @@ sip,protoceratops,rivulet,EQUAL
 sip,protoceratops,starlet,EQUAL
 sip,protoceratops,nutlet,EQUAL
 sip,protoceratops,bracteole,EQUAL
-sip,cell,spherule,EQUAL
+sip,cell[2],spherule,EQUAL
 protoceratops,notch,cubbyhole,EQUAL
 protoceratops,notch,slip,EQUAL
 protoceratops,notch,narrow margin,EQUAL
@@ -329,10 +329,10 @@ protoceratops,notch,nodule,EQUAL
 protoceratops,notch,bit part,EQUAL
 protoceratops,notch,squad,EQUAL
 protoceratops,notch,escadrille,EQUAL
-protoceratops,notch,few,EQUAL
+protoceratops,notch,few[2],EQUAL
 protoceratops,notch,nybble,EQUAL
 protoceratops,notch,shoestring,EQUAL
-protoceratops,notch,nose,EQUAL
+protoceratops,notch,nose[2],EQUAL
 protoceratops,notch,recess,EQUAL
 protoceratops,notch,circlet,EQUAL
 protoceratops,toucanet,least bittern,EQUAL
@@ -357,7 +357,7 @@ protoceratops,baby grand,manual,EQUAL
 protoceratops,baby grand,starlet,EQUAL
 protoceratops,baby grand,nutlet,EQUAL
 protoceratops,baby grand,bracteole,EQUAL
-protoceratops,cell,spherule,EQUAL
+protoceratops,cell[2],spherule,EQUAL
 protoceratops,tubule,lunate bone,EQUAL
 protoceratops,tubule,tremor,EQUAL
 protoceratops,tubule,bratwurst,EQUAL
@@ -371,10 +371,10 @@ toucanet,notch,nodule,EQUAL
 toucanet,notch,bit part,EQUAL
 toucanet,notch,squad,EQUAL
 toucanet,notch,escadrille,EQUAL
-toucanet,notch,few,EQUAL
+toucanet,notch,few[2],EQUAL
 toucanet,notch,nybble,EQUAL
 toucanet,notch,shoestring,EQUAL
-toucanet,notch,nose,EQUAL
+toucanet,notch,nose[2],EQUAL
 toucanet,notch,recess,EQUAL
 toucanet,notch,circlet,EQUAL
 toucanet,protoceratops,miniature schnauzer,EQUAL
@@ -398,56 +398,56 @@ toucanet,baby grand,manual,EQUAL
 toucanet,baby grand,starlet,EQUAL
 toucanet,baby grand,nutlet,EQUAL
 toucanet,baby grand,bracteole,EQUAL
-toucanet,cell,spherule,EQUAL
+toucanet,cell[2],spherule,EQUAL
 toucanet,tubule,lunate bone,EQUAL
 toucanet,tubule,tremor,EQUAL
 toucanet,tubule,bratwurst,EQUAL
 toucanet,tubule,brooklet,EQUAL
 toucanet,tubule,pond,EQUAL
 toucanet,tubule,rivulet,EQUAL
-aegina,notch,cubbyhole,EQUAL
-aegina,notch,slip,EQUAL
-aegina,notch,narrow margin,EQUAL
-aegina,notch,nodule,EQUAL
-aegina,notch,bit part,EQUAL
-aegina,notch,squad,EQUAL
-aegina,notch,escadrille,EQUAL
-aegina,notch,few,EQUAL
-aegina,notch,nybble,EQUAL
-aegina,notch,shoestring,EQUAL
-aegina,notch,nose,EQUAL
-aegina,notch,recess,EQUAL
-aegina,notch,circlet,EQUAL
-aegina,protoceratops,toucanet,EQUAL
-aegina,protoceratops,least bittern,EQUAL
-aegina,protoceratops,miniature schnauzer,EQUAL
-aegina,protoceratops,lemon sole,EQUAL
-aegina,appendicle,isle,EQUAL
-aegina,baby grand,brad,EQUAL
-aegina,baby grand,capsule,EQUAL
-aegina,baby grand,dinky,EQUAL
-aegina,baby grand,doodlebug,EQUAL
-aegina,baby grand,field glass,EQUAL
-aegina,baby grand,gripsack,EQUAL
-aegina,baby grand,kitchenette,EQUAL
-aegina,baby grand,knobble,EQUAL
-aegina,baby grand,maisonette,EQUAL
-aegina,baby grand,ringlet,EQUAL
-aegina,baby grand,settee,EQUAL
-aegina,baby grand,stove bolt,EQUAL
-aegina,baby grand,tea cloth,EQUAL
-aegina,baby grand,tessella,EQUAL
-aegina,baby grand,manual,EQUAL
-aegina,baby grand,starlet,EQUAL
-aegina,baby grand,nutlet,EQUAL
-aegina,baby grand,bracteole,EQUAL
-aegina,cell,spherule,EQUAL
-aegina,tubule,lunate bone,EQUAL
-aegina,tubule,tremor,EQUAL
-aegina,tubule,bratwurst,EQUAL
-aegina,tubule,brooklet,EQUAL
-aegina,tubule,pond,EQUAL
-aegina,tubule,rivulet,EQUAL
+Aegina,notch,cubbyhole,EQUAL
+Aegina,notch,slip,EQUAL
+Aegina,notch,narrow margin,EQUAL
+Aegina,notch,nodule,EQUAL
+Aegina,notch,bit part,EQUAL
+Aegina,notch,squad,EQUAL
+Aegina,notch,escadrille,EQUAL
+Aegina,notch,few[2],EQUAL
+Aegina,notch,nybble,EQUAL
+Aegina,notch,shoestring,EQUAL
+Aegina,notch,nose[2],EQUAL
+Aegina,notch,recess,EQUAL
+Aegina,notch,circlet,EQUAL
+Aegina,protoceratops,toucanet,EQUAL
+Aegina,protoceratops,least bittern,EQUAL
+Aegina,protoceratops,miniature schnauzer,EQUAL
+Aegina,protoceratops,lemon sole,EQUAL
+Aegina,appendicle,isle,EQUAL
+Aegina,baby grand,brad,EQUAL
+Aegina,baby grand,capsule,EQUAL
+Aegina,baby grand,dinky,EQUAL
+Aegina,baby grand,doodlebug,EQUAL
+Aegina,baby grand,field glass,EQUAL
+Aegina,baby grand,gripsack,EQUAL
+Aegina,baby grand,kitchenette,EQUAL
+Aegina,baby grand,knobble,EQUAL
+Aegina,baby grand,maisonette,EQUAL
+Aegina,baby grand,ringlet,EQUAL
+Aegina,baby grand,settee,EQUAL
+Aegina,baby grand,stove bolt,EQUAL
+Aegina,baby grand,tea cloth,EQUAL
+Aegina,baby grand,tessella,EQUAL
+Aegina,baby grand,manual,EQUAL
+Aegina,baby grand,starlet,EQUAL
+Aegina,baby grand,nutlet,EQUAL
+Aegina,baby grand,bracteole,EQUAL
+Aegina,cell[2],spherule,EQUAL
+Aegina,tubule,lunate bone,EQUAL
+Aegina,tubule,tremor,EQUAL
+Aegina,tubule,bratwurst,EQUAL
+Aegina,tubule,brooklet,EQUAL
+Aegina,tubule,pond,EQUAL
+Aegina,tubule,rivulet,EQUAL
 least bittern,notch,cubbyhole,EQUAL
 least bittern,notch,slip,EQUAL
 least bittern,notch,narrow margin,EQUAL
@@ -455,10 +455,10 @@ least bittern,notch,nodule,EQUAL
 least bittern,notch,bit part,EQUAL
 least bittern,notch,squad,EQUAL
 least bittern,notch,escadrille,EQUAL
-least bittern,notch,few,EQUAL
+least bittern,notch,few[2],EQUAL
 least bittern,notch,nybble,EQUAL
 least bittern,notch,shoestring,EQUAL
-least bittern,notch,nose,EQUAL
+least bittern,notch,nose[2],EQUAL
 least bittern,notch,recess,EQUAL
 least bittern,notch,circlet,EQUAL
 least bittern,protoceratops,miniature schnauzer,EQUAL
@@ -482,7 +482,7 @@ least bittern,baby grand,manual,EQUAL
 least bittern,baby grand,starlet,EQUAL
 least bittern,baby grand,nutlet,EQUAL
 least bittern,baby grand,bracteole,EQUAL
-least bittern,cell,spherule,EQUAL
+least bittern,cell[2],spherule,EQUAL
 least bittern,tubule,lunate bone,EQUAL
 least bittern,tubule,tremor,EQUAL
 least bittern,tubule,bratwurst,EQUAL
@@ -496,10 +496,10 @@ miniature schnauzer,notch,nodule,EQUAL
 miniature schnauzer,notch,bit part,EQUAL
 miniature schnauzer,notch,squad,EQUAL
 miniature schnauzer,notch,escadrille,EQUAL
-miniature schnauzer,notch,few,EQUAL
+miniature schnauzer,notch,few[2],EQUAL
 miniature schnauzer,notch,nybble,EQUAL
 miniature schnauzer,notch,shoestring,EQUAL
-miniature schnauzer,notch,nose,EQUAL
+miniature schnauzer,notch,nose[2],EQUAL
 miniature schnauzer,notch,recess,EQUAL
 miniature schnauzer,notch,circlet,EQUAL
 miniature schnauzer,protoceratops,lemon sole,EQUAL
@@ -522,7 +522,7 @@ miniature schnauzer,baby grand,manual,EQUAL
 miniature schnauzer,baby grand,starlet,EQUAL
 miniature schnauzer,baby grand,nutlet,EQUAL
 miniature schnauzer,baby grand,bracteole,EQUAL
-miniature schnauzer,cell,spherule,EQUAL
+miniature schnauzer,cell[2],spherule,EQUAL
 miniature schnauzer,tubule,lunate bone,EQUAL
 miniature schnauzer,tubule,tremor,EQUAL
 miniature schnauzer,tubule,bratwurst,EQUAL
@@ -536,10 +536,10 @@ lemon sole,notch,nodule,EQUAL
 lemon sole,notch,bit part,EQUAL
 lemon sole,notch,squad,EQUAL
 lemon sole,notch,escadrille,EQUAL
-lemon sole,notch,few,EQUAL
+lemon sole,notch,few[2],EQUAL
 lemon sole,notch,nybble,EQUAL
 lemon sole,notch,shoestring,EQUAL
-lemon sole,notch,nose,EQUAL
+lemon sole,notch,nose[2],EQUAL
 lemon sole,notch,recess,EQUAL
 lemon sole,notch,circlet,EQUAL
 lemon sole,appendicle,isle,EQUAL
@@ -561,7 +561,7 @@ lemon sole,baby grand,manual,EQUAL
 lemon sole,baby grand,starlet,EQUAL
 lemon sole,baby grand,nutlet,EQUAL
 lemon sole,baby grand,bracteole,EQUAL
-lemon sole,cell,spherule,EQUAL
+lemon sole,cell[2],spherule,EQUAL
 lemon sole,tubule,lunate bone,EQUAL
 lemon sole,tubule,tremor,EQUAL
 lemon sole,tubule,bratwurst,EQUAL
@@ -575,14 +575,14 @@ appendicle,notch,nodule,EQUAL
 appendicle,notch,bit part,EQUAL
 appendicle,notch,squad,EQUAL
 appendicle,notch,escadrille,EQUAL
-appendicle,notch,few,EQUAL
+appendicle,notch,few[2],EQUAL
 appendicle,notch,nybble,EQUAL
 appendicle,notch,shoestring,EQUAL
-appendicle,notch,nose,EQUAL
+appendicle,notch,nose[2],EQUAL
 appendicle,notch,recess,EQUAL
 appendicle,notch,circlet,EQUAL
 appendicle,protoceratops,toucanet,EQUAL
-appendicle,protoceratops,aegina,EQUAL
+appendicle,protoceratops,Aegina,EQUAL
 appendicle,protoceratops,least bittern,EQUAL
 appendicle,protoceratops,miniature schnauzer,EQUAL
 appendicle,protoceratops,lemon sole,EQUAL
@@ -606,7 +606,7 @@ appendicle,protoceratops,isle,EQUAL
 appendicle,protoceratops,starlet,EQUAL
 appendicle,protoceratops,nutlet,EQUAL
 appendicle,protoceratops,bracteole,EQUAL
-appendicle,cell,spherule,EQUAL
+appendicle,cell[2],spherule,EQUAL
 appendicle,tubule,lunate bone,EQUAL
 appendicle,tubule,tremor,EQUAL
 appendicle,tubule,bratwurst,EQUAL
@@ -620,14 +620,14 @@ baby grand,notch,nodule,EQUAL
 baby grand,notch,bit part,EQUAL
 baby grand,notch,squad,EQUAL
 baby grand,notch,escadrille,EQUAL
-baby grand,notch,few,EQUAL
+baby grand,notch,few[2],EQUAL
 baby grand,notch,nybble,EQUAL
 baby grand,notch,shoestring,EQUAL
-baby grand,notch,nose,EQUAL
+baby grand,notch,nose[2],EQUAL
 baby grand,notch,recess,EQUAL
 baby grand,notch,circlet,EQUAL
 baby grand,protoceratops,toucanet,EQUAL
-baby grand,protoceratops,aegina,EQUAL
+baby grand,protoceratops,Aegina,EQUAL
 baby grand,protoceratops,least bittern,EQUAL
 baby grand,protoceratops,miniature schnauzer,EQUAL
 baby grand,protoceratops,lemon sole,EQUAL
@@ -641,7 +641,7 @@ baby grand,capsule,dinky,EQUAL
 baby grand,capsule,doodlebug,EQUAL
 baby grand,capsule,gripsack,EQUAL
 baby grand,capsule,settee,EQUAL
-baby grand,cell,spherule,EQUAL
+baby grand,cell[2],spherule,EQUAL
 baby grand,kitchenette,knobble,EQUAL
 baby grand,kitchenette,maisonette,EQUAL
 baby grand,kitchenette,ringlet,EQUAL
@@ -661,10 +661,10 @@ brad,notch,nodule,EQUAL
 brad,notch,bit part,EQUAL
 brad,notch,squad,EQUAL
 brad,notch,escadrille,EQUAL
-brad,notch,few,EQUAL
+brad,notch,few[2],EQUAL
 brad,notch,nybble,EQUAL
 brad,notch,shoestring,EQUAL
-brad,notch,nose,EQUAL
+brad,notch,nose[2],EQUAL
 brad,notch,recess,EQUAL
 brad,notch,circlet,EQUAL
 brad,protoceratops,starlet,EQUAL
@@ -676,7 +676,7 @@ brad,capsule,dinky,EQUAL
 brad,capsule,doodlebug,EQUAL
 brad,capsule,gripsack,EQUAL
 brad,capsule,settee,EQUAL
-brad,cell,spherule,EQUAL
+brad,cell[2],spherule,EQUAL
 brad,kitchenette,knobble,EQUAL
 brad,kitchenette,maisonette,EQUAL
 brad,kitchenette,ringlet,EQUAL
@@ -696,10 +696,10 @@ capsule,notch,nodule,EQUAL
 capsule,notch,bit part,EQUAL
 capsule,notch,squad,EQUAL
 capsule,notch,escadrille,EQUAL
-capsule,notch,few,EQUAL
+capsule,notch,few[2],EQUAL
 capsule,notch,nybble,EQUAL
 capsule,notch,shoestring,EQUAL
-capsule,notch,nose,EQUAL
+capsule,notch,nose[2],EQUAL
 capsule,notch,recess,EQUAL
 capsule,notch,circlet,EQUAL
 capsule,protoceratops,starlet,EQUAL
@@ -712,7 +712,7 @@ capsule,baby grand,doodlebug,EQUAL
 capsule,baby grand,field glass,EQUAL
 capsule,baby grand,settee,EQUAL
 capsule,baby grand,stove bolt,EQUAL
-capsule,cell,spherule,EQUAL
+capsule,cell[2],spherule,EQUAL
 capsule,kitchenette,knobble,EQUAL
 capsule,kitchenette,maisonette,EQUAL
 capsule,kitchenette,ringlet,EQUAL
@@ -725,52 +725,52 @@ capsule,tubule,bratwurst,EQUAL
 capsule,tubule,brooklet,EQUAL
 capsule,tubule,pond,EQUAL
 capsule,tubule,rivulet,EQUAL
-cell,notch,slip,EQUAL
-cell,notch,nodule,EQUAL
-cell,notch,bit part,EQUAL
-cell,notch,squad,EQUAL
-cell,notch,escadrille,EQUAL
-cell,notch,few,EQUAL
-cell,notch,nybble,EQUAL
-cell,notch,shoestring,EQUAL
-cell,notch,nose,EQUAL
-cell,protoceratops,toucanet,EQUAL
-cell,protoceratops,aegina,EQUAL
-cell,protoceratops,least bittern,EQUAL
-cell,protoceratops,miniature schnauzer,EQUAL
-cell,protoceratops,lemon sole,EQUAL
-cell,protoceratops,starlet,EQUAL
-cell,protoceratops,nutlet,EQUAL
-cell,protoceratops,bracteole,EQUAL
-cell,appendicle,isle,EQUAL
-cell,baby grand,brad,EQUAL
-cell,baby grand,capsule,EQUAL
-cell,baby grand,dinky,EQUAL
-cell,baby grand,doodlebug,EQUAL
-cell,baby grand,field glass,EQUAL
-cell,baby grand,gripsack,EQUAL
-cell,baby grand,ringlet,EQUAL
-cell,baby grand,settee,EQUAL
-cell,baby grand,stove bolt,EQUAL
-cell,baby grand,tea cloth,EQUAL
-cell,baby grand,tessella,EQUAL
-cell,baby grand,valvule,EQUAL
-cell,baby grand,manual,EQUAL
-cell,knobble,maisonette,EQUAL
-cell,tubule,lunate bone,EQUAL
-cell,tubule,snatch,EQUAL
-cell,tubule,tremor,EQUAL
-cell,tubule,bratwurst,EQUAL
-cell,tubule,brooklet,EQUAL
-cell,tubule,pond,EQUAL
-cell,tubule,rivulet,EQUAL
-cell,recess,circlet,EQUAL
+cell[2],notch,slip,EQUAL
+cell[2],notch,nodule,EQUAL
+cell[2],notch,bit part,EQUAL
+cell[2],notch,squad,EQUAL
+cell[2],notch,escadrille,EQUAL
+cell[2],notch,few[2],EQUAL
+cell[2],notch,nybble,EQUAL
+cell[2],notch,shoestring,EQUAL
+cell[2],notch,nose[2],EQUAL
+cell[2],protoceratops,toucanet,EQUAL
+cell[2],protoceratops,Aegina,EQUAL
+cell[2],protoceratops,least bittern,EQUAL
+cell[2],protoceratops,miniature schnauzer,EQUAL
+cell[2],protoceratops,lemon sole,EQUAL
+cell[2],protoceratops,starlet,EQUAL
+cell[2],protoceratops,nutlet,EQUAL
+cell[2],protoceratops,bracteole,EQUAL
+cell[2],appendicle,isle,EQUAL
+cell[2],baby grand,brad,EQUAL
+cell[2],baby grand,capsule,EQUAL
+cell[2],baby grand,dinky,EQUAL
+cell[2],baby grand,doodlebug,EQUAL
+cell[2],baby grand,field glass,EQUAL
+cell[2],baby grand,gripsack,EQUAL
+cell[2],baby grand,ringlet,EQUAL
+cell[2],baby grand,settee,EQUAL
+cell[2],baby grand,stove bolt,EQUAL
+cell[2],baby grand,tea cloth,EQUAL
+cell[2],baby grand,tessella,EQUAL
+cell[2],baby grand,valvule,EQUAL
+cell[2],baby grand,manual,EQUAL
+cell[2],knobble,maisonette,EQUAL
+cell[2],tubule,lunate bone,EQUAL
+cell[2],tubule,snatch,EQUAL
+cell[2],tubule,tremor,EQUAL
+cell[2],tubule,bratwurst,EQUAL
+cell[2],tubule,brooklet,EQUAL
+cell[2],tubule,pond,EQUAL
+cell[2],tubule,rivulet,EQUAL
+cell[2],recess,circlet,EQUAL
 cubbyhole,notch,slip,EQUAL
 cubbyhole,notch,nodule,EQUAL
 cubbyhole,notch,bit part,EQUAL
 cubbyhole,notch,squad,EQUAL
 cubbyhole,notch,escadrille,EQUAL
-cubbyhole,notch,few,EQUAL
+cubbyhole,notch,few[2],EQUAL
 cubbyhole,notch,nybble,EQUAL
 cubbyhole,notch,shoestring,EQUAL
 cubbyhole,protoceratops,dinky,EQUAL
@@ -806,10 +806,10 @@ dinky,notch,nodule,EQUAL
 dinky,notch,bit part,EQUAL
 dinky,notch,squad,EQUAL
 dinky,notch,escadrille,EQUAL
-dinky,notch,few,EQUAL
+dinky,notch,few[2],EQUAL
 dinky,notch,nybble,EQUAL
 dinky,notch,shoestring,EQUAL
-dinky,notch,nose,EQUAL
+dinky,notch,nose[2],EQUAL
 dinky,notch,recess,EQUAL
 dinky,notch,circlet,EQUAL
 dinky,protoceratops,starlet,EQUAL
@@ -820,7 +820,7 @@ dinky,baby grand,field glass,EQUAL
 dinky,baby grand,gripsack,EQUAL
 dinky,baby grand,settee,EQUAL
 dinky,baby grand,stove bolt,EQUAL
-dinky,cell,spherule,EQUAL
+dinky,cell[2],spherule,EQUAL
 dinky,kitchenette,knobble,EQUAL
 dinky,kitchenette,maisonette,EQUAL
 dinky,kitchenette,ringlet,EQUAL
@@ -839,10 +839,10 @@ doodlebug,notch,nodule,EQUAL
 doodlebug,notch,bit part,EQUAL
 doodlebug,notch,squad,EQUAL
 doodlebug,notch,escadrille,EQUAL
-doodlebug,notch,few,EQUAL
+doodlebug,notch,few[2],EQUAL
 doodlebug,notch,nybble,EQUAL
 doodlebug,notch,shoestring,EQUAL
-doodlebug,notch,nose,EQUAL
+doodlebug,notch,nose[2],EQUAL
 doodlebug,notch,recess,EQUAL
 doodlebug,notch,circlet,EQUAL
 doodlebug,protoceratops,starlet,EQUAL
@@ -853,7 +853,7 @@ doodlebug,baby grand,field glass,EQUAL
 doodlebug,baby grand,gripsack,EQUAL
 doodlebug,baby grand,settee,EQUAL
 doodlebug,baby grand,stove bolt,EQUAL
-doodlebug,cell,spherule,EQUAL
+doodlebug,cell[2],spherule,EQUAL
 doodlebug,kitchenette,knobble,EQUAL
 doodlebug,kitchenette,maisonette,EQUAL
 doodlebug,kitchenette,ringlet,EQUAL
@@ -872,10 +872,10 @@ field glass,notch,nodule,EQUAL
 field glass,notch,bit part,EQUAL
 field glass,notch,squad,EQUAL
 field glass,notch,escadrille,EQUAL
-field glass,notch,few,EQUAL
+field glass,notch,few[2],EQUAL
 field glass,notch,nybble,EQUAL
 field glass,notch,shoestring,EQUAL
-field glass,notch,nose,EQUAL
+field glass,notch,nose[2],EQUAL
 field glass,notch,recess,EQUAL
 field glass,notch,circlet,EQUAL
 field glass,protoceratops,starlet,EQUAL
@@ -885,7 +885,7 @@ field glass,appendicle,isle,EQUAL
 field glass,baby grand,stove bolt,EQUAL
 field glass,capsule,gripsack,EQUAL
 field glass,capsule,settee,EQUAL
-field glass,cell,spherule,EQUAL
+field glass,cell[2],spherule,EQUAL
 field glass,kitchenette,knobble,EQUAL
 field glass,kitchenette,maisonette,EQUAL
 field glass,kitchenette,ringlet,EQUAL
@@ -904,10 +904,10 @@ gripsack,notch,nodule,EQUAL
 gripsack,notch,bit part,EQUAL
 gripsack,notch,squad,EQUAL
 gripsack,notch,escadrille,EQUAL
-gripsack,notch,few,EQUAL
+gripsack,notch,few[2],EQUAL
 gripsack,notch,nybble,EQUAL
 gripsack,notch,shoestring,EQUAL
-gripsack,notch,nose,EQUAL
+gripsack,notch,nose[2],EQUAL
 gripsack,notch,recess,EQUAL
 gripsack,notch,circlet,EQUAL
 gripsack,protoceratops,starlet,EQUAL
@@ -916,7 +916,7 @@ gripsack,protoceratops,bracteole,EQUAL
 gripsack,appendicle,isle,EQUAL
 gripsack,baby grand,settee,EQUAL
 gripsack,baby grand,stove bolt,EQUAL
-gripsack,cell,spherule,EQUAL
+gripsack,cell[2],spherule,EQUAL
 gripsack,kitchenette,knobble,EQUAL
 gripsack,kitchenette,maisonette,EQUAL
 gripsack,kitchenette,ringlet,EQUAL
@@ -935,10 +935,10 @@ kitchenette,notch,nodule,EQUAL
 kitchenette,notch,bit part,EQUAL
 kitchenette,notch,squad,EQUAL
 kitchenette,notch,escadrille,EQUAL
-kitchenette,notch,few,EQUAL
+kitchenette,notch,few[2],EQUAL
 kitchenette,notch,nybble,EQUAL
 kitchenette,notch,shoestring,EQUAL
-kitchenette,notch,nose,EQUAL
+kitchenette,notch,nose[2],EQUAL
 kitchenette,notch,recess,EQUAL
 kitchenette,notch,circlet,EQUAL
 kitchenette,protoceratops,starlet,EQUAL
@@ -970,10 +970,10 @@ knobble,notch,nodule,EQUAL
 knobble,notch,bit part,EQUAL
 knobble,notch,squad,EQUAL
 knobble,notch,escadrille,EQUAL
-knobble,notch,few,EQUAL
+knobble,notch,few[2],EQUAL
 knobble,notch,nybble,EQUAL
 knobble,notch,shoestring,EQUAL
-knobble,notch,nose,EQUAL
+knobble,notch,nose[2],EQUAL
 knobble,notch,recess,EQUAL
 knobble,notch,circlet,EQUAL
 knobble,protoceratops,starlet,EQUAL
@@ -999,10 +999,10 @@ maisonette,notch,nodule,EQUAL
 maisonette,notch,bit part,EQUAL
 maisonette,notch,squad,EQUAL
 maisonette,notch,escadrille,EQUAL
-maisonette,notch,few,EQUAL
+maisonette,notch,few[2],EQUAL
 maisonette,notch,nybble,EQUAL
 maisonette,notch,shoestring,EQUAL
-maisonette,notch,nose,EQUAL
+maisonette,notch,nose[2],EQUAL
 maisonette,notch,recess,EQUAL
 maisonette,notch,circlet,EQUAL
 maisonette,protoceratops,starlet,EQUAL
@@ -1027,10 +1027,10 @@ ringlet,notch,nodule,EQUAL
 ringlet,notch,bit part,EQUAL
 ringlet,notch,squad,EQUAL
 ringlet,notch,escadrille,EQUAL
-ringlet,notch,few,EQUAL
+ringlet,notch,few[2],EQUAL
 ringlet,notch,nybble,EQUAL
 ringlet,notch,shoestring,EQUAL
-ringlet,notch,nose,EQUAL
+ringlet,notch,nose[2],EQUAL
 ringlet,notch,recess,EQUAL
 ringlet,notch,circlet,EQUAL
 ringlet,protoceratops,starlet,EQUAL
@@ -1042,7 +1042,7 @@ ringlet,baby grand,stove bolt,EQUAL
 ringlet,baby grand,tea cloth,EQUAL
 ringlet,baby grand,tessella,EQUAL
 ringlet,baby grand,manual,EQUAL
-ringlet,cell,spherule,EQUAL
+ringlet,cell[2],spherule,EQUAL
 ringlet,tubule,lunate bone,EQUAL
 ringlet,tubule,tremor,EQUAL
 ringlet,tubule,bratwurst,EQUAL
@@ -1055,10 +1055,10 @@ settee,notch,nodule,EQUAL
 settee,notch,bit part,EQUAL
 settee,notch,squad,EQUAL
 settee,notch,escadrille,EQUAL
-settee,notch,few,EQUAL
+settee,notch,few[2],EQUAL
 settee,notch,nybble,EQUAL
 settee,notch,shoestring,EQUAL
-settee,notch,nose,EQUAL
+settee,notch,nose[2],EQUAL
 settee,notch,recess,EQUAL
 settee,notch,circlet,EQUAL
 settee,protoceratops,starlet,EQUAL
@@ -1066,7 +1066,7 @@ settee,protoceratops,nutlet,EQUAL
 settee,protoceratops,bracteole,EQUAL
 settee,appendicle,isle,EQUAL
 settee,baby grand,stove bolt,EQUAL
-settee,cell,spherule,EQUAL
+settee,cell[2],spherule,EQUAL
 settee,kitchenette,tea cloth,EQUAL
 settee,kitchenette,tessella,EQUAL
 settee,kitchenette,manual,EQUAL
@@ -1080,9 +1080,9 @@ slip,notch,narrow margin,EQUAL
 slip,notch,bit part,EQUAL
 slip,notch,squad,EQUAL
 slip,notch,escadrille,EQUAL
-slip,notch,few,EQUAL
+slip,notch,few[2],EQUAL
 slip,notch,nybble,EQUAL
-slip,notch,nose,EQUAL
+slip,notch,nose[2],EQUAL
 slip,notch,recess,EQUAL
 slip,notch,circlet,EQUAL
 slip,protoceratops,stove bolt,EQUAL
@@ -1102,23 +1102,23 @@ slip,protoceratops,rivulet,EQUAL
 slip,protoceratops,starlet,EQUAL
 slip,protoceratops,nutlet,EQUAL
 slip,protoceratops,bracteole,EQUAL
-slip,cell,spherule,EQUAL
+slip,cell[2],spherule,EQUAL
 stove bolt,notch,narrow margin,EQUAL
 stove bolt,notch,nodule,EQUAL
 stove bolt,notch,bit part,EQUAL
 stove bolt,notch,squad,EQUAL
 stove bolt,notch,escadrille,EQUAL
-stove bolt,notch,few,EQUAL
+stove bolt,notch,few[2],EQUAL
 stove bolt,notch,nybble,EQUAL
 stove bolt,notch,shoestring,EQUAL
-stove bolt,notch,nose,EQUAL
+stove bolt,notch,nose[2],EQUAL
 stove bolt,notch,recess,EQUAL
 stove bolt,notch,circlet,EQUAL
 stove bolt,protoceratops,starlet,EQUAL
 stove bolt,protoceratops,nutlet,EQUAL
 stove bolt,protoceratops,bracteole,EQUAL
 stove bolt,appendicle,isle,EQUAL
-stove bolt,cell,spherule,EQUAL
+stove bolt,cell[2],spherule,EQUAL
 stove bolt,kitchenette,tea cloth,EQUAL
 stove bolt,kitchenette,tessella,EQUAL
 stove bolt,kitchenette,manual,EQUAL
@@ -1133,10 +1133,10 @@ tea cloth,notch,nodule,EQUAL
 tea cloth,notch,bit part,EQUAL
 tea cloth,notch,squad,EQUAL
 tea cloth,notch,escadrille,EQUAL
-tea cloth,notch,few,EQUAL
+tea cloth,notch,few[2],EQUAL
 tea cloth,notch,nybble,EQUAL
 tea cloth,notch,shoestring,EQUAL
-tea cloth,notch,nose,EQUAL
+tea cloth,notch,nose[2],EQUAL
 tea cloth,notch,recess,EQUAL
 tea cloth,notch,circlet,EQUAL
 tea cloth,protoceratops,starlet,EQUAL
@@ -1145,7 +1145,7 @@ tea cloth,protoceratops,bracteole,EQUAL
 tea cloth,appendicle,isle,EQUAL
 tea cloth,baby grand,tessella,EQUAL
 tea cloth,baby grand,manual,EQUAL
-tea cloth,cell,spherule,EQUAL
+tea cloth,cell[2],spherule,EQUAL
 tea cloth,tubule,lunate bone,EQUAL
 tea cloth,tubule,tremor,EQUAL
 tea cloth,tubule,bratwurst,EQUAL
@@ -1157,10 +1157,10 @@ tessella,notch,nodule,EQUAL
 tessella,notch,bit part,EQUAL
 tessella,notch,squad,EQUAL
 tessella,notch,escadrille,EQUAL
-tessella,notch,few,EQUAL
+tessella,notch,few[2],EQUAL
 tessella,notch,nybble,EQUAL
 tessella,notch,shoestring,EQUAL
-tessella,notch,nose,EQUAL
+tessella,notch,nose[2],EQUAL
 tessella,notch,recess,EQUAL
 tessella,notch,circlet,EQUAL
 tessella,protoceratops,starlet,EQUAL
@@ -1168,7 +1168,7 @@ tessella,protoceratops,nutlet,EQUAL
 tessella,protoceratops,bracteole,EQUAL
 tessella,appendicle,isle,EQUAL
 tessella,baby grand,manual,EQUAL
-tessella,cell,spherule,EQUAL
+tessella,cell[2],spherule,EQUAL
 tessella,tubule,lunate bone,EQUAL
 tessella,tubule,tremor,EQUAL
 tessella,tubule,bratwurst,EQUAL
@@ -1179,7 +1179,7 @@ narrow margin,notch,nodule,EQUAL
 narrow margin,notch,bit part,EQUAL
 narrow margin,notch,squad,EQUAL
 narrow margin,notch,escadrille,EQUAL
-narrow margin,notch,few,EQUAL
+narrow margin,notch,few[2],EQUAL
 narrow margin,notch,nybble,EQUAL
 narrow margin,notch,shoestring,EQUAL
 narrow margin,protoceratops,tubule,EQUAL
@@ -1196,21 +1196,21 @@ narrow margin,protoceratops,rivulet,EQUAL
 narrow margin,protoceratops,starlet,EQUAL
 narrow margin,protoceratops,nutlet,EQUAL
 narrow margin,protoceratops,bracteole,EQUAL
-narrow margin,cell,spherule,EQUAL
+narrow margin,cell[2],spherule,EQUAL
 narrow margin,cubbyhole,recess,EQUAL
 narrow margin,cubbyhole,circlet,EQUAL
 tubule,notch,nodule,EQUAL
 tubule,notch,bit part,EQUAL
 tubule,notch,squad,EQUAL
 tubule,notch,escadrille,EQUAL
-tubule,notch,few,EQUAL
+tubule,notch,few[2],EQUAL
 tubule,notch,nybble,EQUAL
 tubule,notch,shoestring,EQUAL
-tubule,notch,nose,EQUAL
+tubule,notch,nose[2],EQUAL
 tubule,notch,recess,EQUAL
 tubule,notch,circlet,EQUAL
 tubule,protoceratops,toucanet,EQUAL
-tubule,protoceratops,aegina,EQUAL
+tubule,protoceratops,Aegina,EQUAL
 tubule,protoceratops,least bittern,EQUAL
 tubule,protoceratops,miniature schnauzer,EQUAL
 tubule,protoceratops,lemon sole,EQUAL
@@ -1237,15 +1237,15 @@ tubule,protoceratops,isle,EQUAL
 tubule,protoceratops,starlet,EQUAL
 tubule,protoceratops,nutlet,EQUAL
 tubule,protoceratops,bracteole,EQUAL
-tubule,cell,spherule,EQUAL
+tubule,cell[2],spherule,EQUAL
 tubule,brooklet,pond,EQUAL
 tubule,brooklet,rivulet,EQUAL
 nodule,notch,bit part,EQUAL
 nodule,notch,squad,EQUAL
 nodule,notch,escadrille,EQUAL
-nodule,notch,few,EQUAL
+nodule,notch,few[2],EQUAL
 nodule,notch,nybble,EQUAL
-nodule,notch,nose,EQUAL
+nodule,notch,nose[2],EQUAL
 nodule,notch,recess,EQUAL
 nodule,notch,circlet,EQUAL
 nodule,protoceratops,lunate bone,EQUAL
@@ -1261,14 +1261,14 @@ nodule,protoceratops,rivulet,EQUAL
 nodule,protoceratops,starlet,EQUAL
 nodule,protoceratops,nutlet,EQUAL
 nodule,protoceratops,bracteole,EQUAL
-nodule,cell,spherule,EQUAL
+nodule,cell[2],spherule,EQUAL
 lunate bone,notch,bit part,EQUAL
 lunate bone,notch,squad,EQUAL
 lunate bone,notch,escadrille,EQUAL
-lunate bone,notch,few,EQUAL
+lunate bone,notch,few[2],EQUAL
 lunate bone,notch,nybble,EQUAL
 lunate bone,notch,shoestring,EQUAL
-lunate bone,notch,nose,EQUAL
+lunate bone,notch,nose[2],EQUAL
 lunate bone,notch,recess,EQUAL
 lunate bone,notch,circlet,EQUAL
 lunate bone,protoceratops,manual,EQUAL
@@ -1278,20 +1278,20 @@ lunate bone,protoceratops,isle,EQUAL
 lunate bone,protoceratops,starlet,EQUAL
 lunate bone,protoceratops,nutlet,EQUAL
 lunate bone,protoceratops,bracteole,EQUAL
-lunate bone,cell,spherule,EQUAL
+lunate bone,cell[2],spherule,EQUAL
 lunate bone,brooklet,pond,EQUAL
 lunate bone,brooklet,rivulet,EQUAL
 valvule,notch,bit part,EQUAL
 valvule,notch,squad,EQUAL
 valvule,notch,escadrille,EQUAL
-valvule,notch,few,EQUAL
+valvule,notch,few[2],EQUAL
 valvule,notch,nybble,EQUAL
 valvule,notch,shoestring,EQUAL
-valvule,notch,nose,EQUAL
+valvule,notch,nose[2],EQUAL
 valvule,notch,recess,EQUAL
 valvule,notch,circlet,EQUAL
 valvule,protoceratops,toucanet,EQUAL
-valvule,protoceratops,aegina,EQUAL
+valvule,protoceratops,Aegina,EQUAL
 valvule,protoceratops,least bittern,EQUAL
 valvule,protoceratops,miniature schnauzer,EQUAL
 valvule,protoceratops,lemon sole,EQUAL
@@ -1306,7 +1306,7 @@ valvule,capsule,dinky,EQUAL
 valvule,capsule,doodlebug,EQUAL
 valvule,capsule,gripsack,EQUAL
 valvule,capsule,settee,EQUAL
-valvule,cell,spherule,EQUAL
+valvule,cell[2],spherule,EQUAL
 valvule,kitchenette,knobble,EQUAL
 valvule,kitchenette,maisonette,EQUAL
 valvule,kitchenette,ringlet,EQUAL
@@ -1319,10 +1319,10 @@ valvule,brooklet,pond,EQUAL
 valvule,brooklet,rivulet,EQUAL
 bit part,notch,squad,EQUAL
 bit part,notch,escadrille,EQUAL
-bit part,notch,few,EQUAL
+bit part,notch,few[2],EQUAL
 bit part,notch,nybble,EQUAL
 bit part,notch,shoestring,EQUAL
-bit part,notch,nose,EQUAL
+bit part,notch,nose[2],EQUAL
 bit part,notch,recess,EQUAL
 bit part,notch,circlet,EQUAL
 bit part,protoceratops,manual,EQUAL
@@ -1336,20 +1336,20 @@ bit part,protoceratops,rivulet,EQUAL
 bit part,protoceratops,starlet,EQUAL
 bit part,protoceratops,nutlet,EQUAL
 bit part,protoceratops,bracteole,EQUAL
-bit part,cell,spherule,EQUAL
+bit part,cell[2],spherule,EQUAL
 manual,notch,squad,EQUAL
 manual,notch,escadrille,EQUAL
-manual,notch,few,EQUAL
+manual,notch,few[2],EQUAL
 manual,notch,nybble,EQUAL
 manual,notch,shoestring,EQUAL
-manual,notch,nose,EQUAL
+manual,notch,nose[2],EQUAL
 manual,notch,recess,EQUAL
 manual,notch,circlet,EQUAL
 manual,protoceratops,starlet,EQUAL
 manual,protoceratops,nutlet,EQUAL
 manual,protoceratops,bracteole,EQUAL
 manual,appendicle,isle,EQUAL
-manual,cell,spherule,EQUAL
+manual,cell[2],spherule,EQUAL
 manual,tubule,tremor,EQUAL
 manual,tubule,bratwurst,EQUAL
 manual,tubule,brooklet,EQUAL
@@ -1357,14 +1357,14 @@ manual,tubule,pond,EQUAL
 manual,tubule,rivulet,EQUAL
 snatch,notch,squad,EQUAL
 snatch,notch,escadrille,EQUAL
-snatch,notch,few,EQUAL
+snatch,notch,few[2],EQUAL
 snatch,notch,nybble,EQUAL
 snatch,notch,shoestring,EQUAL
-snatch,notch,nose,EQUAL
+snatch,notch,nose[2],EQUAL
 snatch,notch,recess,EQUAL
 snatch,notch,circlet,EQUAL
 snatch,protoceratops,toucanet,EQUAL
-snatch,protoceratops,aegina,EQUAL
+snatch,protoceratops,Aegina,EQUAL
 snatch,protoceratops,least bittern,EQUAL
 snatch,protoceratops,miniature schnauzer,EQUAL
 snatch,protoceratops,lemon sole,EQUAL
@@ -1386,7 +1386,7 @@ snatch,baby grand,settee,EQUAL
 snatch,baby grand,stove bolt,EQUAL
 snatch,baby grand,tea cloth,EQUAL
 snatch,baby grand,tessella,EQUAL
-snatch,cell,spherule,EQUAL
+snatch,cell[2],spherule,EQUAL
 snatch,tubule,lunate bone,EQUAL
 snatch,valvule,tremor,EQUAL
 snatch,valvule,bratwurst,EQUAL
@@ -1394,10 +1394,10 @@ snatch,brooklet,pond,EQUAL
 snatch,brooklet,rivulet,EQUAL
 tremor,notch,squad,EQUAL
 tremor,notch,escadrille,EQUAL
-tremor,notch,few,EQUAL
+tremor,notch,few[2],EQUAL
 tremor,notch,nybble,EQUAL
 tremor,notch,shoestring,EQUAL
-tremor,notch,nose,EQUAL
+tremor,notch,nose[2],EQUAL
 tremor,notch,recess,EQUAL
 tremor,notch,circlet,EQUAL
 tremor,protoceratops,valvule,EQUAL
@@ -1409,13 +1409,13 @@ tremor,protoceratops,rivulet,EQUAL
 tremor,protoceratops,starlet,EQUAL
 tremor,protoceratops,nutlet,EQUAL
 tremor,protoceratops,bracteole,EQUAL
-tremor,cell,spherule,EQUAL
+tremor,cell[2],spherule,EQUAL
 bratwurst,notch,squad,EQUAL
 bratwurst,notch,escadrille,EQUAL
-bratwurst,notch,few,EQUAL
+bratwurst,notch,few[2],EQUAL
 bratwurst,notch,nybble,EQUAL
 bratwurst,notch,shoestring,EQUAL
-bratwurst,notch,nose,EQUAL
+bratwurst,notch,nose[2],EQUAL
 bratwurst,notch,recess,EQUAL
 bratwurst,notch,circlet,EQUAL
 bratwurst,protoceratops,brooklet,EQUAL
@@ -1425,10 +1425,10 @@ bratwurst,protoceratops,rivulet,EQUAL
 bratwurst,protoceratops,starlet,EQUAL
 bratwurst,protoceratops,nutlet,EQUAL
 bratwurst,protoceratops,bracteole,EQUAL
-bratwurst,cell,spherule,EQUAL
+bratwurst,cell[2],spherule,EQUAL
 squad,notch,nybble,EQUAL
 squad,notch,shoestring,EQUAL
-squad,notch,nose,EQUAL
+squad,notch,nose[2],EQUAL
 squad,notch,recess,EQUAL
 squad,notch,circlet,EQUAL
 squad,protoceratops,brooklet,EQUAL
@@ -1438,10 +1438,10 @@ squad,protoceratops,rivulet,EQUAL
 squad,protoceratops,starlet,EQUAL
 squad,protoceratops,nutlet,EQUAL
 squad,protoceratops,bracteole,EQUAL
-squad,cell,spherule,EQUAL
+squad,cell[2],spherule,EQUAL
 escadrille,notch,nybble,EQUAL
 escadrille,notch,shoestring,EQUAL
-escadrille,notch,nose,EQUAL
+escadrille,notch,nose[2],EQUAL
 escadrille,notch,recess,EQUAL
 escadrille,notch,circlet,EQUAL
 escadrille,protoceratops,brooklet,EQUAL
@@ -1451,111 +1451,111 @@ escadrille,protoceratops,rivulet,EQUAL
 escadrille,protoceratops,starlet,EQUAL
 escadrille,protoceratops,nutlet,EQUAL
 escadrille,protoceratops,bracteole,EQUAL
-escadrille,cell,spherule,EQUAL
-few,notch,nybble,EQUAL
-few,notch,shoestring,EQUAL
-few,notch,nose,EQUAL
-few,notch,recess,EQUAL
-few,notch,circlet,EQUAL
-few,protoceratops,brooklet,EQUAL
-few,protoceratops,isle,EQUAL
-few,protoceratops,pond,EQUAL
-few,protoceratops,rivulet,EQUAL
-few,protoceratops,starlet,EQUAL
-few,protoceratops,nutlet,EQUAL
-few,protoceratops,bracteole,EQUAL
-few,cell,spherule,EQUAL
-few,squad,escadrille,EQUAL
+escadrille,cell[2],spherule,EQUAL
+few[2],notch,nybble,EQUAL
+few[2],notch,shoestring,EQUAL
+few[2],notch,nose[2],EQUAL
+few[2],notch,recess,EQUAL
+few[2],notch,circlet,EQUAL
+few[2],protoceratops,brooklet,EQUAL
+few[2],protoceratops,isle,EQUAL
+few[2],protoceratops,pond,EQUAL
+few[2],protoceratops,rivulet,EQUAL
+few[2],protoceratops,starlet,EQUAL
+few[2],protoceratops,nutlet,EQUAL
+few[2],protoceratops,bracteole,EQUAL
+few[2],cell[2],spherule,EQUAL
+few[2],squad,escadrille,EQUAL
 brooklet,notch,nybble,EQUAL
 brooklet,notch,shoestring,EQUAL
-brooklet,notch,nose,EQUAL
+brooklet,notch,nose[2],EQUAL
 brooklet,notch,recess,EQUAL
 brooklet,notch,circlet,EQUAL
 brooklet,protoceratops,isle,EQUAL
 brooklet,protoceratops,starlet,EQUAL
 brooklet,protoceratops,nutlet,EQUAL
 brooklet,protoceratops,bracteole,EQUAL
-brooklet,cell,spherule,EQUAL
+brooklet,cell[2],spherule,EQUAL
 brooklet,tubule,lunate bone,EQUAL
 isle,notch,nybble,EQUAL
 isle,notch,shoestring,EQUAL
-isle,notch,nose,EQUAL
+isle,notch,nose[2],EQUAL
 isle,notch,recess,EQUAL
 isle,notch,circlet,EQUAL
 isle,protoceratops,starlet,EQUAL
 isle,protoceratops,nutlet,EQUAL
 isle,protoceratops,bracteole,EQUAL
-isle,cell,spherule,EQUAL
+isle,cell[2],spherule,EQUAL
 isle,tubule,pond,EQUAL
 isle,tubule,rivulet,EQUAL
 pond,notch,nybble,EQUAL
 pond,notch,shoestring,EQUAL
-pond,notch,nose,EQUAL
+pond,notch,nose[2],EQUAL
 pond,notch,recess,EQUAL
 pond,notch,circlet,EQUAL
 pond,protoceratops,starlet,EQUAL
 pond,protoceratops,nutlet,EQUAL
 pond,protoceratops,bracteole,EQUAL
-pond,cell,spherule,EQUAL
+pond,cell[2],spherule,EQUAL
 pond,brooklet,rivulet,EQUAL
 rivulet,notch,nybble,EQUAL
 rivulet,notch,shoestring,EQUAL
-rivulet,notch,nose,EQUAL
+rivulet,notch,nose[2],EQUAL
 rivulet,notch,recess,EQUAL
 rivulet,notch,circlet,EQUAL
 rivulet,protoceratops,starlet,EQUAL
 rivulet,protoceratops,nutlet,EQUAL
 rivulet,protoceratops,bracteole,EQUAL
-rivulet,cell,spherule,EQUAL
+rivulet,cell[2],spherule,EQUAL
 starlet,notch,nybble,EQUAL
 starlet,notch,shoestring,EQUAL
-starlet,notch,nose,EQUAL
+starlet,notch,nose[2],EQUAL
 starlet,notch,recess,EQUAL
 starlet,notch,circlet,EQUAL
-starlet,cell,spherule,EQUAL
+starlet,cell[2],spherule,EQUAL
 starlet,nutlet,bracteole,EQUAL
 nutlet,notch,nybble,EQUAL
 nutlet,notch,shoestring,EQUAL
-nutlet,notch,nose,EQUAL
+nutlet,notch,nose[2],EQUAL
 nutlet,notch,recess,EQUAL
 nutlet,notch,circlet,EQUAL
-nutlet,cell,spherule,EQUAL
+nutlet,cell[2],spherule,EQUAL
 nutlet,starlet,bracteole,EQUAL
 bracteole,notch,nybble,EQUAL
 bracteole,notch,shoestring,EQUAL
-bracteole,notch,nose,EQUAL
+bracteole,notch,nose[2],EQUAL
 bracteole,notch,recess,EQUAL
 bracteole,notch,circlet,EQUAL
-bracteole,cell,spherule,EQUAL
+bracteole,cell[2],spherule,EQUAL
 nybble,notch,recess,EQUAL
 nybble,notch,circlet,EQUAL
-nybble,cell,spherule,EQUAL
-nybble,shoestring,nose,EQUAL
+nybble,cell[2],spherule,EQUAL
+nybble,shoestring,nose[2],EQUAL
 shoestring,notch,recess,EQUAL
 shoestring,notch,circlet,EQUAL
-shoestring,cell,spherule,EQUAL
+shoestring,cell[2],spherule,EQUAL
 shoestring,slip,nodule,EQUAL
-nose,cell,spherule,EQUAL
-nose,cubbyhole,recess,EQUAL
-nose,cubbyhole,circlet,EQUAL
-recess,cell,spherule,EQUAL
+nose[2],cell[2],spherule,EQUAL
+nose[2],cubbyhole,recess,EQUAL
+nose[2],cubbyhole,circlet,EQUAL
+recess,cell[2],spherule,EQUAL
 recess,cubbyhole,circlet,EQUAL
-circlet,cell,spherule,EQUAL
+circlet,cell[2],spherule,EQUAL
 spherule,baby grand,kitchenette,EQUAL
 spherule,baby grand,knobble,EQUAL
 spherule,baby grand,maisonette,EQUAL
 spherule,cubbyhole,recess,EQUAL
-run,camisole,jacket,EQUAL
-run,camisole,jimmy,EQUAL
-camisole,run,step,EQUAL
-jacket,run,step,EQUAL
-jimmy,run,step,EQUAL
+run[2],camisole,jacket,EQUAL
+run[2],camisole,jimmy,EQUAL
+camisole,run[2],step[2],EQUAL
+jacket,run[2],step[2],EQUAL
+jimmy,run[2],step[2],EQUAL
 jimmy,camisole,jacket,EQUAL
-devotional,phrase,breath,EQUAL
-phrase,devotional,breath,EQUAL
+devotional,phrase[2],breath[2],EQUAL
+phrase[2],devotional,breath[2],EQUAL
 jungle cock,turkey cock,blackcock,EQUAL
 jungle cock,turkey cock,moorcock,EQUAL
-jungle cock,tom,jack,EQUAL
+jungle cock,tom,jack[2],EQUAL
 jungle cock,tom,billy,EQUAL
 jungle cock,tom,roebuck,EQUAL
 jungle cock,bondman,man [n10289176],EQUAL
@@ -1566,7 +1566,7 @@ jungle cock,godson,kinsman,EQUAL
 jungle cock,godson,poster boy,EQUAL
 turkey cock,jungle cock,blackcock,EQUAL
 turkey cock,jungle cock,moorcock,EQUAL
-turkey cock,tom,jack,EQUAL
+turkey cock,tom,jack[2],EQUAL
 turkey cock,tom,billy,EQUAL
 turkey cock,tom,roebuck,EQUAL
 turkey cock,bondman,man [n10289176],EQUAL
@@ -1575,7 +1575,7 @@ turkey cock,bondman,spokesman,EQUAL
 turkey cock,godson,grandson,EQUAL
 turkey cock,godson,kinsman,EQUAL
 turkey cock,godson,poster boy,EQUAL
-blackcock,tom,jack,EQUAL
+blackcock,tom,jack[2],EQUAL
 blackcock,tom,billy,EQUAL
 blackcock,tom,roebuck,EQUAL
 blackcock,bondman,man [n10289176],EQUAL
@@ -1584,7 +1584,7 @@ blackcock,bondman,spokesman,EQUAL
 blackcock,godson,grandson,EQUAL
 blackcock,godson,kinsman,EQUAL
 blackcock,godson,poster boy,EQUAL
-moorcock,tom,jack,EQUAL
+moorcock,tom,jack[2],EQUAL
 moorcock,tom,billy,EQUAL
 moorcock,tom,roebuck,EQUAL
 moorcock,bondman,man [n10289176],EQUAL
@@ -1596,7 +1596,7 @@ moorcock,godson,poster boy,EQUAL
 wood drake,jungle cock,turkey cock,EQUAL
 wood drake,jungle cock,blackcock,EQUAL
 wood drake,jungle cock,moorcock,EQUAL
-wood drake,tom,jack,EQUAL
+wood drake,tom,jack[2],EQUAL
 wood drake,tom,billy,EQUAL
 wood drake,tom,roebuck,EQUAL
 wood drake,bondman,man [n10289176],EQUAL
@@ -1609,21 +1609,21 @@ tom,jungle cock,turkey cock,EQUAL
 tom,jungle cock,blackcock,EQUAL
 tom,jungle cock,moorcock,EQUAL
 tom,jungle cock,wood drake,EQUAL
-tom,jack,billy,EQUAL
-tom,jack,roebuck,EQUAL
+tom,jack[2],billy,EQUAL
+tom,jack[2],roebuck,EQUAL
 tom,bondman,man [n10289176],EQUAL
 tom,bondman,masseur,EQUAL
 tom,bondman,spokesman,EQUAL
 tom,godson,grandson,EQUAL
 tom,godson,kinsman,EQUAL
 tom,godson,poster boy,EQUAL
-jack,billy,roebuck,EQUAL
-jack,bondman,man [n10289176],EQUAL
-jack,bondman,masseur,EQUAL
-jack,bondman,spokesman,EQUAL
-jack,godson,grandson,EQUAL
-jack,godson,kinsman,EQUAL
-jack,godson,poster boy,EQUAL
+jack[2],billy,roebuck,EQUAL
+jack[2],bondman,man [n10289176],EQUAL
+jack[2],bondman,masseur,EQUAL
+jack[2],bondman,spokesman,EQUAL
+jack[2],godson,grandson,EQUAL
+jack[2],godson,kinsman,EQUAL
+jack[2],godson,poster boy,EQUAL
 billy,bondman,man [n10289176],EQUAL
 billy,bondman,masseur,EQUAL
 billy,bondman,spokesman,EQUAL
@@ -1641,7 +1641,7 @@ baritone,jungle cock,blackcock,EQUAL
 baritone,jungle cock,moorcock,EQUAL
 baritone,jungle cock,wood drake,EQUAL
 baritone,jungle cock,tom,EQUAL
-baritone,jungle cock,jack,EQUAL
+baritone,jungle cock,jack[2],EQUAL
 baritone,jungle cock,billy,EQUAL
 baritone,jungle cock,roebuck,EQUAL
 baritone,jungle cock,godson,EQUAL
@@ -1657,7 +1657,7 @@ bondman,jungle cock,blackcock,EQUAL
 bondman,jungle cock,moorcock,EQUAL
 bondman,jungle cock,wood drake,EQUAL
 bondman,jungle cock,tom,EQUAL
-bondman,jungle cock,jack,EQUAL
+bondman,jungle cock,jack[2],EQUAL
 bondman,jungle cock,billy,EQUAL
 bondman,jungle cock,roebuck,EQUAL
 bondman,godson,grandson,EQUAL
@@ -1669,7 +1669,7 @@ godson,jungle cock,blackcock,EQUAL
 godson,jungle cock,moorcock,EQUAL
 godson,jungle cock,wood drake,EQUAL
 godson,jungle cock,tom,EQUAL
-godson,jungle cock,jack,EQUAL
+godson,jungle cock,jack[2],EQUAL
 godson,jungle cock,billy,EQUAL
 godson,jungle cock,roebuck,EQUAL
 godson,bondman,man [n10289176],EQUAL
@@ -1695,7 +1695,7 @@ androecium,jungle cock,blackcock,EQUAL
 androecium,jungle cock,moorcock,EQUAL
 androecium,jungle cock,wood drake,EQUAL
 androecium,jungle cock,tom,EQUAL
-androecium,jungle cock,jack,EQUAL
+androecium,jungle cock,jack[2],EQUAL
 androecium,jungle cock,billy,EQUAL
 androecium,jungle cock,roebuck,EQUAL
 androecium,jungle cock,godson,EQUAL
@@ -1707,7 +1707,7 @@ androecium,bondman,masseur,EQUAL
 androecium,bondman,spokesman,EQUAL
 jungle hen,moorhen,peahen,EQUAL
 jungle hen,moorhen,guinea hen,EQUAL
-jungle hen,shelduck,pen,EQUAL
+jungle hen,shelduck,pen[2],EQUAL
 jungle hen,shelduck,reeve,EQUAL
 jungle hen,tabby,leopardess,EQUAL
 jungle hen,tabby,lioness,EQUAL
@@ -1736,7 +1736,7 @@ jungle hen,flibbertigibbet,kinswoman,EQUAL
 jungle hen,flibbertigibbet,lesbian,EQUAL
 jungle hen,flibbertigibbet,poster girl,EQUAL
 moorhen,jungle hen,guinea hen,EQUAL
-moorhen,shelduck,pen,EQUAL
+moorhen,shelduck,pen[2],EQUAL
 moorhen,shelduck,reeve,EQUAL
 moorhen,tabby,leopardess,EQUAL
 moorhen,tabby,lioness,EQUAL
@@ -1765,7 +1765,7 @@ moorhen,flibbertigibbet,kinswoman,EQUAL
 moorhen,flibbertigibbet,lesbian,EQUAL
 moorhen,flibbertigibbet,poster girl,EQUAL
 peahen,jungle hen,guinea hen,EQUAL
-peahen,shelduck,pen,EQUAL
+peahen,shelduck,pen[2],EQUAL
 peahen,shelduck,reeve,EQUAL
 peahen,tabby,leopardess,EQUAL
 peahen,tabby,lioness,EQUAL
@@ -1793,7 +1793,7 @@ peahen,flibbertigibbet,granddaughter,EQUAL
 peahen,flibbertigibbet,kinswoman,EQUAL
 peahen,flibbertigibbet,lesbian,EQUAL
 peahen,flibbertigibbet,poster girl,EQUAL
-guinea hen,shelduck,pen,EQUAL
+guinea hen,shelduck,pen[2],EQUAL
 guinea hen,shelduck,reeve,EQUAL
 guinea hen,tabby,leopardess,EQUAL
 guinea hen,tabby,lioness,EQUAL
@@ -1824,7 +1824,7 @@ guinea hen,flibbertigibbet,poster girl,EQUAL
 shelduck,jungle hen,moorhen,EQUAL
 shelduck,jungle hen,peahen,EQUAL
 shelduck,jungle hen,guinea hen,EQUAL
-shelduck,pen,reeve,EQUAL
+shelduck,pen[2],reeve,EQUAL
 shelduck,tabby,leopardess,EQUAL
 shelduck,tabby,lioness,EQUAL
 shelduck,tabby,tigress,EQUAL
@@ -1851,33 +1851,33 @@ shelduck,flibbertigibbet,granddaughter,EQUAL
 shelduck,flibbertigibbet,kinswoman,EQUAL
 shelduck,flibbertigibbet,lesbian,EQUAL
 shelduck,flibbertigibbet,poster girl,EQUAL
-pen,shelduck,reeve,EQUAL
-pen,tabby,leopardess,EQUAL
-pen,tabby,lioness,EQUAL
-pen,tabby,tigress,EQUAL
-pen,tabby,jennet,EQUAL
-pen,tabby,nanny,EQUAL
-pen,giantess,ogress,EQUAL
-pen,giantess,goddess,EQUAL
-pen,actress,ballerina,EQUAL
-pen,actress,barmaid,EQUAL
-pen,actress,bondwoman,EQUAL
-pen,actress,businesswoman,EQUAL
-pen,actress,check girl,EQUAL
-pen,actress,heiress,EQUAL
-pen,actress,maid,EQUAL
-pen,actress,masseuse,EQUAL
-pen,actress,newswoman,EQUAL
-pen,actress,spokeswoman,EQUAL
-pen,canary,comedienne,EQUAL
-pen,canary,confidante,EQUAL
-pen,canary,testatrix,EQUAL
-pen,canary,usherette,EQUAL
-pen,flibbertigibbet,goddaughter,EQUAL
-pen,flibbertigibbet,granddaughter,EQUAL
-pen,flibbertigibbet,kinswoman,EQUAL
-pen,flibbertigibbet,lesbian,EQUAL
-pen,flibbertigibbet,poster girl,EQUAL
+pen[2],shelduck,reeve,EQUAL
+pen[2],tabby,leopardess,EQUAL
+pen[2],tabby,lioness,EQUAL
+pen[2],tabby,tigress,EQUAL
+pen[2],tabby,jennet,EQUAL
+pen[2],tabby,nanny,EQUAL
+pen[2],giantess,ogress,EQUAL
+pen[2],giantess,goddess,EQUAL
+pen[2],actress,ballerina,EQUAL
+pen[2],actress,barmaid,EQUAL
+pen[2],actress,bondwoman,EQUAL
+pen[2],actress,businesswoman,EQUAL
+pen[2],actress,check girl,EQUAL
+pen[2],actress,heiress,EQUAL
+pen[2],actress,maid,EQUAL
+pen[2],actress,masseuse,EQUAL
+pen[2],actress,newswoman,EQUAL
+pen[2],actress,spokeswoman,EQUAL
+pen[2],canary,comedienne,EQUAL
+pen[2],canary,confidante,EQUAL
+pen[2],canary,testatrix,EQUAL
+pen[2],canary,usherette,EQUAL
+pen[2],flibbertigibbet,goddaughter,EQUAL
+pen[2],flibbertigibbet,granddaughter,EQUAL
+pen[2],flibbertigibbet,kinswoman,EQUAL
+pen[2],flibbertigibbet,lesbian,EQUAL
+pen[2],flibbertigibbet,poster girl,EQUAL
 reeve,tabby,leopardess,EQUAL
 reeve,tabby,lioness,EQUAL
 reeve,tabby,tigress,EQUAL
@@ -1908,7 +1908,7 @@ tabby,jungle hen,moorhen,EQUAL
 tabby,jungle hen,peahen,EQUAL
 tabby,jungle hen,guinea hen,EQUAL
 tabby,jungle hen,shelduck,EQUAL
-tabby,jungle hen,pen,EQUAL
+tabby,jungle hen,pen[2],EQUAL
 tabby,jungle hen,reeve,EQUAL
 tabby,leopardess,lioness,EQUAL
 tabby,leopardess,tigress,EQUAL
@@ -2051,7 +2051,7 @@ giantess,jungle hen,moorhen,EQUAL
 giantess,jungle hen,peahen,EQUAL
 giantess,jungle hen,guinea hen,EQUAL
 giantess,jungle hen,shelduck,EQUAL
-giantess,jungle hen,pen,EQUAL
+giantess,jungle hen,pen[2],EQUAL
 giantess,jungle hen,reeve,EQUAL
 giantess,jungle hen,tabby,EQUAL
 giantess,jungle hen,leopardess,EQUAL
@@ -2133,7 +2133,7 @@ actress,jungle hen,moorhen,EQUAL
 actress,jungle hen,peahen,EQUAL
 actress,jungle hen,guinea hen,EQUAL
 actress,jungle hen,shelduck,EQUAL
-actress,jungle hen,pen,EQUAL
+actress,jungle hen,pen[2],EQUAL
 actress,jungle hen,reeve,EQUAL
 actress,jungle hen,tabby,EQUAL
 actress,jungle hen,leopardess,EQUAL
@@ -2219,7 +2219,7 @@ canary,jungle hen,moorhen,EQUAL
 canary,jungle hen,peahen,EQUAL
 canary,jungle hen,guinea hen,EQUAL
 canary,jungle hen,shelduck,EQUAL
-canary,jungle hen,pen,EQUAL
+canary,jungle hen,pen[2],EQUAL
 canary,jungle hen,reeve,EQUAL
 canary,jungle hen,tabby,EQUAL
 canary,jungle hen,leopardess,EQUAL
@@ -2292,7 +2292,7 @@ flibbertigibbet,jungle hen,moorhen,EQUAL
 flibbertigibbet,jungle hen,peahen,EQUAL
 flibbertigibbet,jungle hen,guinea hen,EQUAL
 flibbertigibbet,jungle hen,shelduck,EQUAL
-flibbertigibbet,jungle hen,pen,EQUAL
+flibbertigibbet,jungle hen,pen[2],EQUAL
 flibbertigibbet,jungle hen,reeve,EQUAL
 flibbertigibbet,jungle hen,tabby,EQUAL
 flibbertigibbet,jungle hen,leopardess,EQUAL
@@ -2390,7 +2390,7 @@ gynoecium,jungle hen,moorhen,EQUAL
 gynoecium,jungle hen,peahen,EQUAL
 gynoecium,jungle hen,guinea hen,EQUAL
 gynoecium,jungle hen,shelduck,EQUAL
-gynoecium,jungle hen,pen,EQUAL
+gynoecium,jungle hen,pen[2],EQUAL
 gynoecium,jungle hen,reeve,EQUAL
 gynoecium,jungle hen,tabby,EQUAL
 gynoecium,jungle hen,leopardess,EQUAL
@@ -2830,102 +2830,102 @@ exorbitance,hyperbole,vaunt,EQUAL
 hyperbole,exorbitance,vaunt,EQUAL
 ovoid,chocolate egg,candy egg,EQUAL
 gib,gelding,bullock [n02403231],EQUAL
-myxine glutinosa,teredo,brachyuran,EQUAL
+Myxine glutinosa,teredo,brachyuran,EQUAL
 migratory quail,teredo,brachyuran,EQUAL
-teredo,myxine glutinosa,migratory quail,EQUAL
-display,picturing,light,EQUAL
-common yellowthroat,bluewing,american gallinule,EQUAL
-common yellowthroat,bluewing,wilson's snipe,EQUAL
-bluewing,american gallinule,wilson's snipe,EQUAL
-american gallinule,bluewing,wilson's snipe,EQUAL
+teredo,Myxine glutinosa,migratory quail,EQUAL
+display[2],picturing,light[2],EQUAL
+common yellowthroat,bluewing,American gallinule,EQUAL
+common yellowthroat,bluewing,Wilson's snipe,EQUAL
+bluewing,American gallinule,Wilson's snipe,EQUAL
+American gallinule,bluewing,Wilson's snipe,EQUAL
 ling,common yellowthroat,bluewing,EQUAL
-ling,common yellowthroat,american gallinule,EQUAL
-ling,common yellowthroat,wilson's snipe,EQUAL
+ling,common yellowthroat,American gallinule,EQUAL
+ling,common yellowthroat,Wilson's snipe,EQUAL
 brookweed,common yellowthroat,bluewing,EQUAL
-brookweed,common yellowthroat,american gallinule,EQUAL
-brookweed,common yellowthroat,wilson's snipe,EQUAL
+brookweed,common yellowthroat,American gallinule,EQUAL
+brookweed,common yellowthroat,Wilson's snipe,EQUAL
 brookweed,common yellowthroat,ling,EQUAL
 evening grosbeak,flicker,yellow-crowned night heron,EQUAL
 evening grosbeak,little chief hare,common raccoon,EQUAL
-evening grosbeak,canada wild rye,canada garlic,EQUAL
-evening grosbeak,canada wild rye,american dewberry,EQUAL
-evening grosbeak,canada wild rye,virginia chain fern,EQUAL
-new world jay,flicker,yellow-crowned night heron,EQUAL
-new world jay,little chief hare,common raccoon,EQUAL
-new world jay,canada wild rye,canada garlic,EQUAL
-new world jay,canada wild rye,american dewberry,EQUAL
-new world jay,canada wild rye,virginia chain fern,EQUAL
-flicker,evening grosbeak,new world jay,EQUAL
+evening grosbeak,Canada wild rye,Canada garlic,EQUAL
+evening grosbeak,Canada wild rye,American dewberry,EQUAL
+evening grosbeak,Canada wild rye,Virginia chain fern,EQUAL
+New World jay,flicker,yellow-crowned night heron,EQUAL
+New World jay,little chief hare,common raccoon,EQUAL
+New World jay,Canada wild rye,Canada garlic,EQUAL
+New World jay,Canada wild rye,American dewberry,EQUAL
+New World jay,Canada wild rye,Virginia chain fern,EQUAL
+flicker,evening grosbeak,New World jay,EQUAL
 flicker,evening grosbeak,yellow-crowned night heron,EQUAL
 flicker,little chief hare,common raccoon,EQUAL
-flicker,canada wild rye,canada garlic,EQUAL
-flicker,canada wild rye,american dewberry,EQUAL
-flicker,canada wild rye,virginia chain fern,EQUAL
+flicker,Canada wild rye,Canada garlic,EQUAL
+flicker,Canada wild rye,American dewberry,EQUAL
+flicker,Canada wild rye,Virginia chain fern,EQUAL
 yellow-crowned night heron,little chief hare,common raccoon,EQUAL
-yellow-crowned night heron,canada wild rye,canada garlic,EQUAL
-yellow-crowned night heron,canada wild rye,american dewberry,EQUAL
-yellow-crowned night heron,canada wild rye,virginia chain fern,EQUAL
-bald-faced hornet,evening grosbeak,new world jay,EQUAL
+yellow-crowned night heron,Canada wild rye,Canada garlic,EQUAL
+yellow-crowned night heron,Canada wild rye,American dewberry,EQUAL
+yellow-crowned night heron,Canada wild rye,Virginia chain fern,EQUAL
+bald-faced hornet,evening grosbeak,New World jay,EQUAL
 bald-faced hornet,evening grosbeak,flicker,EQUAL
 bald-faced hornet,evening grosbeak,yellow-crowned night heron,EQUAL
 bald-faced hornet,evening grosbeak,little chief hare,EQUAL
 bald-faced hornet,evening grosbeak,common raccoon,EQUAL
-bald-faced hornet,canada wild rye,canada garlic,EQUAL
-bald-faced hornet,canada wild rye,american dewberry,EQUAL
-bald-faced hornet,canada wild rye,virginia chain fern,EQUAL
-little chief hare,evening grosbeak,new world jay,EQUAL
+bald-faced hornet,Canada wild rye,Canada garlic,EQUAL
+bald-faced hornet,Canada wild rye,American dewberry,EQUAL
+bald-faced hornet,Canada wild rye,Virginia chain fern,EQUAL
+little chief hare,evening grosbeak,New World jay,EQUAL
 little chief hare,evening grosbeak,flicker,EQUAL
 little chief hare,evening grosbeak,yellow-crowned night heron,EQUAL
-little chief hare,canada wild rye,canada garlic,EQUAL
-little chief hare,canada wild rye,american dewberry,EQUAL
-little chief hare,canada wild rye,virginia chain fern,EQUAL
-common raccoon,canada wild rye,canada garlic,EQUAL
-common raccoon,canada wild rye,american dewberry,EQUAL
-common raccoon,canada wild rye,virginia chain fern,EQUAL
-canada wild rye,evening grosbeak,new world jay,EQUAL
-canada wild rye,evening grosbeak,flicker,EQUAL
-canada wild rye,evening grosbeak,yellow-crowned night heron,EQUAL
-canada wild rye,evening grosbeak,bald-faced hornet,EQUAL
-canada wild rye,evening grosbeak,little chief hare,EQUAL
-canada wild rye,evening grosbeak,common raccoon,EQUAL
-canada wild rye,canada garlic,american dewberry,EQUAL
-canada wild rye,canada garlic,virginia chain fern,EQUAL
-canada garlic,canada wild rye,american dewberry,EQUAL
-canada garlic,canada wild rye,virginia chain fern,EQUAL
-american dewberry,canada wild rye,virginia chain fern,EQUAL
-carancha,south american poison toad,crab-eating opossum,EQUAL
-carancha,south american poison toad,crab-eating raccoon,EQUAL
-south american poison toad,carancha,crab-eating opossum,EQUAL
-south american poison toad,carancha,crab-eating raccoon,EQUAL
+little chief hare,Canada wild rye,Canada garlic,EQUAL
+little chief hare,Canada wild rye,American dewberry,EQUAL
+little chief hare,Canada wild rye,Virginia chain fern,EQUAL
+common raccoon,Canada wild rye,Canada garlic,EQUAL
+common raccoon,Canada wild rye,American dewberry,EQUAL
+common raccoon,Canada wild rye,Virginia chain fern,EQUAL
+Canada wild rye,evening grosbeak,New World jay,EQUAL
+Canada wild rye,evening grosbeak,flicker,EQUAL
+Canada wild rye,evening grosbeak,yellow-crowned night heron,EQUAL
+Canada wild rye,evening grosbeak,bald-faced hornet,EQUAL
+Canada wild rye,evening grosbeak,little chief hare,EQUAL
+Canada wild rye,evening grosbeak,common raccoon,EQUAL
+Canada wild rye,Canada garlic,American dewberry,EQUAL
+Canada wild rye,Canada garlic,Virginia chain fern,EQUAL
+Canada garlic,Canada wild rye,American dewberry,EQUAL
+Canada garlic,Canada wild rye,Virginia chain fern,EQUAL
+American dewberry,Canada wild rye,Virginia chain fern,EQUAL
+carancha,South American poison toad,crab-eating opossum,EQUAL
+carancha,South American poison toad,crab-eating raccoon,EQUAL
+South American poison toad,carancha,crab-eating opossum,EQUAL
+South American poison toad,carancha,crab-eating raccoon,EQUAL
 grigri,bush shrike,ring-necked parakeet,EQUAL
 bastard indigo,banded palm civet,taguan,EQUAL
 muzhik,dacha,sputnik,EQUAL
-luger,reich,luftwaffe,EQUAL
-spandau,reich,luftwaffe,EQUAL
-reich,luger,spandau,EQUAL
-john dory,old world jay,old world scops owl,EQUAL
-john dory,wild licorice,broad buckler-fern,EQUAL
-old world jay,john dory,allice shad,EQUAL
-old world jay,john dory,brill,EQUAL
-old world jay,wild licorice,broad buckler-fern,EQUAL
-old world scops owl,john dory,allice shad,EQUAL
-old world scops owl,john dory,brill,EQUAL
-old world scops owl,wild licorice,broad buckler-fern,EQUAL
+Luger,Reich,Luftwaffe,EQUAL
+Spandau,Reich,Luftwaffe,EQUAL
+Reich,Luger,Spandau,EQUAL
+John Dory,Old World jay,Old World scops owl,EQUAL
+John Dory,wild licorice,broad buckler-fern,EQUAL
+Old World jay,John Dory,allice shad,EQUAL
+Old World jay,John Dory,brill,EQUAL
+Old World jay,wild licorice,broad buckler-fern,EQUAL
+Old World scops owl,John Dory,allice shad,EQUAL
+Old World scops owl,John Dory,brill,EQUAL
+Old World scops owl,wild licorice,broad buckler-fern,EQUAL
 allice shad,wild licorice,broad buckler-fern,EQUAL
 brill,wild licorice,broad buckler-fern,EQUAL
-wild licorice,john dory,old world jay,EQUAL
-wild licorice,john dory,old world scops owl,EQUAL
-wild licorice,john dory,allice shad,EQUAL
-wild licorice,john dory,brill,EQUAL
-fleet street,dphil,downing street,EQUAL
-fleet street,dphil,windsor,EQUAL
-fleet street,dphil,whitehall,EQUAL
-dphil,downing street,windsor,EQUAL
-dphil,downing street,whitehall,EQUAL
-downing street,windsor,whitehall,EQUAL
-windsor,downing street,whitehall,EQUAL
-miniature schnauzer,mile,small fortune,EQUAL
-giant schnauzer,shoestring,nose,EQUAL
+wild licorice,John Dory,Old World jay,EQUAL
+wild licorice,John Dory,Old World scops owl,EQUAL
+wild licorice,John Dory,allice shad,EQUAL
+wild licorice,John Dory,brill,EQUAL
+Fleet Street,DPhil,Downing Street,EQUAL
+Fleet Street,DPhil,Windsor,EQUAL
+Fleet Street,DPhil,Whitehall,EQUAL
+DPhil,Downing Street,Windsor,EQUAL
+DPhil,Downing Street,Whitehall,EQUAL
+Downing Street,Windsor,Whitehall,EQUAL
+Windsor,Downing Street,Whitehall,EQUAL
+miniature schnauzer,mile[2],small fortune,EQUAL
+giant schnauzer,shoestring,nose[2],EQUAL
 jungle cock,tabby,jennet,EQUAL
 jungle cock,tabby,nanny,EQUAL
 jungle cock,bondwoman,masseuse,EQUAL
@@ -2933,14 +2933,14 @@ jungle cock,bondwoman,spokeswoman,EQUAL
 jungle cock,goddaughter,granddaughter,EQUAL
 jungle cock,goddaughter,kinswoman,EQUAL
 jungle cock,goddaughter,poster girl,EQUAL
-jungle hen,tom,jack,EQUAL
+jungle hen,tom,jack[2],EQUAL
 jungle hen,tom,billy,EQUAL
 jungle hen,bondman,masseur,EQUAL
 jungle hen,bondman,spokesman,EQUAL
 jungle hen,godson,grandson,EQUAL
 jungle hen,godson,kinsman,EQUAL
 jungle hen,godson,poster boy,EQUAL
-moorhen,tom,jack,EQUAL
+moorhen,tom,jack[2],EQUAL
 moorhen,tom,billy,EQUAL
 moorhen,bondman,masseur,EQUAL
 moorhen,bondman,spokesman,EQUAL
@@ -2962,17 +2962,17 @@ tom,goddaughter,granddaughter,EQUAL
 tom,goddaughter,kinswoman,EQUAL
 tom,goddaughter,poster girl,EQUAL
 tabby,jungle cock,moorcock,EQUAL
-tabby,jack,billy,EQUAL
+tabby,jack[2],billy,EQUAL
 tabby,bondman,masseur,EQUAL
 tabby,bondman,spokesman,EQUAL
 tabby,godson,grandson,EQUAL
 tabby,godson,kinsman,EQUAL
 tabby,godson,poster boy,EQUAL
-jack,bondwoman,masseuse,EQUAL
-jack,bondwoman,spokeswoman,EQUAL
-jack,goddaughter,granddaughter,EQUAL
-jack,goddaughter,kinswoman,EQUAL
-jack,goddaughter,poster girl,EQUAL
+jack[2],bondwoman,masseuse,EQUAL
+jack[2],bondwoman,spokeswoman,EQUAL
+jack[2],goddaughter,granddaughter,EQUAL
+jack[2],goddaughter,kinswoman,EQUAL
+jack[2],goddaughter,poster girl,EQUAL
 jennet,bondman,masseur,EQUAL
 jennet,bondman,spokesman,EQUAL
 jennet,godson,grandson,EQUAL
@@ -3009,7 +3009,7 @@ bondman,goddaughter,poster girl,EQUAL
 bondman,masseuse,spokeswoman,EQUAL
 bondwoman,jungle cock,moorcock,EQUAL
 bondwoman,jungle cock,tom,EQUAL
-bondwoman,jungle cock,jack,EQUAL
+bondwoman,jungle cock,jack[2],EQUAL
 bondwoman,jungle cock,billy,EQUAL
 bondwoman,godson,grandson,EQUAL
 bondwoman,godson,kinsman,EQUAL
@@ -3017,7 +3017,7 @@ bondwoman,godson,poster boy,EQUAL
 bondwoman,masseur,spokesman,EQUAL
 canary,jungle cock,moorcock,EQUAL
 canary,jungle cock,tom,EQUAL
-canary,jungle cock,jack,EQUAL
+canary,jungle cock,jack[2],EQUAL
 canary,jungle cock,billy,EQUAL
 canary,jungle cock,godson,EQUAL
 canary,jungle cock,grandson,EQUAL
@@ -3028,7 +3028,7 @@ canary,bondman,masseur,EQUAL
 canary,bondman,spokesman,EQUAL
 goddaughter,jungle cock,moorcock,EQUAL
 goddaughter,jungle cock,tom,EQUAL
-goddaughter,jungle cock,jack,EQUAL
+goddaughter,jungle cock,jack[2],EQUAL
 goddaughter,jungle cock,billy,EQUAL
 goddaughter,bondman,masseur,EQUAL
 goddaughter,bondman,spokesman,EQUAL
@@ -3061,7 +3061,7 @@ poster girl,godson,kinsman,EQUAL
 spokesman,bondwoman,masseuse,EQUAL
 gynoecium,jungle cock,moorcock,EQUAL
 gynoecium,jungle cock,tom,EQUAL
-gynoecium,jungle cock,jack,EQUAL
+gynoecium,jungle cock,jack[2],EQUAL
 gynoecium,jungle cock,billy,EQUAL
 gynoecium,jungle cock,godson,EQUAL
 gynoecium,jungle cock,grandson,EQUAL
@@ -3079,25 +3079,25 @@ androecium,jungle hen,kinswoman,EQUAL
 androecium,jungle hen,poster girl,EQUAL
 androecium,bondwoman,masseuse,EQUAL
 androecium,bondwoman,spokeswoman,EQUAL
-lion cub,peahen,pen,EQUAL
-tiger cub,peahen,pen,EQUAL
+lion cub,peahen,pen[2],EQUAL
+tiger cub,peahen,pen[2],EQUAL
 peachick,lioness,tigress,EQUAL
 peachick,lioness,nanny,EQUAL
 peahen,lion cub,tiger cub,EQUAL
 peahen,lion cub,kid,EQUAL
-pen,lion cub,kid,EQUAL
+pen[2],lion cub,kid,EQUAL
 cygnet,lioness,tigress,EQUAL
 cygnet,lioness,nanny,EQUAL
 lioness,peachick,cygnet,EQUAL
 kid,lioness,tigress,EQUAL
 nanny,lion cub,tiger cub,EQUAL
 glare,static,quarrel,SECOND
-streak,standard,imprint,SECOND
+streak,standard[2],imprint,SECOND
 nude,skinny-dip,skinny-dipper,SECOND
-flying colors,extinction,span,FIRST
+flying colors,extinction,span[2],FIRST
 extinction,flying colors,checkmate,SECOND
-hail,smack,acclaim,SECOND
-identity,match,contrary,SECOND
+hail[2],smack,acclaim,SECOND
+identity[2],match[2],contrary,SECOND
 sucker punch,sleeper,skid,SECOND
 flophouse,hash house,pennywhistle,FIRST
 prune,raisin,powdered milk,FIRST
@@ -3112,21 +3112,21 @@ cannon cracker,munch,size,SECOND
 cannon cracker,munch,small fortune,SECOND
 sawmill,giant schnauzer,schooner,SECOND
 schooner,sawmill,scoop,SECOND
-size,munch,mile,SECOND
+size,munch,mile[2],SECOND
 size,cannon cracker,numerousness,SECOND
 legion,cannon cracker,armada,SECOND
-mile,munch,small fortune,SECOND
+mile[2],munch,small fortune,SECOND
 notch,protoceratops,cubbyhole,SECOND
 protoceratops,notch,tubule,SECOND
 protoceratops,notch,valvule,SECOND
 protoceratops,notch,snatch,SECOND
 protoceratops,sip,appendicle,SECOND
 protoceratops,sip,snatch,SECOND
-protoceratops,toucanet,aegina,FIRST
-protoceratops,aegina,baby grand,FIRST
-protoceratops,aegina,cell,FIRST
-protoceratops,aegina,valvule,FIRST
-protoceratops,aegina,snatch,FIRST
+protoceratops,toucanet,Aegina,FIRST
+protoceratops,Aegina,baby grand,FIRST
+protoceratops,Aegina,cell[2],FIRST
+protoceratops,Aegina,valvule,FIRST
+protoceratops,Aegina,snatch,FIRST
 protoceratops,appendicle,baby grand,SECOND
 protoceratops,appendicle,tubule,FIRST
 toucanet,protoceratops,least bittern,SECOND
@@ -3138,28 +3138,28 @@ baby grand,notch,snatch,SECOND
 baby grand,sip,snatch,SECOND
 baby grand,protoceratops,kitchenette,SECOND
 baby grand,brad,capsule,FIRST
-baby grand,capsule,cell,FIRST
+baby grand,capsule,cell[2],FIRST
 baby grand,capsule,kitchenette,FIRST
 baby grand,capsule,snatch,FIRST
-baby grand,cell,valvule,SECOND
+baby grand,cell[2],valvule,SECOND
 brad,baby grand,stove bolt,SECOND
 brad,stove bolt,valvule,FIRST
 capsule,notch,valvule,SECOND
 capsule,baby grand,gripsack,SECOND
-capsule,cell,valvule,SECOND
+capsule,cell[2],valvule,SECOND
 capsule,gripsack,valvule,FIRST
-cell,notch,spherule,SECOND
-cell,sip,spherule,SECOND
-cell,protoceratops,spherule,SECOND
-cell,appendicle,spherule,SECOND
-cell,narrow margin,spherule,SECOND
-cell,tubule,spherule,SECOND
+cell[2],notch,spherule,SECOND
+cell[2],sip,spherule,SECOND
+cell[2],protoceratops,spherule,SECOND
+cell[2],appendicle,spherule,SECOND
+cell[2],narrow margin,spherule,SECOND
+cell[2],tubule,spherule,SECOND
 cubbyhole,notch,narrow margin,SECOND
 cubbyhole,sip,narrow margin,SECOND
-cubbyhole,sip,nose,SECOND
-cubbyhole,protoceratops,nose,SECOND
+cubbyhole,sip,nose[2],SECOND
+cubbyhole,protoceratops,nose[2],SECOND
 cubbyhole,narrow margin,recess,SECOND
-cubbyhole,nose,recess,SECOND
+cubbyhole,nose[2],recess,SECOND
 dinky,baby grand,doodlebug,SECOND
 dinky,doodlebug,valvule,FIRST
 kitchenette,notch,valvule,SECOND
@@ -3170,17 +3170,17 @@ kitchenette,knobble,spherule,FIRST
 slip,notch,nodule,SECOND
 slip,sip,shoestring,SECOND
 slip,protoceratops,shoestring,SECOND
-slip,cell,nodule,SECOND
+slip,cell[2],nodule,SECOND
 slip,nodule,shoestring,FIRST
-narrow margin,sip,nose,SECOND
-narrow margin,protoceratops,nose,SECOND
+narrow margin,sip,nose[2],SECOND
+narrow margin,protoceratops,nose[2],SECOND
 tubule,notch,valvule,SECOND
 tubule,notch,snatch,SECOND
 tubule,sip,valvule,SECOND
 tubule,sip,brooklet,SECOND
 tubule,protoceratops,brooklet,SECOND
-tubule,cell,snatch,SECOND
-tubule,cell,brooklet,SECOND
+tubule,cell[2],snatch,SECOND
+tubule,cell[2],brooklet,SECOND
 tubule,lunate bone,snatch,FIRST
 tubule,lunate bone,brooklet,FIRST
 lunate bone,notch,valvule,SECOND
@@ -3190,25 +3190,25 @@ valvule,sip,brooklet,SECOND
 manual,notch,snatch,SECOND
 manual,sip,snatch,SECOND
 snatch,notch,brooklet,SECOND
-snatch,cell,brooklet,SECOND
-squad,notch,few,SECOND
-squad,sip,few,SECOND
-squad,cell,few,SECOND
-squad,escadrille,few,FIRST
+snatch,cell[2],brooklet,SECOND
+squad,notch,few[2],SECOND
+squad,sip,few[2],SECOND
+squad,cell[2],few[2],SECOND
+squad,escadrille,few[2],FIRST
 brooklet,tubule,pond,SECOND
 brooklet,valvule,pond,SECOND
 brooklet,snatch,pond,SECOND
 brooklet,pond,rivulet,SECOND
 starlet,protoceratops,nutlet,SECOND
-starlet,cell,nutlet,SECOND
+starlet,cell[2],nutlet,SECOND
 starlet,valvule,nutlet,SECOND
 starlet,snatch,nutlet,SECOND
 nybble,protoceratops,shoestring,SECOND
-nybble,cell,shoestring,SECOND
-shoestring,protoceratops,nose,SECOND
-shoestring,cell,nose,SECOND
-run,camisole,step,SECOND
-camisole,run,jimmy,SECOND
+nybble,cell[2],shoestring,SECOND
+shoestring,protoceratops,nose[2],SECOND
+shoestring,cell[2],nose[2],SECOND
+run[2],camisole,step[2],SECOND
+camisole,run[2],jimmy,SECOND
 camisole,jacket,jimmy,FIRST
 jungle cock,turkey cock,wood drake,FIRST
 jungle cock,wood drake,tom,FIRST
@@ -3217,9 +3217,9 @@ jungle cock,tom,godson,FIRST
 jungle cock,baritone,androecium,SECOND
 jungle cock,godson,androecium,FIRST
 blackcock,jungle cock,moorcock,SECOND
-tom,jungle cock,jack,SECOND
-jack,tom,billy,SECOND
-billy,jack,roebuck,SECOND
+tom,jungle cock,jack[2],SECOND
+jack[2],tom,billy,SECOND
+billy,jack[2],roebuck,SECOND
 bondman,jungle cock,man [n10289176],SECOND
 bondman,godson,man [n10289176],SECOND
 bondman,man [n10289176],androecium,FIRST
@@ -3237,7 +3237,7 @@ jungle hen,giantess,canary,SECOND
 jungle hen,canary,gynoecium,SECOND
 jungle hen,flibbertigibbet,gynoecium,FIRST
 moorhen,jungle hen,peahen,SECOND
-shelduck,jungle hen,pen,SECOND
+shelduck,jungle hen,pen[2],SECOND
 tabby,jungle hen,jennet,SECOND
 tabby,leopardess,jennet,FIRST
 leopardess,tabby,lioness,SECOND
@@ -3331,46 +3331,46 @@ bedfellow,diggings,sojourner,SECOND
 affray [n01176335],obstreperousness,affray [n07184545],SECOND
 chocolate egg,candy egg,ovoid,FIRST
 gelding,gib,bullock [n02403231],SECOND
-myxine glutinosa,migratory quail,teredo,FIRST
-teredo,myxine glutinosa,brachyuran,SECOND
-picturing,display,light,SECOND
+Myxine glutinosa,migratory quail,teredo,FIRST
+teredo,Myxine glutinosa,brachyuran,SECOND
+picturing,display[2],light[2],SECOND
 common yellowthroat,bluewing,ling,FIRST
 common yellowthroat,ling,brookweed,FIRST
-bluewing,common yellowthroat,american gallinule,SECOND
-evening grosbeak,new world jay,flicker,FIRST
+bluewing,common yellowthroat,American gallinule,SECOND
+evening grosbeak,New World jay,flicker,FIRST
 evening grosbeak,flicker,little chief hare,FIRST
 evening grosbeak,bald-faced hornet,little chief hare,SECOND
-evening grosbeak,bald-faced hornet,canada wild rye,FIRST
+evening grosbeak,bald-faced hornet,Canada wild rye,FIRST
 little chief hare,evening grosbeak,common raccoon,SECOND
-canada wild rye,evening grosbeak,canada garlic,SECOND
+Canada wild rye,evening grosbeak,Canada garlic,SECOND
 crab-eating opossum,carancha,crab-eating raccoon,SECOND
 bush shrike,ring-necked parakeet,grigri,FIRST
 banded palm civet,taguan,bastard indigo,FIRST
 dacha,sputnik,muzhik,FIRST
-luger,spandau,reich,FIRST
-reich,luger,luftwaffe,SECOND
-john dory,old world jay,allice shad,SECOND
-john dory,old world jay,brill,SECOND
-john dory,old world jay,wild licorice,FIRST
-old world jay,john dory,old world scops owl,SECOND
-allice shad,old world jay,brill,SECOND
-wild licorice,john dory,broad buckler-fern,SECOND
-dphil,fleet street,downing street,SECOND
-downing street,dphil,windsor,SECOND
-miniature schnauzer,giant schnauzer,mile,FIRST
+Luger,Spandau,Reich,FIRST
+Reich,Luger,Luftwaffe,SECOND
+John Dory,Old World jay,allice shad,SECOND
+John Dory,Old World jay,brill,SECOND
+John Dory,Old World jay,wild licorice,FIRST
+Old World jay,John Dory,Old World scops owl,SECOND
+allice shad,Old World jay,brill,SECOND
+wild licorice,John Dory,broad buckler-fern,SECOND
+DPhil,Fleet Street,Downing Street,SECOND
+Downing Street,DPhil,Windsor,SECOND
+miniature schnauzer,giant schnauzer,mile[2],FIRST
 giant schnauzer,miniature schnauzer,shoestring,FIRST
-shoestring,giant schnauzer,mile,SECOND
+shoestring,giant schnauzer,mile[2],SECOND
 shoestring,giant schnauzer,small fortune,SECOND
-shoestring,nose,mile,FIRST
-nose,giant schnauzer,mile,SECOND
-nose,giant schnauzer,small fortune,SECOND
-nose,shoestring,small fortune,FIRST
-mile,miniature schnauzer,shoestring,SECOND
-mile,miniature schnauzer,nose,SECOND
-mile,shoestring,small fortune,SECOND
+shoestring,nose[2],mile[2],FIRST
+nose[2],giant schnauzer,mile[2],SECOND
+nose[2],giant schnauzer,small fortune,SECOND
+nose[2],shoestring,small fortune,FIRST
+mile[2],miniature schnauzer,shoestring,SECOND
+mile[2],miniature schnauzer,nose[2],SECOND
+mile[2],shoestring,small fortune,SECOND
 small fortune,miniature schnauzer,shoestring,SECOND
-small fortune,miniature schnauzer,nose,SECOND
-small fortune,nose,mile,SECOND
+small fortune,miniature schnauzer,nose[2],SECOND
+small fortune,nose[2],mile[2],SECOND
 jungle cock,jungle hen,moorhen,FIRST
 jungle cock,moorhen,tabby,FIRST
 jungle cock,moorcock,tabby,FIRST
@@ -3399,28 +3399,28 @@ moorhen,jungle cock,moorcock,SECOND
 moorhen,jungle cock,tom,FIRST
 moorcock,jungle hen,moorhen,SECOND
 moorcock,jungle hen,tabby,FIRST
-tom,jungle hen,jack,SECOND
+tom,jungle hen,jack[2],SECOND
 tom,jungle hen,jennet,SECOND
 tom,jungle hen,bondwoman,FIRST
 tom,jungle hen,goddaughter,FIRST
 tom,tabby,jennet,FIRST
-tabby,jungle cock,jack,SECOND
+tabby,jungle cock,jack[2],SECOND
 tabby,jungle cock,jennet,SECOND
 tabby,jungle cock,bondman,FIRST
 tabby,jungle cock,godson,FIRST
-tabby,tom,jack,FIRST
-jack,jungle hen,tabby,SECOND
-jack,tabby,billy,SECOND
-jack,tabby,nanny,SECOND
-jack,jennet,nanny,FIRST
+tabby,tom,jack[2],FIRST
+jack[2],jungle hen,tabby,SECOND
+jack[2],tabby,billy,SECOND
+jack[2],tabby,nanny,SECOND
+jack[2],jennet,nanny,FIRST
 jennet,jungle cock,tom,SECOND
 jennet,tom,billy,SECOND
 jennet,tom,nanny,SECOND
-jennet,jack,billy,FIRST
+jennet,jack[2],billy,FIRST
 billy,tabby,jennet,SECOND
 billy,jennet,nanny,SECOND
-nanny,tom,jack,SECOND
-nanny,jack,billy,SECOND
+nanny,tom,jack[2],SECOND
+nanny,jack[2],billy,SECOND
 baritone,jungle hen,canary,SECOND
 baritone,bondwoman,canary,SECOND
 bondman,jungle cock,gynoecium,FIRST
@@ -3528,15 +3528,15 @@ lion cub,lioness,tigress,FIRST
 lion cub,tigress,nanny,FIRST
 tiger cub,lioness,tigress,SECOND
 tiger cub,lioness,nanny,FIRST
-peachick,peahen,pen,FIRST
-peachick,pen,lioness,FIRST
+peachick,peahen,pen[2],FIRST
+peachick,pen[2],lioness,FIRST
 peachick,cygnet,lioness,FIRST
-peahen,lion cub,pen,SECOND
+peahen,lion cub,pen[2],SECOND
 peahen,lion cub,cygnet,SECOND
 peahen,peachick,cygnet,FIRST
-pen,lion cub,peachick,SECOND
-pen,peachick,cygnet,SECOND
-cygnet,peahen,pen,SECOND
+pen[2],lion cub,peachick,SECOND
+pen[2],peachick,cygnet,SECOND
+cygnet,peahen,pen[2],SECOND
 cygnet,peahen,lioness,FIRST
 lioness,lion cub,tiger cub,FIRST
 lioness,tiger cub,kid,FIRST
@@ -3981,7 +3981,7 @@ old,child,baby,FIRST
 young,youthful,adult,FIRST
 young,adult,elderly,FIRST
 young,adult,oldster,FIRST
-child,kid,teenager,FIRST
+child,kid[2],teenager,FIRST
 child,teenager,grown-up,FIRST
 child,grown-up,elderly,FIRST
 adult,grown-up,teenager,FIRST
@@ -4374,7 +4374,7 @@ work out,training,sleep,FIRST
 wake up,awake,rise,FIRST
 wake up,rise,sleep,FIRST
 get up,stand,rise,FIRST
-get up,rise,fall,FIRST
+get up,rise,fall[2],FIRST
 give in,surrender,agree,FIRST
 give in,agree,fight,FIRST
 hang out,socialize,relax,FIRST
@@ -4793,7 +4793,7 @@ a light bulb moment,sudden insight,confusion,FIRST
 ring a bell,sound familiar,seem unfamiliar,FIRST
 on the tip of my tongue,almost remembered,taste,FIRST
 on the tip of my tongue,almost remembered,forgotten completely,FIRST
-slip my mind,forget,fall,FIRST
+slip my mind,forget,fall[2],FIRST
 slip my mind,forget,remember,FIRST
 lose track of time,forget the time,race,FIRST
 lose track of time,forget the time,watch the clock,FIRST
@@ -5883,10 +5883,10 @@ youth,teen,aging,FIRST
 teen,youngster,aging,FIRST
 teenager,youth,age,FIRST
 youth,teenager,old,FIRST
-teenager,kid,old,FIRST
-kid,youth,age,FIRST
-youth,kid,elder,FIRST
-kid,teenager,elder,FIRST
+teenager,kid[2],old,FIRST
+kid[2],youth,age,FIRST
+youth,kid[2],elder,FIRST
+kid[2],teenager,elder,FIRST
 young,youth,age,FIRST
 youth,young,adulthood,FIRST
 young,childhood,adulthood,FIRST
@@ -5906,8 +5906,8 @@ old,age,youth,FIRST
 age,old,teenager,FIRST
 old,elder,teenager,FIRST
 elder,age,youth,FIRST
-age,elder,kid,FIRST
-elder,old,kid,FIRST
+age,elder,kid[2],FIRST
+elder,old,kid[2],FIRST
 wedding,marriage,divorce,FIRST
 marriage,wedding,separation,FIRST
 wedding,husband,separation,FIRST
@@ -16148,8 +16148,8 @@ develop,grow,shrink,FIRST
 grow,develop,decrease,FIRST
 develop,increase,decrease,FIRST
 increase,grow,shrink,FIRST
-grow,increase,fall,FIRST
-increase,develop,fall,FIRST
+grow,increase,fall[2],FIRST
+increase,develop,fall[2],FIRST
 expand,grow,shrink,FIRST
 grow,expand,decline,FIRST
 expand,rise,decline,FIRST
@@ -16161,10 +16161,10 @@ grow,grow up,decrease,FIRST
 grow up,develop,decrease,FIRST
 decrease,shrink,grow,FIRST
 shrink,decrease,develop,FIRST
-decrease,fall,develop,FIRST
-fall,shrink,grow,FIRST
-shrink,fall,increase,FIRST
-fall,decrease,increase,FIRST
+decrease,fall[2],develop,FIRST
+fall[2],shrink,grow,FIRST
+shrink,fall[2],increase,FIRST
+fall[2],decrease,increase,FIRST
 decline,shrink,grow,FIRST
 shrink,decline,expand,FIRST
 decline,reduce,expand,FIRST
@@ -16467,26 +16467,26 @@ drag,slide,leap,FIRST
 creep,crawl,jump,FIRST
 crawl,creep,skip,FIRST
 creep,slide,skip,FIRST
-rise,climb,fall,FIRST
+rise,climb,fall[2],FIRST
 climb,rise,drop,FIRST
 rise,lift,drop,FIRST
-lift,climb,fall,FIRST
+lift,climb,fall[2],FIRST
 climb,lift,descend,FIRST
 lift,rise,descend,FIRST
-mount,climb,fall,FIRST
+mount,climb,fall[2],FIRST
 climb,mount,sink,FIRST
 mount,ascend,sink,FIRST
-ascend,climb,fall,FIRST
+ascend,climb,fall[2],FIRST
 climb,ascend,drop,FIRST
 ascend,mount,drop,FIRST
-drop,fall,climb,FIRST
-fall,drop,rise,FIRST
+drop,fall[2],climb,FIRST
+fall[2],drop,rise,FIRST
 drop,descend,rise,FIRST
-descend,fall,climb,FIRST
-fall,descend,lift,FIRST
+descend,fall[2],climb,FIRST
+fall[2],descend,lift,FIRST
 descend,drop,lift,FIRST
-sink,fall,climb,FIRST
-fall,sink,mount,FIRST
+sink,fall[2],climb,FIRST
+fall[2],sink,mount,FIRST
 sink,drop,mount,FIRST
 rise,stand,sit,FIRST
 stand,rise,seat,FIRST
@@ -16686,8 +16686,8 @@ receive,grab,launch,FIRST
 raise,lift,drop,FIRST
 lift,raise,lower,FIRST
 raise,pick up,lower,FIRST
-lift,pick up,fall,FIRST
-pick up,raise,fall,FIRST
+lift,pick up,fall[2],FIRST
+pick up,raise,fall[2],FIRST
 carry,lift,drop,FIRST
 lift,carry,sink,FIRST
 carry,climb,sink,FIRST
@@ -16696,10 +16696,10 @@ lift,climb,lower,FIRST
 climb,carry,lower,FIRST
 lower,drop,lift,FIRST
 drop,lower,raise,FIRST
-lower,fall,raise,FIRST
-fall,drop,lift,FIRST
-drop,fall,pick up,FIRST
-fall,lower,pick up,FIRST
+lower,fall[2],raise,FIRST
+fall[2],drop,lift,FIRST
+drop,fall[2],pick up,FIRST
+fall[2],lower,pick up,FIRST
 sink,drop,lift,FIRST
 drop,sink,carry,FIRST
 sink,lower,carry,FIRST
@@ -19332,22 +19332,22 @@ outside,go out,come in,FIRST
 go out,outside,inside,FIRST
 outside,leave,inside,FIRST
 rise,go up,go down,FIRST
-go up,rise,fall,FIRST
-rise,increase,fall,FIRST
+go up,rise,fall[2],FIRST
+rise,increase,fall[2],FIRST
 increase,go up,go down,FIRST
 go up,increase,drop,FIRST
 increase,rise,drop,FIRST
 climb,go up,go down,FIRST
 go up,climb,decrease,FIRST
 climb,rise,decrease,FIRST
-fall,go down,go up,FIRST
-go down,fall,rise,FIRST
+fall[2],go down,go up,FIRST
+go down,fall[2],rise,FIRST
 drop,go down,go up,FIRST
 go down,drop,increase,FIRST
-drop,fall,increase,FIRST
+drop,fall[2],increase,FIRST
 decrease,go down,go up,FIRST
 go down,decrease,climb,FIRST
-decrease,fall,climb,FIRST
+decrease,fall[2],climb,FIRST
 mean,stand for,oppose,FIRST
 stand for,mean,resist,FIRST
 mean,represent,resist,FIRST
@@ -19912,11 +19912,11 @@ in,within,exit,FIRST
 higher,up,down,FIRST
 up,higher,lower,FIRST
 rise,up,down,FIRST
-up,rise,fall,FIRST
+up,rise,fall[2],FIRST
 lower,down,up,FIRST
 down,lower,higher,FIRST
-fall,down,up,FIRST
-down,fall,rise,FIRST
+fall[2],down,up,FIRST
+down,fall[2],rise,FIRST
 earlier,before,after,FIRST
 before,earlier,later,FIRST
 until,before,after,FIRST
@@ -20763,17 +20763,17 @@ known,know,expect,FIRST
 know,known,expects,FIRST
 knowing,know,expect,FIRST
 know,knowing,expecting,FIRST
-fell,fall,rise,FIRST
-fall,fell,rose,FIRST
-fallen,fall,rise,FIRST
-fall,fallen,risen,FIRST
-falling,fall,rise,FIRST
-fall,falling,rising,FIRST
-rose,rise,fall,FIRST
+fell,fall[2],rise,FIRST
+fall[2],fell,rose,FIRST
+fallen,fall[2],rise,FIRST
+fall[2],fallen,risen,FIRST
+falling,fall[2],rise,FIRST
+fall[2],falling,rising,FIRST
+rose,rise,fall[2],FIRST
 rise,rose,fell,FIRST
-risen,rise,fall,FIRST
+risen,rise,fall[2],FIRST
 rise,risen,fallen,FIRST
-rising,rise,fall,FIRST
+rising,rise,fall[2],FIRST
 rise,rising,falling,FIRST
 felt,feel,think,FIRST
 feel,felt,thinking,FIRST
@@ -21517,12 +21517,12 @@ children,child,parent,FIRST
 child,children,parents,FIRST
 kids,child,parent,FIRST
 child,kids,adults,FIRST
-kid,child,parent,FIRST
+kid[2],child,parent,FIRST
 parents,parent,child,FIRST
 parent,parents,children,FIRST
 adults,parent,child,FIRST
 parent,adults,kids,FIRST
-parent,adult,kid,FIRST
+parent,adult,kid[2],FIRST
 men,man,woman,FIRST
 man,men,women,FIRST
 guy,man,woman,FIRST
@@ -27383,15 +27383,15 @@ opponent,stranger,friend,FIRST
 stranger,opponent,buddy,FIRST
 child,childhood,adulthood,FIRST
 childhood,child,grown-up,FIRST
-kid,childhood,adulthood,FIRST
-childhood,kid,parent,FIRST
+kid[2],childhood,adulthood,FIRST
+childhood,kid[2],parent,FIRST
 teenager,childhood,adulthood,FIRST
 childhood,teenager,career,FIRST
 childhood,youth,retirement,FIRST
 grown-up,adulthood,childhood,FIRST
 adulthood,grown-up,child,FIRST
 parent,adulthood,childhood,FIRST
-adulthood,parent,kid,FIRST
+adulthood,parent,kid[2],FIRST
 career,adulthood,childhood,FIRST
 adulthood,career,teenager,FIRST
 retirement,adulthood,childhood,FIRST
@@ -30510,15 +30510,15 @@ food,nutrition,breathe,FIRST
 diet,health,injury,FIRST
 health,diet,accident,FIRST
 exercise,health,injury,FIRST
-health,exercise,fall,FIRST
+health,exercise,fall[2],FIRST
 sleep,health,injury,FIRST
 health,sleep,wound,FIRST
 nutrition,health,injury,FIRST
 health,nutrition,bruise,FIRST
 accident,injury,health,FIRST
 injury,accident,diet,FIRST
-fall,injury,health,FIRST
-injury,fall,exercise,FIRST
+fall[2],injury,health,FIRST
+injury,fall[2],exercise,FIRST
 wound,injury,health,FIRST
 injury,wound,sleep,FIRST
 bruise,injury,health,FIRST
@@ -33547,7 +33547,7 @@ bite,ask,chew,SECOND
 bite,chew,read,FIRST
 blame,accuse,push,FIRST
 borrow,sell,take,SECOND
-bounce,fall,spring,SECOND
+bounce,fall[2],spring[2],SECOND
 break,build,crack,SECOND
 break,cast,crack,SECOND
 break,cast,smash,SECOND
@@ -33597,7 +33597,7 @@ criticize,help,insult,SECOND
 cry,despair,laugh,FIRST
 cry,laugh,upset,SECOND
 decline,deny,increase,FIRST
-decline,fall,increase,FIRST
+decline,fall[2],increase,FIRST
 delay,deteriorate,pause,SECOND
 deliver,arrive,stand,FIRST
 deliver,bring,stand,FIRST
@@ -33683,10 +33683,10 @@ explain,confuse,talk,SECOND
 explain,discuss,replace,FIRST
 explain,replace,teach,SECOND
 fail,achieve,miss,SECOND
-fall,ascend,descend,SECOND
-fall,descend,rise,FIRST
-fall,descend,stand,FIRST
-fall,descend,swing,FIRST
+fall[2],ascend,descend,SECOND
+fall[2],descend,rise,FIRST
+fall[2],descend,stand,FIRST
+fall[2],descend,swing,FIRST
 find,acquire,lose,FIRST
 find,catch,lose,FIRST
 find,hunt,lose,FIRST
@@ -33834,7 +33834,7 @@ ignore,ask,avoid,SECOND
 ignore,avoid,hate,FIRST
 ignore,avoid,respond,FIRST
 increase,grow,reduce,FIRST
-jump,fall,leap,SECOND
+jump,fall[2],leap,SECOND
 jump,leap,sit,FIRST
 keep,give,hold,SECOND
 keep,give,save,SECOND
@@ -34019,7 +34019,7 @@ speak,communicate,hear,FIRST
 speak,deny,talk,SECOND
 speak,listen,whisper,SECOND
 speak,spell,talk,SECOND
-spring,bounce,fall,FIRST
+spring[2],bounce,fall[2],FIRST
 stare,glance,look,SECOND
 start,go,run,FIRST
 stay,change,wait,SECOND
@@ -34193,7 +34193,7 @@ cry,help,sob,SECOND
 cry,help,weep,SECOND
 deceive,hate,lie,SECOND
 decline,accept,deny,SECOND
-decline,accept,fall,SECOND
+decline,accept,fall[2],SECOND
 decline,give,reject,SECOND
 decrease,increase,lower,SECOND
 delay,deteriorate,hesitate,SECOND
@@ -34316,7 +34316,7 @@ jump,leap,run,FIRST
 keep,hold,lose,FIRST
 keep,lose,save,SECOND
 kill,destroy,look,FIRST
-leap,fall,jump,SECOND
+leap,fall[2],jump,SECOND
 leap,jump,struggle,FIRST
 leave,appear,retreat,SECOND
 leave,arrive,go,SECOND
@@ -34474,7 +34474,7 @@ allow,forbid,let,SECOND
 allow,let,reject,FIRST
 announce,aid,say,SECOND
 announce,aid,tell,SECOND
-ascend,fall,rise,SECOND
+ascend,fall[2],rise,SECOND
 ascend,leave,rise,SECOND
 attend,come,lift,FIRST
 attend,come,miss,FIRST
@@ -34608,7 +34608,7 @@ repair,break,mend,SECOND
 rescue,save,survive,FIRST
 restore,mend,receive,FIRST
 retreat,advance,leave,SECOND
-rise,ascend,fall,FIRST
+rise,ascend,fall[2],FIRST
 rise,climb,lower,FIRST
 rise,climb,sit,FIRST
 save,deliver,rescue,SECOND
