@@ -36,7 +36,10 @@ py_binary(
 lean_library(
     name = "reason_space",
     srcs = ["@reason_space//:sources"],
-    visibility = ["//space:__subpackages__"],
+    visibility = [
+        "//experiments/vocabulary:__pkg__",
+        "//space:__subpackages__",
+    ],
     deps = [
         "@space_lean//:LeanSearchClient",
         "@space_lean//:Qq",
@@ -67,7 +70,7 @@ py_binary(
     name = "validate_words",
     srcs = ["validate_words.py"],
     imports = [".."],
-    visibility = ["//space/papers/vocabulary:__pkg__"],
+    visibility = ["//experiments/vocabulary:__pkg__"],
     deps = [
         ":space",
         ":words",
@@ -92,7 +95,10 @@ py_library(
     srcs = ["words.py"],
     data = ["words.csv"],
     imports = [".."],
-    visibility = ["//space/papers/vocabulary:__pkg__"],
+    visibility = [
+        "//experiments/training:__pkg__",
+        "//experiments/vocabulary:__pkg__",
+    ],
     deps = [
         "//space/core:concepts",
         "//space/core:observer",

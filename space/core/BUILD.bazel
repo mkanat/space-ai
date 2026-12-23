@@ -17,7 +17,11 @@ py_library(
         "concepts.py",
     ],
     imports = ["../.."],
-    visibility = ["//space:__subpackages__"],
+    visibility = [
+        "//experiments/training:__pkg__",
+        "//experiments/vocabulary:__pkg__",
+        "//space:__subpackages__",
+    ],
 )
 
 py_test(
@@ -52,9 +56,9 @@ py_library(
     srcs = ["observer.py"],
     imports = ["../.."],
     visibility = [
+        "//experiments/vocabulary:__pkg__",
         "//space:__pkg__",
         "//space/inference:__pkg__",
-        "//space/papers/vocabulary:__pkg__",
         "//space/test_utils:__pkg__",
     ],
     deps = [
@@ -80,7 +84,11 @@ py_library(
     name = "question",
     srcs = ["question.py"],
     imports = ["../.."],
-    visibility = ["//space:__subpackages__"],
+    visibility = [
+        "//experiments/training:__pkg__",
+        "//experiments/vocabulary:__pkg__",
+        "//space:__subpackages__",
+    ],
     deps = [
         ":concepts",
         ":contribution",
@@ -113,9 +121,9 @@ py_library(
     srcs = ["universe.py"],
     imports = ["../.."],
     visibility = [
+        "//experiments/vocabulary:__pkg__",
         "//space:__pkg__",
         "//space/inference:__pkg__",
-        "//space/papers/vocabulary:__pkg__",
         "//space/test_utils:__pkg__",
     ],
     deps = [

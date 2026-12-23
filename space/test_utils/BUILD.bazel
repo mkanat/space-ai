@@ -6,7 +6,10 @@ load("//tools/bzl:pyright.bzl", "pyright_test")
 
 package(
     default_testonly = True,
-    default_visibility = ["//space:__subpackages__"],
+    default_visibility = [
+        "//experiments/vocabulary:__pkg__",
+        "//space:__subpackages__",
+    ],
 )
 
 py_library(
