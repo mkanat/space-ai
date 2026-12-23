@@ -1,0 +1,12 @@
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+
+exports_files([
+    "rules_lean_4_37.patch",
+    "rules_py_empty_library_imports.patch",
+    "rules_py_include_project_deps.patch",
+    "rules_py_precompiled_stdlib.patch",
+    "rules_py_windows_free_threaded_headers.patch",
+    "rules_py_windows_wheel_arch.patch",
+])
+
+check_build_file()

@@ -1,0 +1,110 @@
+module(
+    name = "space_ai",
+    version = "0.1.0",
+)
+
+# --- Core dependencies ---
+
+bazel_dep(name = "bazel_skylib", version = "1.9.2")
+bazel_dep(name = "platforms", version = "1.1.0")
+bazel_dep(name = "rules_lean", version = "0.7.3")
+bazel_dep(name = "rules_python", version = "2.5.1")
+bazel_dep(name = "rules_py", version = "2.0.0-alpha.11")
+bazel_dep(name = "rules_multitool", version = "1.11.1")
+
+# Transitive overrides
+bazel_dep(name = "with_cfg.bzl", version = "1.1.0")  # incompatible_stop_exporting_language_modules
+
+# Windows free-threaded CPython's headers need Py_GIL_DISABLED defined for
+# extensions to compile for the interpreter's ABI, which the free-threaded
+# headers patch adds.
+# TODO: Remove once rules_py merges https://github.com/aspect-build/rules_py/pull/1611.
+# The interpreter repository leaves out all bytecode, so every Python process
+# compiles the standard library from source. The precompiled stdlib patch
+# compiles the standard library once with bytecode that never goes stale.
+# TODO: Remove once rules_py merges https://github.com/aspect-build/rules_py/pull/1620.
+# A py_library with neither sources nor data puts nothing at its repository's
+# root, yet adds that root to sys.path, and Python 3.15 reports every .pth path
+# that does not exist. The empty library imports patch leaves that root out.
+# TODO: Remove once rules_py merges https://github.com/aspect-build/rules_py/pull/1673.
+# The win32 wheel tag means 32-bit x86, so it must not match x86_64 targets.
+git_override(
+    module_name = "rules_py",
+    commit = "0f6bd3be5095a2c2b7fcc4d532a07d5c498ca5dd",
+    patch_strip = 1,
+    patches = [
+        "//tools/patches:rules_py_windows_free_threaded_headers.patch",
+        "//tools/patches:rules_py_precompiled_stdlib.patch",
+        "//tools/patches:rules_py_empty_library_imports.patch",
+        "//tools/patches:rules_py_windows_wheel_arch.patch",
+        "//tools/patches:rules_py_include_project_deps.patch",
+    ],
+    remote = "https://github.com/aspect-build/rules_py.git",
+)
+
+# --- Python toolchain ---
+
+interpreters = use_extension("@rules_py//py:extensions.bzl", "python_interpreters")
+interpreters.configure(releases = ["20261124"])
+interpreters.toolchain(
+    python_version = "3.15",
+)
+use_repo(interpreters, "python_interpreters")
+
+register_toolchains("@python_interpreters//:all")
+
+# --- Python pip dependencies (via rules_py uv) ---
+
+pypi = use_extension("@rules_py//uv:extensions.bzl", "uv")
+pypi.declare_hub(hub_name = "pypi")
+pypi.project(
+    hub_name = "pypi",
+    lock = "//:uv.lock",
+    pyproject = "//:pyproject.toml",
+)
+use_repo(pypi, "pypi")
+
+# --- Multitool (ruff, uv, buildifier binaries) ---
+
+multitool = use_extension("@rules_multitool//multitool:extension.bzl", "multitool")
+multitool.hub(lockfile = "//tools:multitool.lock.json")
+use_repo(multitool, "multitool")
+
+# --- Space proofs ---
+
+# Pin the Lean 4.37 release checksums until rules_lean includes them.
+git_override(
+    module_name = "rules_lean",
+    commit = "3cb5850f783d864cd5d54c3ae19b66d34a7a9998",
+    patch_strip = 1,
+    patches = ["//tools/patches:rules_lean_4_37.patch"],
+    remote = "https://github.com/tomato-bazel/rules_lean.git",
+)
+
+http_archive = use_repo_rule("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
+
+http_archive(
+    name = "reason_space",
+    build_file_content = """
+filegroup(
+    name = "sources",
+    srcs = glob(["ReasonSpace/*.lean"]),
+    visibility = ["//visibility:public"],
+)
+""",
+    sha256 = "710239a9f760b9d75bd6d6b58098e13a7701d48e84256de8b857167885923b38",
+    strip_prefix = "axioms-fe3369c8eae59421f7fad8657497e0e4499f9bd7/space/lean/ReasonSpace",
+    type = "tar.gz",
+    urls = ["https://codeload.github.com/mkanat/axioms/tar.gz/fe3369c8eae59421f7fad8657497e0e4499f9bd7"],
+)
+
+lake = use_extension("@rules_lean//lean:lake.bzl", "lake")
+lake.workspace(
+    name = "space_lean",
+    lake_manifest = "//space:lake-manifest.json",
+    lakefile = "//space:lakefile.toml",
+    lean_toolchain = "//space:lean-toolchain",
+)
+use_repo(lake, "space_lean")
+
+register_toolchains("@space_lean//:lean_toolchain_def")

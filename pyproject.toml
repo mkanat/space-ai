@@ -1,0 +1,111 @@
+[project]
+name = "space-ai"
+version = "0.1.0"
+description = "Deduce similarity judgments about entities and collections"
+readme = "README.md"
+requires-python = ">=3.15.0rc3"
+dependencies = ["sympy>=1.14"]
+
+[dependency-groups]
+dev = [
+    "basedpyright",
+    "coverage",
+    "pytest",
+    "ruff",
+    "z3-solver>=5.5.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["space"]
+
+[tool.ruff]
+# Each Bazel lint action sees a single source without sibling initializers.
+namespace-packages = ["space"]
+target-version = "py315"
+extend-exclude = [".venv", "dist", ".lake", "tmp"]
+force-exclude = true
+
+[tool.ruff.lint]
+select = ["ALL"]
+preview = true
+ignore = [
+    # Return annotations, including `-> None`, which this style omits when obvious (keep explicit where needed by basedpyright).
+    "C901",
+    "CPY001",
+    "COM812",
+    "ISC001",
+    "D203",
+    "D213",
+    "D413",
+    "DOC201",
+    "DOC402",
+    "DOC501",
+    "DOC502",
+    "E501",
+    "ERA001",
+    "EM",
+    "TRY003",
+    "FIX002",
+    "TD",
+    "ISC003",
+    "PERF401",
+    "PLC1901",
+    "PLR2004",
+    "RUF105",
+    "RUF201",
+    "S404",
+]
+extend-select = [
+    "D421",
+    "E266",
+    "FURB113",
+    "FURB118",
+    "FURB142",
+    "PLC2701",
+    "PLC2801",
+    "PLR0904",
+    "PLR0914",
+    "PLR0916",
+    "PLR6201",
+    "PLW0717",
+    "PLW1514",
+    "PTH201",
+    "RUF029",
+    "RUF031",
+    "RUF052",
+    "RUF067",
+    "RUF069",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["space", "tools"]
+required-imports = ["from __future__ import annotations"]
+
+[tool.ruff.lint.flake8-type-checking]
+strict = true
+
+[tool.ruff.lint.flake8-bandit]
+check-typed-exception = true
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[tool.ruff.lint.pylint]
+allow-magic-value-types = []
+
+[tool.ruff.lint.ruff]
+parenthesize-tuple-in-subscript = true
+
+[tool.ruff.lint.extend-per-file-ignores]
+"**/*_test.py" = ["S101"]
+"space/demo.py" = ["S311"]
+
+[tool.basedpyright]
+typeCheckingMode = "all"
+pythonVersion = "3.15"
+include = ["space"]
+extraPaths = ["space/typings"]

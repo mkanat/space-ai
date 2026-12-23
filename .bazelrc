@@ -1,0 +1,51 @@
+# Avoid sizing the initial JVM heap from host RAM: 256 MiB is sufficient to
+# start regular full-suite runs, and the heap can grow as needed.
+startup --host_jvm_args=-Xms256m
+# Let idle servers return more freed heap to the OS. Below 20, the savings are
+# negligible.
+startup --host_jvm_args=-XX:MinHeapFreeRatio=20
+startup --host_jvm_args=-XX:MaxHeapFreeRatio=20
+
+# Show full command lines on failure.
+build --verbose_failures
+
+# Only show output from failing tests.
+test --test_output=errors
+test --test_summary=terse
+
+# Measure Space and exclude type-checking targets.
+coverage --instrumentation_filter=^//space[/:]
+coverage --test_tag_filters=-no-coverage,-pyright
+
+# Opt into future Bazel defaults (green-field setup).
+common --incompatible_check_testonly_for_output_files
+common --incompatible_config_setting_private_default_visibility
+common --incompatible_default_to_explicit_init_py
+common --incompatible_disable_native_android_rules
+common --incompatible_disable_non_executable_java_binary
+common --incompatible_disable_starlark_host_transitions
+common --incompatible_disallow_sdk_frameworks_attributes
+common --incompatible_enable_apple_toolchain_resolution
+common --incompatible_enforce_starlark_utf8=error
+common --incompatible_no_implicit_file_export
+common --incompatible_objc_alwayslink_by_default
+common --incompatible_python_disallow_native_rules
+common --incompatible_remote_local_fallback_for_remote_cache
+common --incompatible_resolve_select_keys_eagerly
+common --incompatible_stop_exporting_language_modules
+common --incompatible_strip_executable_safely
+common --incompatible_use_cc_configure_from_rules_cc
+common --experimental_bzl_visibility
+
+# Set the default dependency group for rules_py package resolution.
+# This is the setting that @pypi//dep_group aliases. Naming @pypi here would
+# evaluate the uv extension on every command, which fails whenever
+# pyproject.toml has a dependency that uv.lock does not, so even
+# //:update_lock could not run to fix the lock.
+build --@rules_py//uv/private/constraints/dep_group:dep_group=dev
+
+# Use Python 3.15 (matching pyproject.toml and uv.lock).
+common --@rules_py//py:python_version=3.15
+
+# Ruff linting runs automatically on build and test.
+build --aspects=//tools/bzl:linters.bzl%ruff

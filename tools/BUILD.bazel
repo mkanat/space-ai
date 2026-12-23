@@ -1,0 +1,45 @@
+load("@rules_py//py:defs.bzl", "py_binary", "py_library")
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+load("//tools/bzl:pyright.bzl", "pyright_test")
+
+py_binary(
+    name = "basedpyright_cli",
+    srcs = ["basedpyright_cli.py"],
+    visibility = ["//:__subpackages__"],
+    deps = ["@pypi//basedpyright"],  # keep
+)
+
+py_library(
+    name = "runfiles",
+    srcs = ["runfiles.py"],
+    visibility = ["//:__subpackages__"],
+    deps = ["@rules_python//python/runfiles"],
+)
+
+py_library(
+    name = "tools",
+    srcs = ["__init__.py"],
+)
+
+py_binary(
+    name = "update_lock",
+    srcs = ["update_lock.py"],
+    args = ["$(rlocationpath @multitool//tools/uv)"],
+    data = ["@multitool//tools/uv"],
+    visibility = ["//:__pkg__"],
+    deps = [":runfiles"],
+)
+
+# --- Type-checking ---
+
+pyright_test(
+    name = "pyright_test",
+    deps = [
+        ":basedpyright_cli",
+        ":runfiles",
+        ":tools",
+        ":update_lock",
+    ],
+)
+
+check_build_file()

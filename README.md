@@ -1,8 +1,12 @@
-# Space
+# Space AI
 
-The goal is to build an AI from the axioms of the [Space Paper](../../axioms/space/space_from_reason_alone.md) and its [mathematical formalization](../../axioms/space/formalized.md).
+The goal is to build an AI from the axioms of the [Space Paper](https://github.com/mkanat/axioms/blob/main/space/space_from_reason_alone.md) and its [mathematical formalization](https://github.com/mkanat/axioms/blob/main/space/formalized.md).
 
-Ask about words and Collections using the decisions in [words.csv](words.csv), or supply three distinct words from the file. The first word is the subject.
+[Exact Inference of Similarity Between Collections from Ordinal Comparisons](https://github.com/mkanat/axioms/blob/main/ai/collection_inference.md) describes the inference algorithm and its checks.
+
+Run these commands from the repository root with [uv](https://docs.astral.sh/uv/) and [Bazelisk](https://github.com/bazelbuild/bazelisk).
+
+Ask about words and Collections using the decisions in [words.csv](space/words.csv), or supply three distinct words from the file. The first word is the subject.
 
 ```sh
 uv run --locked python -m space.demo --words
@@ -42,6 +46,10 @@ mkdir -p tmp
 uv run --locked python -m profiling.sampling run --blocking -r 997 \
   --flamegraph -o tmp/space.html -m space.demo --benchmark 160000
 ```
+
+## Data sources
+
+The 3,414 noun comparisons derived from [Open English WordNet 2025](https://github.com/globalwordnet/english-wordnet) and the [WordNet Gloss Disambiguation Project](https://wordnetcode.princeton.edu/glosstag.shtml) use selected senses and paths through the noun hierarchy. Credit goes to the Open English WordNet contributors ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and Princeton University (copyright 2008, [notice](space/Princeton-LICENSE.txt)).
 
 `words.csv` includes 1,199 comparisons derived from [SimVerb-3500](https://doi.org/10.17863/CAM.9391)
 by Daniela Gerz, Ivan Vulić, Felix Hill, Roi Reichart and Anna Korhonen

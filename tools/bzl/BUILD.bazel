@@ -1,0 +1,61 @@
+load("@bazel_skylib//:bzl_library.bzl", "bzl_library")
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+
+bzl_library(
+    name = "build_file_checks",
+    srcs = ["build_file_checks.bzl"],
+    visibility = ["//visibility:public"],
+)
+
+config_setting(
+    name = "coverage_enabled",
+    values = {"collect_code_coverage": "true"},
+    visibility = ["//visibility:public"],
+)
+
+alias(
+    name = "coverage_pytest_dependency",
+    actual = select({
+        ":coverage_enabled": "@pypi//coverage",
+        "//conditions:default": "@pypi//pytest",
+    }),
+    visibility = ["//visibility:public"],
+)
+
+bzl_library(
+    name = "lint_batches",
+    srcs = ["lint_batches.bzl"],
+)
+
+bzl_library(
+    name = "linters",
+    srcs = ["linters.bzl"],
+    visibility = ["//visibility:public"],
+    deps = [
+        ":ruff",
+    ],
+)
+
+bzl_library(
+    name = "py_test",
+    srcs = ["py_test.bzl"],
+    visibility = ["//visibility:public"],
+)
+
+bzl_library(
+    name = "pyright",
+    srcs = ["pyright.bzl"],
+    visibility = ["//visibility:public"],
+)
+
+exports_files([
+    "pyright_test_runner.py",
+])
+
+bzl_library(
+    name = "ruff",
+    srcs = ["ruff.bzl"],
+    deps = [":lint_batches"],
+)
+
+check_build_file()

@@ -1,0 +1,21 @@
+# Root package
+
+load("//tools/bzl:build_file_checks.bzl", "check_build_file")
+
+exports_files([
+    "pyproject.toml",
+])
+
+exports_files(
+    ["uv.lock"],
+    visibility = ["//tools:__pkg__"],
+)
+
+# --- Lock file management ---
+
+alias(
+    name = "update_lock",
+    actual = "//tools:update_lock",
+)
+
+check_build_file()

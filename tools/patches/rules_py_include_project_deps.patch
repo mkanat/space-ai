@@ -1,0 +1,28 @@
+diff --git a/uv/private/extension/projectfile.bzl b/uv/private/extension/projectfile.bzl
+--- a/uv/private/extension/projectfile.bzl
++++ b/uv/private/extension/projectfile.bzl
+@@ -208,11 +208,19 @@ def collect_activated_extras(projectfile, lock_id, project_data, lock_data, defa
+     """
+ 
+     # If no dependency-groups are specified, use the lock members manifest, or just the self-list
+-    dep_groups = project_data.get("dependency-groups", {
+-        project_data["project"]["name"]: lock_data.get("manifest", {}).get("members", [
+-            project_data["project"]["name"],
+-        ]),
+-    })
++    default_members = lock_data.get("manifest", {}).get("members", [
++        project_data["project"]["name"],
++    ])
++    raw_dep_groups = project_data.get("dependency-groups", {})
++    if raw_dep_groups:
++        dep_groups = {
++            group_name: list(specs) + [member for member in default_members if member not in specs]
++            for group_name, specs in raw_dep_groups.items()
++        }
++    else:
++        dep_groups = {
++            project_data["project"]["name"]: default_members,
++        }
+ 
+     # {configuration: {dep: {clause: 1}}}, each an antichain of minimal
+     # conjunction clauses under which dep is reachable.
