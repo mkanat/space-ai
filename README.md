@@ -2,7 +2,7 @@
 
 The goal is to build an AI from the axioms of the [Space Paper](https://github.com/mkanat/axioms/blob/main/space/space_from_reason_alone.md) and its [mathematical formalization](https://github.com/mkanat/axioms/blob/main/space/formalized.md).
 
-[Exact Inference of Similarity Between Collections from Ordinal Comparisons](https://github.com/mkanat/axioms/blob/main/ai/collection_inference.md) describes the inference algorithm and its checks.
+[Exact Inference of Similarity Between Collections from Ordinal Comparisons](https://github.com/mkanat/axioms/blob/main/ai/slop/collection_inference.md) describes the inference algorithm and its checks.
 
 Run these commands from the repository root with [uv](https://docs.astral.sh/uv/) and [Bazelisk](https://github.com/bazelbuild/bazelisk).
 
